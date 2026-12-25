@@ -1,0 +1,6 @@
+---
+import {bird} from '../characters/peacock.js';
+import H from '../../content/home.json';const T=H.story;
+---
+<section class="story sx" id="story" data-line="story"><div class="walker" data-dir="-1" aria-hidden="true"><div set:html={bird('',{live:true})}/></div>
+<div class="in"><p class="big" id="fill"><span class="vh">{T}</span><span aria-hidden="true">{T.split(' ').map(w=><><i>{w}</i>{' '}</>)}</span></p></div></section>

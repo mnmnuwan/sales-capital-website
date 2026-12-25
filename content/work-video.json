@@ -1,0 +1,186 @@
+{
+  "header": {
+    "line1": "Pick a channel.",
+    "line2": "We made it all."
+  },
+  "channels": [
+    {
+      "name": "Short content",
+      "videos": [
+        {
+          "title": "The street sign tease",
+          "brand": "Bing Chun",
+          "video": "/src/assets/videos/bingchun-placards.mp4",
+          "still": 8
+        },
+        {
+          "title": "Ask for a gooseberry",
+          "brand": "Harrow House",
+          "video": "/src/assets/videos/harrow-gooseberry.mp4",
+          "still": 22
+        },
+        {
+          "title": "One cup, many places",
+          "brand": "Bing Chun",
+          "video": "/src/assets/reels/bingchun-cup.mp4"
+        },
+        {
+          "title": "Crisp green apple",
+          "brand": "Harrow House",
+          "video": "/src/assets/reels/harrow-icedtea.mp4"
+        },
+        {
+          "title": "Pick your nuts",
+          "brand": "Rancrisp",
+          "video": "/src/assets/reels/rancrisp-pick.mp4"
+        }
+      ]
+    },
+    {
+      "name": "Ads",
+      "videos": [
+        {
+          "title": "Journey through spice",
+          "brand": "Zara",
+          "video": "/src/assets/videos/zara-journey.mp4",
+          "still": 4
+        },
+        {
+          "title": "Always in the bag",
+          "brand": "Zara",
+          "video": "/src/assets/videos/zara-backpack.mp4",
+          "still": 3.6
+        },
+        {
+          "title": "Everywhere you go",
+          "brand": "Zara",
+          "video": "/src/assets/videos/zara-everywhere.mp4",
+          "still": 12
+        },
+        {
+          "title": "Rough shave, perfect shave",
+          "brand": "Black Knight",
+          "video": "/src/assets/videos/black-knight-shave.mp4",
+          "still": 16
+        },
+        {
+          "title": "Australian Made Week",
+          "brand": "Monroe",
+          "video": "/src/assets/videos/monroe-australian-made.mp4",
+          "still": 2.5
+        }
+      ]
+    },
+    {
+      "name": "Podcasts",
+      "videos": [
+        {
+          "title": "Episode 2 trailer",
+          "brand": "ICC",
+          "video": "/src/assets/videos/icc-podcast-trailer.mp4",
+          "still": 8
+        }
+      ]
+    },
+    {
+      "name": "Product films",
+      "videos": [
+        {
+          "title": "The strawberry splash",
+          "brand": "Berry Much",
+          "video": "/src/assets/videos/berry-strawberry-splash.mp4",
+          "still": 5
+        },
+        {
+          "title": "Blackberries, up close",
+          "brand": "Berry Much",
+          "video": "/src/assets/videos/berry-blackberry.mp4",
+          "still": 13
+        },
+        {
+          "title": "In every berry",
+          "brand": "Harrow House",
+          "video": "/src/assets/videos/harrow-every-berry.mp4",
+          "still": 5.5
+        }
+      ]
+    },
+    {
+      "name": "Recipes",
+      "videos": [
+        {
+          "title": "Iced detox tea",
+          "brand": "Harrow House",
+          "video": "/src/assets/videos/harrow-detox-tea.mp4",
+          "still": 37
+        },
+        {
+          "title": "The breakfast bowl",
+          "brand": "Harrow House",
+          "video": "/src/assets/videos/harrow-breakfast-bowl.mp4",
+          "still": 49
+        },
+        {
+          "title": "Peanut butter milkshake",
+          "brand": "Harrow House",
+          "video": "/src/assets/videos/harrow-peanut-milkshake.mp4",
+          "still": 38.5
+        },
+        {
+          "title": "Jam heart cookies",
+          "brand": "Harrow House",
+          "video": "/src/assets/videos/harrow-jam-cookies.mp4",
+          "still": 79
+        }
+      ]
+    },
+    {
+      "name": "Property",
+      "videos": [
+        {
+          "title": "The pool is ready",
+          "brand": "The Residencies",
+          "video": "/src/assets/videos/residencies-pool.mp4",
+          "still": 16.5
+        },
+        {
+          "title": "A lounge like home",
+          "brand": "The Residencies",
+          "video": "/src/assets/videos/residencies-lounge.mp4",
+          "still": 5.5
+        }
+      ]
+    },
+    {
+      "name": "Behind the scenes",
+      "videos": [
+        {
+          "title": "Filming at the towers",
+          "brand": "ICC",
+          "video": "/src/assets/videos/bts-icc.mp4",
+          "still": 4.4
+        },
+        {
+          "title": "A day at Acorn",
+          "brand": "Acorn",
+          "video": "/src/assets/videos/bts-acorn.mp4",
+          "still": 9
+        },
+        {
+          "title": "Shooting the chips",
+          "brand": "Rancrisp",
+          "video": "/src/assets/videos/bts-rancrisp.mp4",
+          "still": 2
+        }
+      ]
+    }
+  ],
+  "end": {
+    "photo": "/src/assets/photos/end.webp",
+    "heading": "What shall we film for you?"
+  },
+  "google": {
+    "title": "Videos we have made: reels, ads, podcasts | Sales Capital",
+    "description": "Watch short content, ads, podcasts, product films, recipes, property films and behind the scenes videos made by Sales Capital in Colombo."
+  }
+}

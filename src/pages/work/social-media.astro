@@ -1,0 +1,24 @@
+---
+// OUR WORK, SOCIAL MEDIA CONTENT: every post on one wall. Words and posts: content/work-posts.json (change them on the editing screen)
+import sharp from 'sharp';
+import WorkPage from '../../components/WorkPage.astro';import C from '../../../content/work-posts.json';import {sizes} from '../../pictures.js';import {KINDS,OCCASIONS} from '../../data.js';
+import {svg} from '../../characters/cast.js';import {bird} from '../../characters/peacock.js';
+const P=await Promise.all(C.posts.map(async(p,i)=>{const s=await sizes(p.picture,[160,400,1080]);let c='#ddd';try{const d=(await sharp(process.cwd()+p.picture).resize(8,8,{fit:'fill'}).stats()).dominant;c=`rgb(${d.r} ${d.g} ${d.b})`}catch{}return {...p,brand:p.brand.trim(),...s,c,i,r:+(s.w/s.h).toFixed(3)}}));
+const desk=await sizes(C.wall.photo,[900,2000]);
+// six different brands stand on the wall in the header
+const top=[];for(const p of P)if(Math.abs(p.r-1)<.25&&!top.some(t=>t.brand===p.brand)&&top.length<6)top.push(p);
+const word=(L,v)=>L.find(x=>x[0]===v)?.[1]||'';
+---
+<WorkPage page="social-media" C={C}>
+<section class="ow-hero ph-hero" id="top"><b class="goname" aria-hidden="true">Social media content</b><div class="in"><div class="ow-tx"><span class="pill">Social media content</span><h1><span>{P.length} {C.header.line1}</span> <span>{C.header.line2}</span></h1><div class="cta"><a class="btn" href="#wall">Walk up to the wall</a></div></div>
+<div class="ph-st"><div class="ph-bd">{top.map((p,k)=><button data-post={p.i} style={`--q:${[-4,3,-2,4,-3,2][k]}deg`} aria-label={`${p.brand}. ${p.title}`}><img src={p.small} srcset={p.set} sizes="(max-width:899px) 30vw, 220px" width={p.w} height={p.h} alt=""></button>)}<div class="ow-pk" set:html={bird('',{live:true})}/></div><div class="ow-fl"></div><div class="ph-her" set:html={svg('social')}/></div></div></section>
+
+<section class="wall" id="wall" aria-label="All the posts"><div class="wl-bar"><div class="in"><div class="wl-by" role="group" aria-label="Sort the wall by"><b>Sort by</b>{[['brand','Brand'],['kind','Kind'],['occasion','Occasion']].map(([k,n],i)=><button data-by={k} aria-pressed={i?'false':'true'}>{n}</button>)}</div><div class="wl-ch" id="chips" role="group" aria-label="Show only"></div></div></div>
+<div class="wl-g" id="grid" data-z="1">{P.map(p=><button class="wl-p" data-i={p.i} data-brand={p.brand} data-kind={word(KINDS,p.kind)} data-occasion={word(OCCASIONS,p.occasion)} data-t={p.title} style={`--r:${p.r};--c:${p.c}`} aria-label={`${p.brand}. ${p.title}`}><img src={p.small} srcset={p.set} sizes="(max-width:699px) 130px, 220px" width={p.w} height={p.h} alt={`${p.title}, a post for ${p.brand}`} loading="lazy" decoding="async" draggable="false"></button>)}</div>
+<p class="vh" id="said" role="status"></p>
+<div class="wl-z"><div><button data-step="-1" aria-label="Step back, see more posts">Step back</button><div class="wl-tr"><span id="stroll" aria-hidden="true" set:html={svg('social')}/><input type="range" id="zoom" min="0" max="2" step="1" value="1" aria-label="How close you stand to the wall"></div><button data-step="1" aria-label="Step closer, see bigger posts">Step closer</button></div></div>
+<div class="wl-ds" aria-hidden="true"><img src={desk.big} srcset={desk.set} sizes="100vw" width={desk.w} height={desk.h} alt="" loading="lazy"></div></section>
+
+<dialog class="look-at" id="view" aria-label="A closer look"><div class="la-p"><img alt=""></div><div class="la-c"><h2></h2><p class="la-b"></p><p class="la-k"></p><div class="la-n"><button data-go="-1" aria-label="Previous post"><svg viewBox="0 0 40 24"><path d="M38 12H4M14 2L3 12L14 22"/></svg></button><button data-go="1" aria-label="Next post"><svg viewBox="0 0 40 24"><path d="M2 12H36M26 2L37 12L26 22"/></svg></button><form method="dialog"><button class="btn s alt">Back to the wall</button></form></div></div></dialog>
+<script>import '../../scripts/wall.js';</script>
+</WorkPage>

@@ -1,0 +1,93 @@
+{
+  "header": {
+    "line1": "Flick the page.",
+    "line2": "It moves."
+  },
+  "animations": [
+    {
+      "title": "The hardware hero",
+      "brand": "Macbertan",
+      "kind": "characters",
+      "video": "/src/assets/videos/anim-macbertan.mp4",
+      "still": 4
+    },
+    {
+      "title": "The bubbles are buzzing",
+      "brand": "Bing Chun",
+      "kind": "characters",
+      "video": "/src/assets/videos/anim-bingchun-buzzing.mp4",
+      "still": 2
+    },
+    {
+      "title": "Light the fuse",
+      "brand": "Zara",
+      "kind": "products",
+      "video": "/src/assets/videos/anim-zara-firecracker.mp4",
+      "still": 1.6
+    },
+    {
+      "title": "A ring of leaves",
+      "brand": "Zara",
+      "kind": "products",
+      "video": "/src/assets/videos/anim-zara-leaves.mp4",
+      "still": 4
+    },
+    {
+      "title": "Chocolate after dark",
+      "brand": "Zara",
+      "kind": "products",
+      "video": "/src/assets/videos/anim-zara-chocolate.mp4",
+      "still": 5.5
+    },
+    {
+      "title": "It starts with steam",
+      "brand": "Zara",
+      "kind": "products",
+      "video": "/src/assets/videos/anim-zara-steam.mp4",
+      "still": 3
+    },
+    {
+      "title": "Words around the hand",
+      "brand": "Zara",
+      "kind": "words",
+      "video": "/src/assets/videos/anim-zara-circle.mp4",
+      "still": 4
+    },
+    {
+      "title": "In case of emergency",
+      "brand": "Berry Much",
+      "kind": "products",
+      "video": "/src/assets/videos/anim-berry-emergency.mp4",
+      "still": 2
+    },
+    {
+      "title": "Three soaps, one stack",
+      "brand": "Rebecaa Lee",
+      "kind": "products",
+      "video": "/src/assets/videos/anim-rebecaa-soaps.mp4",
+      "still": 7
+    },
+    {
+      "title": "Spin the range",
+      "brand": "Zara",
+      "kind": "products",
+      "video": "/src/assets/videos/anim-zara-carousel.mp4",
+      "still": 3
+    },
+    {
+      "title": "Easy, in three words",
+      "brand": "Zara",
+      "kind": "words",
+      "video": "/src/assets/videos/anim-zara-easy.mp4",
+      "still": 5
+    }
+  ],
+  "end": {
+    "photo": "/src/assets/photos/end.webp",
+    "heading": "What should move for you?"
+  },
+  "google": {
+    "title": "Animations we have made | Sales Capital",
+    "description": "Flick through character, product and word animations made by Sales Capital in Colombo, then play each one in full."
+  }
+}

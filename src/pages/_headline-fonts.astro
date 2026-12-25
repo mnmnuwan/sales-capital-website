@@ -1,0 +1,26 @@
+---
+// Comparison page only: five ways to set the hero headline. Not part of the website.
+import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
+import '../characters/cast.css';import '../styles/home.css';
+import {svg} from '../characters/cast.js';import {bird} from '../characters/peacock.js';import {TEAMS} from '../data.js';
+import data from '../headline-fonts.json';
+const looks=data.map((l,i)=>({...l,id:String(i+1)}));
+const ro=[-1.4,1.2,-1,1.5,-1.2,1],dx=[-7,9,-4,8,-6,5],line='Full stack digital agency, stacked to grow your business.',crew=['guide','eye','numbers','voice','loud'];
+---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Headline fonts</title><meta name="claude:search" content="Six font ideas for the main headline on the Sales Capital home page, each with its own arrangement and shown full size in the yellow header. Scroll or use the links to compare them."><meta name="robots" content="noindex">
+<style is:global>
+:root{--hd:56px}.jump{position:sticky;top:0;z-index:20;height:var(--hd);background:#fff;display:flex;gap:4px;align-items:center;justify-content:center;padding-inline:12px}.jump a{display:grid;place-items:center;min-width:44px;height:44px;padding-inline:12px;font-weight:600;font-size:16px;text-decoration:none;border-radius:22px}.jump a:hover{background:var(--cream)}
+.cap{background:#fff;padding:22px var(--pad)}.cap h2{font-size:38px;max-width:none}.cap p{margin-top:6px}
+.hero{padding-top:0;min-height:max(600px,calc(100svh - var(--hd)))}section.opt{scroll-margin-top:var(--hd)}
+.look{display:block;overflow:visible;width:min(100%,calc((100svh - var(--hd) - min(27vh,250px) - 150px)*var(--r)));height:auto;font-family:"Gemunu Libre","Arial Narrow",sans-serif;font-weight:700}
+.top>div{pointer-events:none}.hero h1{line-height:1;font-size:16px}.cta>*{cursor:default}
+@media(max-width:899px){.look{width:100%}.jump .nm{display:none}.cap h2{font-size:32px}.cap{padding-inline:20px}.hero{min-height:0}.crew{margin-top:20px}}
+</style></head><body>
+<nav class="jump" aria-label="Headline options">{looks.map(l=><a href={`#opt-${l.id}`}><span>{l.id}<span class="nm">. {l.n}</span></span></a>)}</nav>
+<main>{looks.map(l=><section class="opt" id={`opt-${l.id}`}><div class="cap"><h2>{l.id}. {l.n}</h2><p><b>{l.f}.</b> {l.d}</p></div>
+<div class="hero"><div class="in"><div class="tx"><h1 aria-label={line}><svg class="look" viewBox={`0 0 ${l.w} ${l.h}`} style={`--r:${l.w/l.h}`} aria-hidden="true" set:html={l.s}/></h1>
+<div class="cta"><span class="btn">Talk to us</span><span class="play"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24"/><path d="M19 14.500L35 24L19 33.500Z"/></svg>Watch our intro</span></div></div>
+<div class="tower"><div class="top run"><div set:html={bird('open')}/></div>{TEAMS.map((t,i)=><div class="pc" style={`--c:${t.c};--t:${t.t};--n:${5-i};--ro:${ro[i]}deg;--dx:${dx[i]}px`}><span>{t.bean}</span></div>)}</div>
+<div class="crew run" aria-hidden="true">{crew.map(k=><div set:html={svg(k)}/>)}</div>
+</div></div></section>)}</main></body></html>

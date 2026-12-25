@@ -1,0 +1,13 @@
+---
+import {CREW,svg} from '../characters/cast.js';
+import {bird} from '../characters/peacock.js';
+import {PHONE,TEL,wa} from '../config.js';
+import Foot from './Foot.astro';import H from '../../content/home.json';
+// the words "your brand" in this heading turn into the visitor's own brand name
+const [a,b='',own=H.end.heading.includes('your brand')]=H.end.heading.split('your brand');
+---
+<section class="end sx" id="talk"><div class="in"><h2>{a}<span class="bn2" hidden={!own}>your brand</span>{b}</h2><p class="lead">{H.end.text}</p>
+<div class="cta"><a class="btn" target="_blank" rel="noopener" id="wa" href={wa()}>Message us on WhatsApp</a><a class="btn alt" href={'tel:'+TEL}>Call {PHONE}</a></div>
+<div class="all lv" id="all" aria-hidden="true">{['loud','voice','guide'].map(k=><div set:html={svg(k)}/>)}<div class="bp tail" set:html={bird('',{live:true})}/>{['social','numbers','eye'].map(k=><div class="fx" set:html={svg(k,'c-flip')}/>)}</div></div></section>
+<Foot/>
+<dialog id="big"><img alt=""><p></p><form method="dialog"><button class="btn s">Close</button></form></dialog>

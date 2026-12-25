@@ -1,0 +1,15 @@
+---
+// OUR WORK, ANIMATION: every animation is a flipbook. Words and animations: content/work-animation.json (change them on the editing screen)
+import WorkPage from '../../components/WorkPage.astro';import C from '../../../content/work-animation.json';import {clip,time} from '../../pictures.js';import {MOVES} from '../../data.js';import {bird} from '../../characters/peacock.js';import {svg} from '../../characters/cast.js';
+const A=C.animations.map(a=>{const k=clip(a);return k&&{...k,t:a.title,b:a.brand,k:a.kind,r:+(k.w/k.h).toFixed(4),l:time(k.s)}}).filter(Boolean);
+---
+<WorkPage page="animation" C={C}>
+<section class="ow-hero fb-hero" id="top"><b class="goname" aria-hidden="true" style="color:#fff">Animation</b><div class="in"><div class="ow-tx"><span class="pill">Animation</span><h1><span>{C.header.line1}</span> <span>{C.header.line2}</span></h1><div class="cta"><a class="btn" href="#books">See the flipbooks</a></div></div>
+<div class="fb-st"><div class="ow-fl"></div><div class="fb-big" id="big" role="slider" tabindex="0" aria-label="A flipbook. Drag across it, or use the arrow keys, to turn the pages" aria-valuemin="1" aria-valuemax="24" aria-valuenow="1"><div class="fb-un"></div><div class="fb-pg" id="pg"></div><div class="fb-tn" id="tn" aria-hidden="true"></div><div class="fb-cl" aria-hidden="true"></div><b class="fb-hi" aria-hidden="true">Drag me</b></div><div class="ow-pk" set:html={bird('',{live:true})}/><div class="fb-her" set:html={svg('numbers')}/></div></div></section>
+
+<section class="shelf" id="books"><div class="in"><div class="sf-h"><h2>Flick them all</h2><p>Slide across a book to turn its pages. Tap it to watch the real thing.</p><div class="sf-k" role="group" aria-label="Show only">{[['','All'],...MOVES.filter(([k])=>A.some(a=>a.k===k))].map(([k,n],i)=><button data-k={k} aria-pressed={i?'false':'true'}>{n}</button>)}</div></div>
+<ul class="sf-l">{A.map((a,i)=><li data-kind={a.k} style={`--r:${a.r};--q:${[-1.6,1.1,-.7,1.8,-1.2,.8][i%6]}deg`}><button class="book" data-a={i} data-pages={a.flip} aria-label={`Play ${a.t}, ${a.b}`}><span class="bo-p">{a.img&&<img src={a.img} alt="" loading="lazy" decoding="async">}<i class="bo-f"></i></span></button><div><b>{a.t}</b><small>{a.b}{a.l&&`, ${a.l}`}</small></div></li>)}</ul></div></section>
+<dialog class="look-at fb-v" id="view" aria-label="The animation"><div class="la-p" id="film-in"></div><div class="la-c"><h2></h2><p class="la-b"></p><form method="dialog"><button class="btn s alt">Back to the flipbooks</button></form></div></dialog>
+<script type="application/json" id="fb-d" set:html={JSON.stringify(A).replace(/</g,'\\u003c')}/>
+<script>import '../../scripts/flip.js';</script>
+</WorkPage>

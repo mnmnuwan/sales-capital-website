@@ -1,0 +1,285 @@
+{
+ "/src/assets/reels/bingchun-cup.mp4": {
+  "size": 1906294,
+  "still": null,
+  "s": 11.4,
+  "w": 480,
+  "h": 864,
+  "poster": "/src/assets/ready/bingchun-cup.webp"
+ },
+ "/src/assets/reels/harrow-icedtea.mp4": {
+  "size": 468877,
+  "still": null,
+  "s": 13.8,
+  "w": 720,
+  "h": 720,
+  "poster": "/src/assets/ready/harrow-icedtea.webp"
+ },
+ "/src/assets/reels/rancrisp-pick.mp4": {
+  "size": 299178,
+  "still": null,
+  "s": 7,
+  "w": 640,
+  "h": 1138,
+  "poster": "/src/assets/ready/rancrisp-pick.webp"
+ },
+ "/src/assets/videos/anim-berry-emergency.mp4": {
+  "size": 184877,
+  "still": 2,
+  "s": 5.1,
+  "w": 640,
+  "h": 1138,
+  "poster": "/src/assets/ready/anim-berry-emergency.webp",
+  "flip": "/src/assets/ready/anim-berry-emergency-pages.webp"
+ },
+ "/src/assets/videos/anim-bingchun-buzzing.mp4": {
+  "size": 412759,
+  "still": 2,
+  "s": 7.9,
+  "w": 640,
+  "h": 640,
+  "poster": "/src/assets/ready/anim-bingchun-buzzing.webp",
+  "flip": "/src/assets/ready/anim-bingchun-buzzing-pages.webp"
+ },
+ "/src/assets/videos/anim-macbertan.mp4": {
+  "size": 184392,
+  "still": 4,
+  "s": 5,
+  "w": 640,
+  "h": 640,
+  "poster": "/src/assets/ready/anim-macbertan.webp",
+  "flip": "/src/assets/ready/anim-macbertan-pages.webp"
+ },
+ "/src/assets/videos/anim-rebecaa-soaps.mp4": {
+  "size": 648108,
+  "still": 7,
+  "s": 12.8,
+  "w": 640,
+  "h": 640,
+  "poster": "/src/assets/ready/anim-rebecaa-soaps.webp",
+  "flip": "/src/assets/ready/anim-rebecaa-soaps-pages.webp"
+ },
+ "/src/assets/videos/anim-zara-carousel.mp4": {
+  "size": 590185,
+  "still": 3,
+  "s": 6,
+  "w": 640,
+  "h": 1138,
+  "poster": "/src/assets/ready/anim-zara-carousel.webp",
+  "flip": "/src/assets/ready/anim-zara-carousel-pages.webp"
+ },
+ "/src/assets/videos/anim-zara-chocolate.mp4": {
+  "size": 813590,
+  "still": 5.5,
+  "s": 6.1,
+  "w": 640,
+  "h": 1138,
+  "poster": "/src/assets/ready/anim-zara-chocolate.webp",
+  "flip": "/src/assets/ready/anim-zara-chocolate-pages.webp"
+ },
+ "/src/assets/videos/anim-zara-circle.mp4": {
+  "size": 1004170,
+  "still": 4,
+  "s": 10,
+  "w": 640,
+  "h": 1138,
+  "poster": "/src/assets/ready/anim-zara-circle.webp",
+  "flip": "/src/assets/ready/anim-zara-circle-pages.webp"
+ },
+ "/src/assets/videos/anim-zara-easy.mp4": {
+  "size": 512483,
+  "still": 5,
+  "s": 14.1,
+  "w": 640,
+  "h": 1138,
+  "poster": "/src/assets/ready/anim-zara-easy.webp",
+  "flip": "/src/assets/ready/anim-zara-easy-pages.webp"
+ },
+ "/src/assets/videos/anim-zara-firecracker.mp4": {
+  "size": 820744,
+  "still": 1.6,
+  "s": 15.1,
+  "w": 640,
+  "h": 1138,
+  "poster": "/src/assets/ready/anim-zara-firecracker.webp",
+  "flip": "/src/assets/ready/anim-zara-firecracker-pages.webp"
+ },
+ "/src/assets/videos/anim-zara-leaves.mp4": {
+  "size": 547854,
+  "still": 4,
+  "s": 8.8,
+  "w": 640,
+  "h": 1138,
+  "poster": "/src/assets/ready/anim-zara-leaves.webp",
+  "flip": "/src/assets/ready/anim-zara-leaves-pages.webp"
+ },
+ "/src/assets/videos/anim-zara-steam.mp4": {
+  "size": 456046,
+  "still": 3,
+  "s": 6.4,
+  "w": 640,
+  "h": 1138,
+  "poster": "/src/assets/ready/anim-zara-steam.webp",
+  "flip": "/src/assets/ready/anim-zara-steam-pages.webp"
+ },
+ "/src/assets/videos/berry-blackberry.mp4": {
+  "size": 2136278,
+  "still": 13,
+  "s": 19.7,
+  "w": 640,
+  "h": 1138,
+  "poster": "/src/assets/ready/berry-blackberry.webp"
+ },
+ "/src/assets/videos/berry-strawberry-splash.mp4": {
+  "size": 1372663,
+  "still": 5,
+  "s": 11.5,
+  "w": 640,
+  "h": 1138,
+  "poster": "/src/assets/ready/berry-strawberry-splash.webp"
+ },
+ "/src/assets/videos/bingchun-placards.mp4": {
+  "size": 2569789,
+  "still": 8,
+  "s": 17.2,
+  "w": 640,
+  "h": 1138,
+  "poster": "/src/assets/ready/bingchun-placards.webp"
+ },
+ "/src/assets/videos/black-knight-shave.mp4": {
+  "size": 2135745,
+  "still": 16,
+  "s": 23.4,
+  "w": 640,
+  "h": 640,
+  "poster": "/src/assets/ready/black-knight-shave.webp"
+ },
+ "/src/assets/videos/bts-acorn.mp4": {
+  "size": 2263775,
+  "still": 9,
+  "s": 20.4,
+  "w": 640,
+  "h": 1138,
+  "poster": "/src/assets/ready/bts-acorn.webp"
+ },
+ "/src/assets/videos/bts-icc.mp4": {
+  "size": 3530565,
+  "still": 4.4,
+  "s": 23.3,
+  "w": 640,
+  "h": 1138,
+  "poster": "/src/assets/ready/bts-icc.webp"
+ },
+ "/src/assets/videos/bts-rancrisp.mp4": {
+  "size": 1485123,
+  "still": 2,
+  "s": 12.8,
+  "w": 640,
+  "h": 1138,
+  "poster": "/src/assets/ready/bts-rancrisp.webp"
+ },
+ "/src/assets/videos/harrow-breakfast-bowl.mp4": {
+  "size": 8529393,
+  "still": 49,
+  "s": 60.1,
+  "w": 640,
+  "h": 1164,
+  "poster": "/src/assets/ready/harrow-breakfast-bowl.webp"
+ },
+ "/src/assets/videos/harrow-detox-tea.mp4": {
+  "size": 4977612,
+  "still": 37,
+  "s": 53.8,
+  "w": 640,
+  "h": 1138,
+  "poster": "/src/assets/ready/harrow-detox-tea.webp"
+ },
+ "/src/assets/videos/harrow-every-berry.mp4": {
+  "size": 1533562,
+  "still": 5.5,
+  "s": 17.7,
+  "w": 544,
+  "h": 960,
+  "poster": "/src/assets/ready/harrow-every-berry.webp"
+ },
+ "/src/assets/videos/harrow-gooseberry.mp4": {
+  "size": 1640075,
+  "still": 22,
+  "s": 31.4,
+  "w": 640,
+  "h": 1138,
+  "poster": "/src/assets/ready/harrow-gooseberry.webp"
+ },
+ "/src/assets/videos/harrow-jam-cookies.mp4": {
+  "size": 10490609,
+  "still": 79,
+  "s": 97.6,
+  "w": 640,
+  "h": 1138,
+  "poster": "/src/assets/ready/harrow-jam-cookies.webp"
+ },
+ "/src/assets/videos/harrow-peanut-milkshake.mp4": {
+  "size": 6830289,
+  "still": 38.5,
+  "s": 47.7,
+  "w": 640,
+  "h": 1138,
+  "poster": "/src/assets/ready/harrow-peanut-milkshake.webp"
+ },
+ "/src/assets/videos/icc-podcast-trailer.mp4": {
+  "size": 3644055,
+  "still": 8,
+  "s": 44.9,
+  "w": 640,
+  "h": 1138,
+  "poster": "/src/assets/ready/icc-podcast-trailer.webp"
+ },
+ "/src/assets/videos/monroe-australian-made.mp4": {
+  "size": 4268959,
+  "still": 2.5,
+  "s": 40.8,
+  "w": 1138,
+  "h": 640,
+  "poster": "/src/assets/ready/monroe-australian-made.webp"
+ },
+ "/src/assets/videos/residencies-lounge.mp4": {
+  "size": 1671256,
+  "still": 5.5,
+  "s": 17.6,
+  "w": 640,
+  "h": 640,
+  "poster": "/src/assets/ready/residencies-lounge.webp"
+ },
+ "/src/assets/videos/residencies-pool.mp4": {
+  "size": 1933980,
+  "still": 16.5,
+  "s": 17.8,
+  "w": 640,
+  "h": 640,
+  "poster": "/src/assets/ready/residencies-pool.webp"
+ },
+ "/src/assets/videos/zara-backpack.mp4": {
+  "size": 1028610,
+  "still": 3.6,
+  "s": 11.8,
+  "w": 640,
+  "h": 1138,
+  "poster": "/src/assets/ready/zara-backpack.webp"
+ },
+ "/src/assets/videos/zara-everywhere.mp4": {
+  "size": 1506989,
+  "still": 12,
+  "s": 22,
+  "w": 480,
+  "h": 848,
+  "poster": "/src/assets/ready/zara-everywhere.webp"
+ },
+ "/src/assets/videos/zara-journey.mp4": {
+  "size": 1208425,
+  "still": 4,
+  "s": 12.4,
+  "w": 640,
+  "h": 1138,
+  "poster": "/src/assets/ready/zara-journey.webp"
+ }
+}

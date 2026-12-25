@@ -1,0 +1,16 @@
+---
+// The cartoon header of the social media page: one week on a phone. Movement: scripts/week.js
+import {svg} from '../characters/cast.js';import S from '../../content/social-media.json';import {TEAMS} from '../data.js';import {bird} from '../characters/peacock.js';
+const cup='<svg viewBox="0 0 200 330" aria-hidden="true"><g class="wk-st" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"><path d="M74 118Q58 96 74 76T74 34"/><path d="M106 118Q90 96 106 76T106 34"/></g><path d="M150 160Q196 158 188 196Q180 230 140 226" fill="none" stroke="#fff" stroke-width="15"/><path d="M28 142H156V196Q152 254 92 254T28 196Z" fill="#fff"/><path d="M28 142H62V240Q30 226 28 196Z" fill="#D3D0E2"/><path d="M92 222Q58 198 58 180Q60 164 76 164Q88 164 92 176Q96 164 108 164Q124 164 126 180Q126 198 92 222Z" fill="#C9301F"/><rect x="8" y="262" width="168" height="15" rx="7.500" fill="#D3D0E2"/></svg>';
+const sun='<svg viewBox="0 0 200 330" aria-hidden="true"><g class="wk-sun" stroke="#F9BC15" stroke-width="11" stroke-linecap="round">'+Array.from({length:12},(_,i)=>`<path d="M100 72V52" transform="rotate(${i*30} 100 140)"/>`).join('')+'<circle cx="100" cy="140" r="50" fill="#F9BC15"/></g><path d="M100 90A50 50 0 0 0 100 190A62 62 0 0 1 100 90Z" fill="#DD8A0E"/><path d="M-10 232Q60 168 210 226V340H-10Z" fill="#1F7F3A"/><path d="M-10 276Q100 214 210 272V340H-10Z" fill="#5FA66F"/></svg>';
+const h=S.header,D=h.days,role=TEAMS[0].role;
+// [day, letter, tile colour, text colour, screen colour, picture, what is said]
+const W=[['Monday','M','#F9BC15','#1B1F3B','#2A3990',svg('guide'),D.monday],['Tuesday','T','#C9301F','#fff','#F9BC15',svg('eye'),D.tuesday],['Wednesday','W','#2A3990','#fff','#C9301F',cup,D.wednesday],['Thursday','T','#1F7F3A','#fff','#F9BC15',svg('voice'),D.thursday],['Friday','F','#8E278F','#fff','#1F7F3A',svg('numbers'),D.friday],['Saturday','S','#1B1F3B','#fff','#8E278F',svg('loud'),D.saturday],['Sunday','S','#FFFDF8','#1B1F3B','#FFF3CC',sun,D.sunday]];
+---
+<section class="wk-hero lv" id="top"><b class="goname wk-name" aria-hidden="true">{role}</b>
+<div class="in"><div class="wk-tx"><span class="pill">{role}</span><h1><span>{h.line1}</span> <span>{h.line2}</span> <span>{h.line3}</span></h1>
+<div class="wk-days" role="group" aria-label="See what happens each day">{W.map(([d,l,c,t],i)=><button data-w={i} aria-label={d} aria-pressed={i===0?'true':'false'} style={`--c:${c};--t:${t}`}>{l}</button>)}</div>
+<div class="cta"><a class="btn" href="#talk">Talk to us</a><a class="btn alt" href="#brands">See our work</a></div></div>
+<div class="wk-stage"><div class="wk-hill"></div>
+<div class="wk-phone"><div class="wk-pk" set:html={bird('',{live:true})}/><div class="wk-body"><div class="wk-scr">{W.map(([d,,,,s,p,q],i)=><div class:list={['wk-post',{on:i===0}]} style={`--s:${s}`} data-q={q} set:html={p}/>)}</div><svg class="wk-heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C4 15 2 11 2 7.500Q2 2.500 7 2.500Q10 2.500 12 5.500Q14 2.500 17 2.500Q22 2.500 22 7.500C22 11 20 15 12 21Z"/></svg></div><b class="wk-say" id="wk-say">{W[0][6]}</b></div>
+<div class="wk-her" set:html={svg('social')}/></div></div></section>

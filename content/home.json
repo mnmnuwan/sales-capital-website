@@ -1,0 +1,341 @@
+{
+  "google": {
+    "title": "Sales Capital | Full stack digital agency in Colombo",
+    "description": "Social media, content, websites, a call centre, activations and paid media from one team. Results in 3 months, or we work free until we get there."
+  },
+  "intro": {
+    "film": "/intro.mp4",
+    "standin": true
+  },
+  "story": "Most brands hire one agency for social. Another for ads. Another for the website. And a call centre that has never met any of them. We put them all in one team, working on one number: yours.",
+  "services": {
+    "label": "Full stack, six services",
+    "heading": "From first look to final sale",
+    "phone": [
+      "/src/assets/work/rancrisp-devilled.webp",
+      "/src/assets/work/zara-heart.webp",
+      "/src/assets/work/harrow-fruit.webp",
+      "/src/assets/work/berry-easter.webp"
+    ],
+    "shoot": "/src/assets/work/rancrisp-crunch.webp",
+    "call": {
+      "customer": "Hello, do you have this in Nugegoda?",
+      "us": "We do. Shall I ask the shop to keep one for you?",
+      "reply": "Yes please!",
+      "saved": "New customer. Call back on Friday."
+    }
+  },
+  "brands": {
+    "label": "90+ brands so far",
+    "heading": "You probably bought from one of our clients today",
+    "logos": [
+      {
+        "name": "Unilever",
+        "logo": "/src/assets/brands/unilever.webp",
+        "group": "h"
+      },
+      {
+        "name": "Nestlé",
+        "logo": "/src/assets/brands/nestle.webp",
+        "group": "f"
+      },
+      {
+        "name": "Maliban",
+        "logo": "/src/assets/brands/maliban.webp",
+        "group": "f"
+      },
+      {
+        "name": "Fonterra",
+        "logo": "/src/assets/brands/fonterra.webp",
+        "group": "f"
+      },
+      {
+        "name": "Anchor",
+        "logo": "/src/assets/brands/anchor.webp",
+        "group": "f"
+      },
+      {
+        "name": "Hemas",
+        "logo": "/src/assets/brands/hemas.webp",
+        "group": "h"
+      },
+      {
+        "name": "Rancrisp",
+        "logo": "/src/assets/brands/rancrisp.webp",
+        "group": "f"
+      },
+      {
+        "name": "Atlas",
+        "logo": "/src/assets/brands/atlas.webp",
+        "group": "b"
+      },
+      {
+        "name": "Pizza Hut",
+        "logo": "/src/assets/brands/pizza-hut.webp",
+        "group": "r"
+      },
+      {
+        "name": "Arpico Supercentre",
+        "logo": "/src/assets/brands/arpico.webp",
+        "group": "r"
+      },
+      {
+        "name": "Astra",
+        "logo": "/src/assets/brands/astra.webp",
+        "group": "f"
+      },
+      {
+        "name": "HSBC",
+        "logo": "/src/assets/brands/hsbc.webp",
+        "group": "b"
+      },
+      {
+        "name": "Flora",
+        "logo": "/src/assets/brands/flora.webp",
+        "group": "f"
+      },
+      {
+        "name": "Taco Bell",
+        "logo": "/src/assets/brands/taco-bell.webp",
+        "group": "r"
+      },
+      {
+        "name": "Asian Paints",
+        "logo": "/src/assets/brands/asian-paints.webp",
+        "group": "h"
+      },
+      {
+        "name": "Ratthi",
+        "logo": "/src/assets/brands/ratthi.webp",
+        "group": "f"
+      },
+      {
+        "name": "Nawaloka Hospitals",
+        "logo": "/src/assets/brands/nawaloka.webp",
+        "group": "h"
+      },
+      {
+        "name": "SafetyKleen",
+        "logo": "/src/assets/brands/safetykleen.webp",
+        "group": "b"
+      },
+      {
+        "name": "Berry Much",
+        "logo": "/src/assets/brands/berry-much.webp",
+        "group": "f"
+      },
+      {
+        "name": "St. Clair’s",
+        "logo": "/src/assets/brands/st-clairs.webp",
+        "group": "f"
+      },
+      {
+        "name": "Bajaj",
+        "logo": "/src/assets/brands/bajaj.webp",
+        "group": "b"
+      },
+      {
+        "name": "Upfield",
+        "logo": "/src/assets/brands/upfield.webp",
+        "group": "f"
+      },
+      {
+        "name": "Harrow House",
+        "logo": "/src/assets/brands/harrow-house.webp",
+        "group": "r"
+      },
+      {
+        "name": "ICC",
+        "logo": "/src/assets/brands/icc.webp",
+        "group": "b"
+      },
+      {
+        "name": "Ruhunu Farms",
+        "logo": "/src/assets/brands/ruhunu-farms.webp",
+        "group": "f"
+      },
+      {
+        "name": "Safeguard",
+        "logo": "/src/assets/brands/safeguard.webp",
+        "group": "h"
+      },
+      {
+        "name": "DPMC",
+        "logo": "/src/assets/brands/dpmc.webp",
+        "group": "b"
+      },
+      {
+        "name": "Red Cow",
+        "logo": "/src/assets/brands/red-cow.webp",
+        "group": "f"
+      },
+      {
+        "name": "Fantasy Island",
+        "logo": "/src/assets/brands/fantasy-island.webp",
+        "group": "r"
+      },
+      {
+        "name": "ABC Pharma",
+        "logo": "/src/assets/brands/abcpharma.webp",
+        "group": "h"
+      },
+      {
+        "name": "Arpico Mattress",
+        "logo": "/src/assets/brands/arpico-mattress.webp",
+        "group": "h"
+      },
+      {
+        "name": "RDB",
+        "logo": "/src/assets/brands/rdb.webp",
+        "group": "b"
+      },
+      {
+        "name": "Polymate",
+        "logo": "/src/assets/brands/polymate.webp",
+        "group": "h"
+      },
+      {
+        "name": "The Little Gym",
+        "logo": "/src/assets/brands/little-gym.webp",
+        "group": "r"
+      },
+      {
+        "name": "Horizon Campus",
+        "logo": "/src/assets/brands/horizon-campus.webp",
+        "group": "b"
+      },
+      {
+        "name": "Informatics",
+        "logo": "/src/assets/brands/informatics.webp",
+        "group": "b"
+      }
+    ],
+    "quotes": [
+      {
+        "words": "Their initiatives have enhanced our brand affinity and increased our digital brand presence, amplified by designing that is of international standard.",
+        "name": "Harsha Wickramaratne",
+        "job": "Senior Manager Marketing, Rancrisp"
+      },
+      {
+        "words": "Effectively targeting our audience and driving qualified traffic, with valuable insights along the way.",
+        "name": "Oliver Roberts",
+        "job": "Head of Digital Marketing, SafetyKleen"
+      }
+    ]
+  },
+  "results": {
+    "label": "Real clients, real numbers",
+    "heading": "We climb until the number moves",
+    "steps": [
+      {
+        "number": "57%+",
+        "words": "more leads and conversions",
+        "source": "SafetyKleen, Europe. Google Search ads."
+      },
+      {
+        "number": "60%",
+        "words": "of 232 apartments sold in 18 months",
+        "source": "Residencies Kotte, by ICC. Meta, Google and YouTube."
+      },
+      {
+        "number": "Rs 700,000+",
+        "words": "in online conversion value every month",
+        "source": "Berry Much. Social media and online ordering."
+      }
+    ]
+  },
+  "guarantee": {
+    "label": "Our guarantee",
+    "heading": "Results in 3 months, or we work free until we get there",
+    "steps": [
+      {
+        "title": "We agree the number",
+        "words": "Enquiries, leads or online orders. It goes in your proposal, in writing."
+      },
+      {
+        "title": "We have 3 months",
+        "words": "The clock starts the day your campaign goes live."
+      },
+      {
+        "title": "We stay until you’re there",
+        "words": "If we miss it, our work is free from that day until we hit it."
+      }
+    ],
+    "note": "You keep covering the ad budget that goes to Google, Meta and the other platforms."
+  },
+  "work": {
+    "label": "Fresh from the studio",
+    "heading": "Some of our work, hung out to dry",
+    "pieces": [
+      {
+        "picture": "/src/assets/work/harrow-fruit.webp",
+        "client": "Harrow House",
+        "about": "Fruit drinks"
+      },
+      {
+        "picture": "/src/assets/work/rancrisp-devilled.webp",
+        "client": "Rancrisp",
+        "about": "Devilled cashew"
+      },
+      {
+        "picture": "/src/assets/work/zara-journey.webp",
+        "client": "Zara",
+        "about": "World Tourism Day"
+      },
+      {
+        "picture": "/src/assets/work/kotte.webp",
+        "client": "Residencies Kotte",
+        "about": "Apartments by ICC"
+      },
+      {
+        "picture": "/src/assets/work/berry-easter.webp",
+        "client": "Berry Much",
+        "about": "Easter"
+      },
+      {
+        "picture": "/src/assets/work/harrow-juice.webp",
+        "client": "Tropifrut",
+        "about": "Soursop juices"
+      },
+      {
+        "picture": "/src/assets/work/zara-heart.webp",
+        "client": "Zara",
+        "about": "Valentine’s Day"
+      },
+      {
+        "picture": "/src/assets/work/arpico.webp",
+        "client": "Arpico Mattress",
+        "about": "Mattress range"
+      },
+      {
+        "picture": "/src/assets/work/rancrisp-chips.webp",
+        "client": "Rancrisp",
+        "about": "Potato chips"
+      },
+      {
+        "picture": "/src/assets/work/oceanfront.webp",
+        "client": "Oceanfront",
+        "about": "Condominium launch"
+      },
+      {
+        "picture": "/src/assets/work/berry-newyear.webp",
+        "client": "Berry Much",
+        "about": "New year"
+      },
+      {
+        "picture": "/src/assets/work/zara-3in1.webp",
+        "client": "Zara",
+        "about": "3 in 1 coffee"
+      },
+      {
+        "picture": "/src/assets/work/rancrisp-crunch.webp",
+        "client": "Rancrisp",
+        "about": "Cashew range"
+      }
+    ]
+  },
+  "end": {
+    "heading": "Where do you want your brand to be in 3 months?",
+    "text": "Tell us the number. We’ll tell you honestly if we can get you there."
+  }
+}

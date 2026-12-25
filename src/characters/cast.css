@@ -1,0 +1,23 @@
+/* brand characters: they only move inside .run, and only walk inside .walk */
+.chr{display:block;overflow:visible}.c-flip .c-f{transform:translate(526px,0) scaleX(-1)}
+@media(prefers-reduced-motion:no-preference){
+.run .c-e{transform-box:fill-box;transform-origin:center;animation:c-e 4.8s infinite}.run .c-h{animation:c-h 3.4s infinite ease-in-out alternate}.run .c-b{animation:c-b 1.8s infinite ease-in-out alternate}.run .c-a{animation:c-a 2.2s infinite ease-in-out alternate}.run .c-p{animation:c-p 1.8s infinite ease-in-out alternate}.run .c-n{animation:c-n .8s infinite steps(2) alternate}
+.run.walk .c-all,.run .walk .c-all{animation:w-y .52s infinite ease-in-out}.run.walk .c-l,.run .walk .c-l{animation:w-l 1.04s infinite ease-in-out}.run.walk .c-s,.run .walk .c-s{animation:w-s 1.04s infinite ease-in-out}.run.walk .c-2,.run.walk .c-2 .c-s,.run .walk .c-2,.run .walk .c-2 .c-s{animation-delay:-.52s}
+.run.walk .c-k,.run .walk .c-k{animation:w-k 1.04s infinite ease-in-out}.run.walk .c-b,.run .walk .c-b{animation:none}.run.walk .c-a,.run .walk .c-a{animation:c-a 1.04s infinite ease-in-out alternate}.run.walk .c-p,.run .walk .c-p{animation-duration:.52s}
+}
+@keyframes c-e{0%,95%,100%{transform:scaleY(1)}97.5%{transform:scaleY(.1)}}@keyframes c-h{from{transform:rotate(1deg)}to{transform:rotate(-3deg)}}@keyframes c-b{to{transform:translateY(4px)}}@keyframes c-a{from{transform:rotate(1.5deg)}to{transform:rotate(-4deg)}}@keyframes c-p{from{transform:rotate(3deg)}to{transform:rotate(-3deg)}}@keyframes c-n{to{opacity:.2}}
+@keyframes w-y{0%,100%{transform:translateY(14px)}50%{transform:translateY(0)}}
+@keyframes w-l{0%,100%{transform:rotate(calc(var(--a)*-1))}50%{transform:rotate(var(--a))}}
+@keyframes w-s{0%,100%{transform:rotate(3deg)}25%{transform:rotate(6deg)}50%{transform:rotate(calc(var(--a)*1))}75%{transform:rotate(calc(var(--a)*2.3))}}
+@keyframes w-k{0%,100%{transform:skewX(2.5deg)}50%{transform:skewX(-2.5deg)}}
+.hush,.hush *{animation-play-state:paused!important}
+@media(prefers-reduced-motion:no-preference){.orb{animation:orb 80s infinite linear}}.orb{transform-origin:0 0}@keyframes orb{to{transform:rotate(360deg)}}
+/* the peacock: folded by default, open inside .pk-on */
+.pea{display:block;overflow:visible}.pk-f{transform-origin:272px 405px;transform:rotate(var(--c)) translateY(var(--d))}.pk-on .pk-f{transform:rotate(var(--o))}
+@media(prefers-reduced-motion:no-preference){.pk-f{transition:transform .85s cubic-bezier(.3,1.25,.5,1);transition-delay:calc(var(--i)*28ms)}
+.run .p-e{transform-box:fill-box;transform-origin:center;animation:p-e 4.4s infinite}.run .p-h{animation:p-h 2.8s infinite ease-in-out alternate}.run .p-c{animation:p-c 1.4s infinite ease-in-out alternate}.run .p-b{animation:p-b 1.7s infinite ease-in-out alternate}.run .p-w{animation:p-w 1.7s infinite ease-in-out alternate}.run .p-v{animation:p-v .5s infinite ease-in-out alternate}
+.run.step .p-l,.step .run .p-l{animation:p-l .84s infinite ease-in-out}.run.step .p-2,.step .run .p-2{animation-delay:-.42s}.step .run .p-h{animation:p-n .42s infinite ease-in-out}.step .run .p-b{animation:p-s .42s infinite ease-in-out}.step .run .p-t{transform-origin:272px 405px;animation:p-d .84s infinite ease-in-out}
+.joy .p-all{animation:p-j .9s infinite cubic-bezier(.3,0,.4,1)}.joy .p-w{animation:p-k .225s infinite ease-in-out alternate}.joy .p-t{transform-origin:272px 405px;animation:p-q .45s infinite ease-in-out alternate}}
+@keyframes p-e{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}@keyframes p-h{from{transform:rotate(-2deg)}to{transform:rotate(4deg)}}@keyframes p-c{from{transform:rotate(-4deg)}to{transform:rotate(5deg)}}@keyframes p-b{to{transform:translateY(4px)}}@keyframes p-w{to{transform:rotate(-4deg)}}@keyframes p-v{from{transform:rotate(-10deg)}to{transform:rotate(12deg)}}
+@keyframes p-l{0%,100%{transform:rotate(24deg)}50%{transform:rotate(-24deg)}}@keyframes p-n{0%,100%{transform:translateX(-5px)}50%{transform:translateX(7px)}}@keyframes p-s{0%,100%{transform:translateY(5px)}50%{transform:translateY(0)}}@keyframes p-d{0%,100%{transform:rotate(-1.5deg)}50%{transform:rotate(2deg)}}
+@keyframes p-j{0%,100%{transform:translateY(0)}45%{transform:translateY(-42px)}}@keyframes p-k{to{transform:rotate(38deg)}}@keyframes p-q{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}

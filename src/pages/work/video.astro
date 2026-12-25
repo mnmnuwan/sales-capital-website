@@ -1,0 +1,16 @@
+---
+// OUR WORK, VIDEO CONTENT: a television with a channel for each kind of video. Words and videos: content/work-video.json (change them on the editing screen)
+import WorkPage from '../../components/WorkPage.astro';import C from '../../../content/work-video.json';import {clip,time} from '../../pictures.js';import {bird} from '../../characters/peacock.js';import {svg} from '../../characters/cast.js';
+const HUE=[['#F9BC15','#1B1F3B'],['#C3E3F4','#1B1F3B'],['#2A3990','#fff'],['#1F7F3A','#fff'],['#8E278F','#fff'],['#FFF3CC','#1B1F3B'],['#1B1F3B','#fff']];
+const D=C.channels.map((c,i)=>({n:c.name,c:HUE[i%7][0],t:HUE[i%7][1],v:(c.videos||[]).map(v=>{const k=clip(v);return k&&{...k,t:v.title,b:v.brand,r:+(k.w/k.h).toFixed(4),l:time(k.s)}}).filter(Boolean)})).filter(c=>c.v.length),f=D[0].v[0];
+---
+<WorkPage page="video" C={C}>
+<section class="ow-hero tv-hero" id="top"><b class="goname" aria-hidden="true" style="color:#fff">Video content</b><div class="in"><div class="ow-tx"><span class="pill">Video content</span><h1><span>{C.header.line1}</span> <span>{C.header.line2}</span></h1></div>
+<div class="tv-ch" role="group" aria-label="Channels">{D.map((c,i)=><button data-ch={i} aria-pressed={i?'false':'true'} style={`--c:${c.c};--t:${c.t}`}><i>{i+1}</i><b>{c.n}</b></button>)}</div>
+<div class="tv-st"><div class="ow-fl"></div><div class="tv" id="tv" style={`--r:${f.r}`}><div class="ow-pk" set:html={bird('',{live:true})}/><div class="tv-bx"><div class="tv-sc" id="screen"><button class="tv-go" id="go" aria-label={`Play ${f.t}, ${f.b}`}><img src={f.img} alt=""><span aria-hidden="true"><svg viewBox="0 0 46 46"><circle cx="23" cy="23" r="23"/><path d="M18 13.500V32.500L33 23Z"/></svg></span></button><div class="tv-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div>
+<div class="tv-kn"><button id="prev" aria-label="Previous video"><svg viewBox="0 0 40 24"><path d="M38 12H4M14 2L3 12L14 22"/></svg></button><p id="now" role="status"><b>{f.t}</b><span>{f.b}{f.l&&`, ${f.l}`}</span></p><button id="next" aria-label="Next video"><svg viewBox="0 0 40 24"><path d="M2 12H36M26 2L37 12L26 22"/></svg></button></div></div><div class="tv-lg" aria-hidden="true"></div></div><div class="tv-her" set:html={svg('eye')}/></div></div></section>
+
+<section class="guide" id="guide"><div class="in"><h2>What’s on</h2></div><div class="gd-l">{D.map((c,i)=><div class="gd-r" style={`--c:${c.c};--t:${c.t}`}><h3><i>{i+1}</i>{c.n}</h3><ul tabindex="0" aria-label={c.n}>{c.v.map((v,j)=><li><button data-c={i} data-v={j} style={`--r:${v.r}`}><span class="gd-p">{v.img&&<img src={v.img} alt="" loading="lazy" decoding="async">}{v.l&&<em>{v.l}</em>}</span><b>{v.t}</b><small>{v.b}</small></button></li>)}</ul></div>)}</div></section>
+<script type="application/json" id="tv-d" set:html={JSON.stringify(D.map(c=>c.v)).replace(/</g,'\\u003c')}/>
+<script>import '../../scripts/tv.js';</script>
+</WorkPage>

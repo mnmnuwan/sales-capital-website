@@ -1,0 +1,40 @@
+---
+// Comparison page only: five ways to set the hero headline. Not part of the website.
+import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
+import '../characters/cast.css';import '../styles/home.css';
+import {svg,put} from '../characters/cast.js';import {bird} from '../characters/peacock.js';import {TEAMS} from '../data.js';
+const C={y:'#F9BC15',b:'#2A3990',r:'#C9301F',g:'#1F7F3A',p:'#8E278F',k:'#1B1F3B',w:'#FFFFFF',s:'#C3E3F4',c:'#FFF3CC'};
+const T=(t,x,y,s,f=C.k,a='')=>`<text x="${x}" y="${y}" font-size="${s}" fill="${f}" ${a}>${t}</text>`;
+const slab=(t,x,y,w,bg,f,r)=>`<g transform="rotate(${r} ${x+w/2} ${y+73})"><rect x="${x}" y="${y}" width="${w}" height="146" rx="34" fill="${bg}"/>${T(t,x+w/2,y+104,134,f,'text-anchor="middle"')}</g>`;
+const bar=(l,i,h,bg)=>`<rect x="${i*253}" y="${500-h}" width="241" height="${h}" rx="26" fill="${bg}"/>${T(l,i*253+120.5,500-h+112,186,C.w,'text-anchor="middle"')}`;
+const layers=[C.b,C.c,C.g,C.s,C.r,C.w];
+const looks=[
+{id:'a',n:'Solid block',d:'All four lines are stretched to the same width, so the words form one solid block.',w:1000,h:690,
+ s:T('Full stack',-8,193,284)+T('digital agency,',-4,342,186.500)+T('stacked to grow',-3,494,169)+T('your business.',-2,650,188.500)},
+{id:'b',n:'Stacked signs',d:'Each line is its own sign, piled up like the services beside it.',w:940,h:622,
+ s:slab('your business.',120,466,800,C.w,C.k,1.6)+slab('stacked to grow',20,316,880,C.r,C.w,-1.4)+slab('digital agency,',100,164,810,C.b,C.w,1.2)+slab('Full stack',40,14,580,C.k,C.y,-2)},
+{id:'c',n:'Growing chart',d:'The word “grow” becomes a rising bar chart. The rest of the headline stays plain.',w:1000,h:692,
+ s:T('Full stack digital agency,',-3,77,112)+T('stacked to',-3,212,150)+bar('g',0,152,C.b)+bar('r',1,196,C.r)+bar('o',2,254,C.g)+bar('w',3,378,C.p)+T('your business.',-2,652,188.500)},
+{id:'d',n:'Six layers deep',d:'“Full stack” sits on six coloured layers, one for each service.',w:1060,h:560,
+ s:layers.map((c,i)=>T('Full stack',-8+(6-i)*9,196+(6-i)*9,284,c)).join('')+T('Full stack',-8,196,284)+T('digital agency,',-4,414,186.500)+T('stacked to grow your business.',-2,528,88)},
+{id:'e',n:'Characters on the words',d:'The headline is a building, and your characters live on it.',w:1010,h:690,
+ s:`<g transform="translate(0 50)">`+T('Full stack',-4,150,170)+`<g transform="translate(705 218)">${put('eye',262)}</g><g transform="translate(868 218)">${put('loud',262)}</g>`+T('digital agency,',-4,302,170)+T('stacked to grow',-4,452,170)+T('your business.',-4,602,170)+'</g>'}];
+const ro=[-1.4,1.2,-1,1.5,-1.2,1],dx=[-7,9,-4,8,-6,5],line='Full stack digital agency, stacked to grow your business.',crew=['guide','eye','numbers','voice','loud'];
+---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Headline options</title><meta name="claude:search" content="Five ways to arrange the main headline on the Sales Capital home page, each shown full size in the real yellow header: solid block, stacked signs, growing chart, six layers deep, and characters on the words. Scroll or use the links to compare them."><meta name="robots" content="noindex">
+<style is:global>
+:root{--hd:56px}.jump{position:sticky;top:0;z-index:20;height:var(--hd);background:#fff;display:flex;gap:4px;align-items:center;justify-content:center;padding-inline:12px}.jump a{display:grid;place-items:center;min-width:44px;height:44px;padding-inline:12px;font-weight:600;font-size:16px;text-decoration:none;border-radius:22px}.jump a:hover{background:var(--cream)}
+.cap{background:#fff;padding:22px var(--pad)}.cap h2{font-size:38px;max-width:none}.cap p{margin-top:6px}
+.hero{padding-top:0;min-height:max(600px,calc(100svh - var(--hd)))}section.opt{scroll-margin-top:var(--hd)}
+.look{display:block;overflow:visible;width:min(100%,calc((100svh - var(--hd) - min(27vh,250px) - 150px)*var(--r)));height:auto;font-family:"Gemunu Libre","Arial Narrow",sans-serif;font-weight:700}
+#opt-e .look{width:min(100%,calc((100svh - var(--hd) - min(27vh,250px) - 135px)*var(--r)))}.top>div{pointer-events:none}.hero h1{line-height:1;font-size:16px}.cta>*{cursor:default}
+@media(max-width:899px){.look,#opt-e .look{width:100%}.jump .nm{display:none}.cap h2{font-size:32px}.cap{padding-inline:20px}.hero{min-height:0}.crew{margin-top:20px}}
+</style></head><body>
+<nav class="jump" aria-label="Headline options">{looks.map(l=><a href={`#opt-${l.id}`}><span>{l.id.toUpperCase()}<span class="nm">. {l.n}</span></span></a>)}</nav>
+<main>{looks.map(l=><section class="opt" id={`opt-${l.id}`}><div class="cap"><h2>{l.id.toUpperCase()}. {l.n}</h2><p>{l.d}</p></div>
+<div class="hero"><div class="in"><div class="tx"><h1 aria-label={line}><svg class="look" viewBox={`0 0 ${l.w} ${l.h}`} style={`--r:${l.w/l.h}`} aria-hidden="true" set:html={l.s}/></h1>
+<div class="cta"><span class="btn">Talk to us</span><span class="play"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24"/><path d="M19 14.500L35 24L19 33.500Z"/></svg>Watch our intro</span></div></div>
+<div class="tower"><div class="top run"><div set:html={bird('open')}/></div>{TEAMS.map((t,i)=><div class="pc" style={`--c:${t.c};--t:${t.t};--n:${5-i};--ro:${ro[i]}deg;--dx:${dx[i]}px`}><span>{t.bean}</span></div>)}</div>
+<div class="crew run" aria-hidden="true">{crew.filter(k=>l.id!=='e'||!['eye','loud'].includes(k)).map(k=><div set:html={svg(k)}/>)}</div>
+</div></div></section>)}</main></body></html>

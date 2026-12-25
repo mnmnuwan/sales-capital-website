@@ -1,0 +1,866 @@
+{
+  "google": {
+    "title": "Social media management in Sri Lanka | Sales Capital",
+    "description": "We plan it, make it, post it and answer the comments. See everything that goes into looking after a page, and the brands we do it for."
+  },
+  "header": {
+    "line1": "Your page,",
+    "line2": "looked after",
+    "line3": "every single day",
+    "days": {
+      "monday": "This week’s posts are ready",
+      "tuesday": "Smile, we’re filming!",
+      "wednesday": "Posted at 7, right on time",
+      "thursday": "Every comment gets an answer",
+      "friday": "This one’s working. Boost it!",
+      "saturday": "And we have a winner!",
+      "sunday": "Yes, even on Sunday"
+    }
+  },
+  "calendar": {
+    "photo": "/src/assets/photos/wall.webp",
+    "heading": "Posting is only one of 18 jobs",
+    "title": "One month on your page",
+    "everyday": "Comments, inbox messages and stories",
+    "jobs": {
+      "plan": {
+        "name": "Plan",
+        "jobs": [
+          {
+            "name": "Monthly content plan",
+            "line": "Every post agreed before the month starts"
+          },
+          {
+            "name": "Festival dates",
+            "line": "Avurudu, Vesak, Christmas. Never late"
+          },
+          {
+            "name": "Competitor watch",
+            "line": "What others in your market are posting"
+          }
+        ]
+      },
+      "make": {
+        "name": "Make",
+        "jobs": [
+          {
+            "name": "Post design",
+            "line": "Made for your brand, not from a template"
+          },
+          {
+            "name": "Reels and short videos",
+            "line": "Shot, cut and subtitled"
+          },
+          {
+            "name": "Captions",
+            "line": "In Sinhala, Tamil and English"
+          }
+        ]
+      },
+      "publish": {
+        "name": "Publish",
+        "jobs": [
+          {
+            "name": "Right time posting",
+            "line": "When your customers are on their phones"
+          },
+          {
+            "name": "Stories",
+            "line": "The small daily ones people forget"
+          },
+          {
+            "name": "Profile upkeep",
+            "line": "Photo, bio, links and opening hours"
+          }
+        ]
+      },
+      "reply": {
+        "name": "Reply",
+        "jobs": [
+          {
+            "name": "Comments",
+            "line": "Read and answered, every day"
+          },
+          {
+            "name": "Inbox messages",
+            "line": "Questions turned into enquiries"
+          },
+          {
+            "name": "Complaints",
+            "line": "Answered calmly, before they spread"
+          }
+        ]
+      },
+      "grow": {
+        "name": "Grow",
+        "jobs": [
+          {
+            "name": "Boosting",
+            "line": "Budget behind the posts already working"
+          },
+          {
+            "name": "Influencers",
+            "line": "Found, briefed and managed"
+          },
+          {
+            "name": "Contests",
+            "line": "Rules, winners and prizes handled"
+          }
+        ]
+      },
+      "report": {
+        "name": "Report",
+        "jobs": [
+          {
+            "name": "Monthly report",
+            "line": "What worked, in plain words"
+          },
+          {
+            "name": "Next steps",
+            "line": "What we will change, and why"
+          },
+          {
+            "name": "One person to call",
+            "line": "An account manager who knows your brand"
+          }
+        ]
+      }
+    }
+  },
+  "band": {
+    "heading": "Now see it on real pages",
+    "text": "Six brands. Tap any post to see the thinking behind it."
+  },
+  "brands": [
+    {
+      "name": "Rancrisp",
+      "sells": "Cashew nuts and chips",
+      "story": "Snacks are bought with the eyes first. So every post puts the nuts up front and lets you almost taste them.",
+      "profile": "/src/assets/brands/rancrisp.webp",
+      "fill": false,
+      "photo": "/src/assets/photos/rancrisp.webp",
+      "colour": "#25130C",
+      "words": "light",
+      "posts": [
+        {
+          "title": "Devilled cashew",
+          "idea": "The chillies fly at you, so you feel the heat before you read a word.",
+          "picture": "/src/assets/work/rancrisp-devilled.webp",
+          "pins": [
+            {
+              "words": "The jar is the biggest thing here. You know what to buy.",
+              "across": 22,
+              "down": 45
+            },
+            {
+              "words": "The name looks like it has heat in it.",
+              "across": 80,
+              "down": 44
+            },
+            {
+              "words": "Chillies break out of the frame.",
+              "across": 45,
+              "down": 24
+            }
+          ],
+          "moments": []
+        },
+        {
+          "title": "Reel: pick a side",
+          "idea": "Seven seconds, two flavours and no talking. You choose before it ends.",
+          "picture": "/src/assets/work/rancrisp-pick.webp",
+          "video": "/src/assets/reels/rancrisp-pick.mp4",
+          "pins": [],
+          "moments": [
+            {
+              "words": "It opens on two plain bowls, so you wait to see what they are.",
+              "second": 0
+            },
+            {
+              "words": "The bowls give way to the packs you will see in the shop.",
+              "second": 3
+            }
+          ]
+        },
+        {
+          "title": "Story: the smile",
+          "idea": "One cashew, turned the right way up, is a smile.",
+          "picture": "/src/assets/work/rancrisp-smile.webp",
+          "pins": [
+            {
+              "words": "The product is the joke, so nobody forgets it.",
+              "across": 51,
+              "down": 68
+            },
+            {
+              "words": "Two eyes, and the nut has a personality.",
+              "across": 50,
+              "down": 40
+            }
+          ],
+          "moments": []
+        },
+        {
+          "title": "Potato chips",
+          "idea": "Four flavours in one post, each with its own ingredients around it.",
+          "picture": "/src/assets/work/rancrisp-chips.webp",
+          "pins": [
+            {
+              "words": "Every flavour gets its own arrow.",
+              "across": 68,
+              "down": 20
+            },
+            {
+              "words": "Real ingredients, so the flavour is clear without reading.",
+              "across": 57,
+              "down": 56
+            }
+          ],
+          "moments": []
+        },
+        {
+          "title": "Story: spice or raw?",
+          "idea": "A question anyone can answer, so people do.",
+          "picture": "/src/assets/work/rancrisp-choice.webp",
+          "pins": [
+            {
+              "words": "The see-saw is level. We are not picking for you.",
+              "across": 50,
+              "down": 79
+            },
+            {
+              "words": "Three words to read, then your thumb takes over.",
+              "across": 50,
+              "down": 27
+            }
+          ],
+          "moments": []
+        },
+        {
+          "title": "Cashew range",
+          "idea": "The whole range lined up like a family photo.",
+          "picture": "/src/assets/work/rancrisp-crunch.webp",
+          "pins": [
+            {
+              "words": "Small to large, so there is one for everybody.",
+              "across": 63,
+              "down": 45
+            },
+            {
+              "words": "Three words. Nothing else to read.",
+              "across": 44,
+              "down": 87
+            }
+          ],
+          "moments": []
+        }
+      ]
+    },
+    {
+      "name": "Zara",
+      "sells": "Coffee and milk tea",
+      "story": "A tea and coffee brand can post the same cup all year. So we put the cup where life is happening, in Sinhala, Tamil and English.",
+      "profile": "/src/assets/faces/zara.webp",
+      "fill": true,
+      "photo": "/src/assets/photos/zara.webp",
+      "colour": "#2A1B12",
+      "words": "light",
+      "posts": [
+        {
+          "title": "The bus turn",
+          "idea": "Everyone here knows the rush for the next bus. Zara is the calm part of it.",
+          "picture": "/src/assets/work/zara-bus.webp",
+          "pins": [
+            {
+              "words": "The hand holds up a sachet the way you hold up a bus fare.",
+              "across": 29,
+              "down": 52
+            },
+            {
+              "words": "A real Sri Lankan bus, blurred, so your eye stays on the pack.",
+              "across": 70,
+              "down": 60
+            }
+          ],
+          "moments": []
+        },
+        {
+          "title": "Reel: cardamom tea",
+          "idea": "Leaves and pods circle the pack, then the whole range steps forward.",
+          "picture": "/src/assets/work/zara-cardamom.webp",
+          "video": "/src/assets/reels/zara-cardamom.mp4",
+          "pins": [],
+          "moments": [
+            {
+              "words": "The ingredients move first and catch your eye.",
+              "second": 0
+            },
+            {
+              "words": "One pack becomes many, right in the middle of the screen.",
+              "second": 4
+            }
+          ]
+        },
+        {
+          "title": "Christmas",
+          "idea": "A Christmas tree made of what goes in the cup.",
+          "picture": "/src/assets/work/zara-tree.webp",
+          "pins": [
+            {
+              "words": "Chocolate at the top.",
+              "across": 49,
+              "down": 44
+            },
+            {
+              "words": "Cardamom in the middle.",
+              "across": 49,
+              "down": 60
+            },
+            {
+              "words": "Coffee beans at the bottom, all held together with milk.",
+              "across": 49,
+              "down": 81
+            }
+          ],
+          "moments": []
+        },
+        {
+          "title": "Valentine’s Day",
+          "idea": "The splash of coffee turns into a heart.",
+          "picture": "/src/assets/work/zara-heart.webp",
+          "pins": [
+            {
+              "words": "The heart is the coffee itself.",
+              "across": 48,
+              "down": 20
+            },
+            {
+              "words": "The red cup carries the brand, so the logo can stay small.",
+              "across": 50,
+              "down": 78
+            }
+          ],
+          "moments": []
+        },
+        {
+          "title": "The road trip",
+          "idea": "Tea that comes along, wherever you stop.",
+          "picture": "/src/assets/work/zara-car.webp",
+          "pins": [
+            {
+              "words": "He is resting, not posing. That is the feeling we are selling.",
+              "across": 47,
+              "down": 63
+            },
+            {
+              "words": "The pack is there, but it does not shout.",
+              "across": 70,
+              "down": 82
+            }
+          ],
+          "moments": []
+        },
+        {
+          "title": "Avurudu",
+          "idea": "The New Year table, with Zara already on it.",
+          "picture": "/src/assets/work/zara-avurudu.webp",
+          "pins": [
+            {
+              "words": "The oil lamp says Avurudu before the words do.",
+              "across": 15,
+              "down": 18
+            },
+            {
+              "words": "Three flavours sit with the kavum and kokis, like they belong.",
+              "across": 63,
+              "down": 81
+            }
+          ],
+          "moments": []
+        }
+      ]
+    },
+    {
+      "name": "Bing Chun",
+      "sells": "Bubble tea",
+      "story": "A new shop was opening in Panadura. Instead of just announcing it, we made the town guess, one post at a time.",
+      "profile": "/src/assets/faces/bingchun.webp",
+      "fill": true,
+      "photo": "/src/assets/photos/bingchun.webp",
+      "colour": "#9FBBC5",
+      "words": "dark",
+      "posts": [
+        {
+          "title": "The first hint",
+          "idea": "Something is coming. We say the town, and nothing more.",
+          "picture": "/src/assets/work/bing-cool.webp",
+          "pins": [
+            {
+              "words": "The map pin is made of bubble tea pearls.",
+              "across": 50,
+              "down": 53
+            },
+            {
+              "words": "The mascot is in every post, so people start to know him.",
+              "across": 76,
+              "down": 55
+            }
+          ],
+          "moments": []
+        },
+        {
+          "title": "Guess the town",
+          "idea": "A landmark is a clue only local people will get.",
+          "picture": "/src/assets/work/bing-town.webp",
+          "pins": [
+            {
+              "words": "The clock tower. If you live there, you know.",
+              "across": 20,
+              "down": 40
+            },
+            {
+              "words": "He is running, so it feels like it is happening now.",
+              "across": 53,
+              "down": 53
+            }
+          ],
+          "moments": []
+        },
+        {
+          "title": "Reel: one cup, many places",
+          "idea": "The cup stays still while the world behind it changes.",
+          "picture": "/src/assets/work/bingchun-cup.webp",
+          "video": "/src/assets/reels/bingchun-cup.mp4",
+          "pins": [],
+          "moments": [
+            {
+              "words": "An office, a garden, a living room. There is a place for everyone.",
+              "second": 0
+            },
+            {
+              "words": "The mascot tells you where it is coming.",
+              "second": 9
+            }
+          ]
+        },
+        {
+          "title": "But where?",
+          "idea": "Now there is a prize for finding the exact spot.",
+          "picture": "/src/assets/work/bing-where.webp",
+          "pins": [
+            {
+              "words": "25 vouchers, so there is a reason to comment.",
+              "across": 44,
+              "down": 63
+            },
+            {
+              "words": "The clock tower is back as a clue.",
+              "across": 87,
+              "down": 47
+            }
+          ],
+          "moments": []
+        },
+        {
+          "title": "One day to go",
+          "idea": "The shop is right there, still under its cover.",
+          "picture": "/src/assets/work/bing-oneday.webp",
+          "pins": [
+            {
+              "words": "A covered shop makes you want to look under it.",
+              "across": 49,
+              "down": 53
+            },
+            {
+              "words": "A countdown gives people a reason to come back tomorrow.",
+              "across": 50,
+              "down": 18
+            }
+          ],
+          "moments": []
+        },
+        {
+          "title": "Grand opening",
+          "idea": "The bubble bursts, and the doors are open.",
+          "picture": "/src/assets/work/bing-open.webp",
+          "pins": [
+            {
+              "words": "He breaks out of the bubble from the very first post.",
+              "across": 48,
+              "down": 53
+            },
+            {
+              "words": "After all that guessing, the full address.",
+              "across": 50,
+              "down": 91
+            }
+          ],
+          "moments": []
+        }
+      ]
+    },
+    {
+      "name": "Harrow House",
+      "sells": "Tea, drinks and pantry food",
+      "story": "One shop, many products, from tea to cinnamon. So each one gets its own little scene.",
+      "profile": "/src/assets/brands/harrow-house.webp",
+      "fill": false,
+      "photo": "/src/assets/photos/harrow.webp",
+      "colour": "#121A15",
+      "words": "light",
+      "posts": [
+        {
+          "title": "The tea cup",
+          "idea": "The estate grows right out of the cup.",
+          "picture": "/src/assets/work/harrow-cup.webp",
+          "pins": [
+            {
+              "words": "You meet the person who picks the tea.",
+              "across": 52,
+              "down": 42
+            },
+            {
+              "words": "Hills and cup are one picture, so the story takes a second.",
+              "across": 48,
+              "down": 69
+            }
+          ],
+          "moments": []
+        },
+        {
+          "title": "Reel: iced tea",
+          "idea": "Every flavour gets its own colour and its own word.",
+          "picture": "/src/assets/work/harrow-icedtea.webp",
+          "video": "/src/assets/reels/harrow-icedtea.mp4",
+          "pins": [],
+          "moments": [
+            {
+              "words": "Red for strawberry. You could follow it with the sound off.",
+              "second": 1.5
+            },
+            {
+              "words": "The colour changes on every flavour, so you keep watching.",
+              "second": 4
+            }
+          ]
+        },
+        {
+          "title": "Cinnamon",
+          "idea": "We show what you will bake, not only what you will buy.",
+          "picture": "/src/assets/work/harrow-rolls.webp",
+          "pins": [
+            {
+              "words": "You want the rolls first.",
+              "across": 65,
+              "down": 69
+            },
+            {
+              "words": "Then you see the jar standing next to them.",
+              "across": 31,
+              "down": 66
+            }
+          ],
+          "moments": []
+        },
+        {
+          "title": "The teaser",
+          "idea": "A bottle built out of fruit, before anyone had seen the real one.",
+          "picture": "/src/assets/work/harrow-fruit.webp",
+          "pins": [
+            {
+              "words": "You see a bottle, but there is no bottle.",
+              "across": 48,
+              "down": 48
+            },
+            {
+              "words": "It says get ready, and gives nothing away.",
+              "across": 50,
+              "down": 94
+            }
+          ],
+          "moments": []
+        },
+        {
+          "title": "The launch",
+          "idea": "Now the real bottles, with the fruit still flying.",
+          "picture": "/src/assets/work/harrow-juice.webp",
+          "pins": [
+            {
+              "words": "Same fruit as the teaser, so people connect the two.",
+              "across": 55,
+              "down": 45
+            },
+            {
+              "words": "The order number is on the post itself.",
+              "across": 78,
+              "down": 96
+            }
+          ],
+          "moments": []
+        },
+        {
+          "title": "Easter",
+          "idea": "The egg opens, and the whole shop is inside.",
+          "picture": "/src/assets/work/harrow-easter.webp",
+          "pins": [
+            {
+              "words": "Many products in one post, and it still looks tidy.",
+              "across": 31,
+              "down": 56
+            },
+            {
+              "words": "A greeting first. No offer, no hard sell.",
+              "across": 72,
+              "down": 52
+            }
+          ],
+          "moments": []
+        }
+      ]
+    },
+    {
+      "name": "Rebecaa Lee",
+      "sells": "Baby care",
+      "story": "Baby brands mostly talk about products. We talk about the small moments at home, and dads get a turn too.",
+      "profile": "/src/assets/faces/rebecaa.webp",
+      "fill": true,
+      "photo": "/src/assets/photos/rebecaa.webp",
+      "colour": "#C9D2D0",
+      "words": "dark",
+      "posts": [
+        {
+          "title": "Bath time",
+          "idea": "Dad does the bath, and it is the best part of the day.",
+          "picture": "/src/assets/work/baby-bath.webp",
+          "pins": [
+            {
+              "words": "A dad, where most baby posts would show a mum.",
+              "across": 48,
+              "down": 43
+            },
+            {
+              "words": "The soap is at the edge of the bath, where it would really be.",
+              "across": 29,
+              "down": 76
+            }
+          ],
+          "moments": []
+        },
+        {
+          "title": "Super dad",
+          "idea": "A to-do list every new father knows.",
+          "picture": "/src/assets/work/baby-dad.webp",
+          "pins": [
+            {
+              "words": "The photo is quiet, black and white, with no product in it.",
+              "across": 28,
+              "down": 56
+            },
+            {
+              "words": "The ticks make it quick to read, and easy to share.",
+              "across": 93,
+              "down": 39
+            }
+          ],
+          "moments": []
+        },
+        {
+          "title": "Floral cologne",
+          "idea": "You can almost smell it from the picture.",
+          "picture": "/src/assets/work/baby-cologne.webp",
+          "pins": [
+            {
+              "words": "The laugh does the selling.",
+              "across": 73,
+              "down": 53
+            },
+            {
+              "words": "Pink pack, pink petals, pink light. One mood all over.",
+              "across": 34,
+              "down": 69
+            }
+          ],
+          "moments": []
+        },
+        {
+          "title": "Avurudu",
+          "idea": "A new year, and a new member of the family.",
+          "picture": "/src/assets/work/baby-avurudu.webp",
+          "pins": [
+            {
+              "words": "The family sits inside the shape of the logo.",
+              "across": 54,
+              "down": 44
+            },
+            {
+              "words": "Erabadu flowers, which bloom at Avurudu.",
+              "across": 90,
+              "down": 52
+            }
+          ],
+          "moments": []
+        },
+        {
+          "title": "Herbal cream",
+          "idea": "One happy baby, up close.",
+          "picture": "/src/assets/work/baby-cream.webp",
+          "pins": [
+            {
+              "words": "Eyes this big stop anyone who is scrolling.",
+              "across": 54,
+              "down": 39
+            },
+            {
+              "words": "Aloe next to the bottle shows what is inside.",
+              "across": 89,
+              "down": 81
+            }
+          ],
+          "moments": []
+        },
+        {
+          "title": "Herbal range",
+          "idea": "The full range, standing together.",
+          "picture": "/src/assets/work/baby-herbal.webp",
+          "pins": [
+            {
+              "words": "Green packs on the brand’s blue, so they stand out.",
+              "across": 48,
+              "down": 60
+            },
+            {
+              "words": "The herbs are in front, where you can see them.",
+              "across": 44,
+              "down": 79
+            }
+          ],
+          "moments": []
+        }
+      ]
+    },
+    {
+      "name": "Oceanfront",
+      "sells": "Apartments",
+      "story": "People buy the life before they buy the apartment. So every post starts with how it feels to live there.",
+      "profile": "/src/assets/faces/oceanfront.webp",
+      "fill": true,
+      "photo": "/src/assets/photos/oceanfront.webp",
+      "colour": "#1D2944",
+      "words": "light",
+      "posts": [
+        {
+          "title": "The pool",
+          "idea": "You are standing at the edge of the water at sunset.",
+          "picture": "/src/assets/work/ocean-pool.webp",
+          "pins": [
+            {
+              "words": "The water starts at your feet, so you are in the picture.",
+              "across": 73,
+              "down": 68
+            },
+            {
+              "words": "Six words, and then you go back to looking.",
+              "across": 49,
+              "down": 84
+            }
+          ],
+          "moments": []
+        },
+        {
+          "title": "City and sea",
+          "idea": "One line for both sides of the building.",
+          "picture": "/src/assets/work/ocean-city.webp",
+          "pins": [
+            {
+              "words": "The tower stands between the two, just like the words say.",
+              "across": 66,
+              "down": 53
+            },
+            {
+              "words": "City and sea are handwritten, so you catch them first.",
+              "across": 28,
+              "down": 36
+            }
+          ],
+          "moments": []
+        },
+        {
+          "title": "The bedroom",
+          "idea": "You wake up, and the sea is right there.",
+          "picture": "/src/assets/work/ocean-window.webp",
+          "pins": [
+            {
+              "words": "The window is the brightest thing in the room.",
+              "across": 47,
+              "down": 40
+            },
+            {
+              "words": "The words say the one thing the picture cannot: it is home.",
+              "across": 50,
+              "down": 81
+            }
+          ],
+          "moments": []
+        },
+        {
+          "title": "The living room",
+          "idea": "The same home, in the evening.",
+          "picture": "/src/assets/work/ocean-lounge.webp",
+          "pins": [
+            {
+              "words": "Warm lamps and cushions, so it feels lived in.",
+              "across": 36,
+              "down": 58
+            },
+            {
+              "words": "The sea is still there, at the side.",
+              "across": 91,
+              "down": 48
+            }
+          ],
+          "moments": []
+        },
+        {
+          "title": "The gym",
+          "idea": "Even the treadmill gets a view.",
+          "picture": "/src/assets/work/ocean-gym.webp",
+          "pins": [
+            {
+              "words": "The machines face out over the city.",
+              "across": 77,
+              "down": 73
+            },
+            {
+              "words": "Live and train sit together in one line.",
+              "across": 61,
+              "down": 25
+            }
+          ],
+          "moments": []
+        },
+        {
+          "title": "The building",
+          "idea": "The full tower, once you already want to live in it.",
+          "picture": "/src/assets/work/ocean-front.webp",
+          "pins": [
+            {
+              "words": "Lit by the evening sun, floor by floor.",
+              "across": 49,
+              "down": 53
+            },
+            {
+              "words": "The sea is the front yard, as the line says.",
+              "across": 50,
+              "down": 84
+            }
+          ],
+          "moments": []
+        }
+      ]
+    }
+  ],
+  "end": {
+    "photo": "/src/assets/photos/end.webp",
+    "heading": "Add another piece to your stack"
+  }
+}

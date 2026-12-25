@@ -1,0 +1,8 @@
+---
+import H from '../../content/home.json';import {pic} from '../pictures.js';
+import {svg} from '../characters/cast.js';import {WORKS} from '../data.js';
+---
+<section class="work sx" id="work" data-line="wire"><div class="in"><span class="pill" style="--a:-2deg">{H.work.label}</span><h2 data-up>{H.work.heading}</h2></div>
+<div class="rail" id="rail" tabindex="0" role="group" aria-label="Samples of our work. Drag or scroll sideways."><ul>{H.work.pieces.map(({picture,client:c,about:w})=>{const m=pic(picture);return <li><button data-full={m.src} data-cap={`${c}. ${w}`}><i aria-hidden="true"></i><i aria-hidden="true"></i><img src={m.src} width={m.width} height={m.height} alt={`${c}, ${w}`} loading="lazy" draggable="false"><span><b>{c}</b>{w}</span></button></li>})}</ul></div>
+<div class="in ft-w"><p>Drag the line, or tap a piece to see it bigger.</p><div class="ar"><button id="w-l" aria-label="Previous work"><svg viewBox="0 0 40 24"><path d="M38 12H4M14 2L3 12L14 22"/></svg></button><button id="w-r" aria-label="More work"><svg viewBox="0 0 40 24"><path d="M2 12H36M26 2L37 12L26 22"/></svg></button></div></div>
+<div class="in see-all"><b>See it all</b>{WORKS.map(([n,s,,c,t])=><a href={`/work/${s}/`} data-svc={'work-'+s} data-name={n} style={`--c:${c};--t:${t}`}>{n}</a>)}</div></section>

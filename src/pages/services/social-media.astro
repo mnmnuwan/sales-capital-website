@@ -1,0 +1,39 @@
+---
+// SOCIAL MEDIA MANAGEMENT. Words, pictures and videos: content/social-media.json (change them on the editing screen)
+import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
+import '../../characters/cast.css';import '../../styles/home.css';import '../../styles/social.css';import '../../styles/week.css';
+import {PAGES_READY,PHONE,TEL,wa} from '../../config.js';import {SCOPE} from '../../social.js';import {feed,work} from '../../post.js';
+import Nav from '../../components/Nav.astro';import SocialHero from '../../components/SocialHero.astro';import {TEAMS} from '../../data.js';import Foot from '../../components/Foot.astro';
+import S from '../../../content/social-media.json';import {pic,film} from '../../pictures.js';
+const J=SCOPE.flatMap(([g,c,t,j],gi)=>j.map(([n,d])=>({g,c,t,gi,n,d})));
+const C=S.brands.map(b=>({n:b.name,k:b.sells,s:b.story,[b.fill?'a':'l']:pic(b.profile).src,p:b.posts.map(p=>{const m=pic(p.picture),v=film(p.video);return {f:m.src,w:m.width,h:m.height,v,t:p.title,i:p.idea,x:v?(p.moments||[]).map(n=>[n.second,'',n.words]):(p.pins||[]).map(n=>[n.across,n.down,n.words])}})}));
+// post.js writes these straight into the page, so signs like < and " are made safe first
+const safe=v=>typeof v==='string'?v.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])):Array.isArray(v)?v.map(safe):v&&typeof v==='object'?Object.fromEntries(Object.entries(v).map(([k,x])=>[k,safe(x)])):v,X=safe(C);
+const msg=wa('Hello Sales Capital, I’d like to talk about social media management.');
+const {title:t,description:d}=S.google;
+const wall=pic(S.calendar.photo),end=pic(S.end.photo);
+---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{t}</title><meta name="description" content={d}><meta property="og:title" content={`${S.header.line1} ${S.header.line2} ${S.header.line3}`}><meta property="og:description" content={d}><meta name="theme-color" content="#C3E3F4"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><script is:inline>document.documentElement.classList.add('js')</script></head>
+<body data-ready={PAGES_READY.join(' ')}><a class="skip" href="#main">Skip to the page</a>
+<Nav home="/"/>
+<main id="main">
+<SocialHero/>
+
+<section class="sm-wall" id="scope"><img class="sm-pic" src={wall.src} width={wall.width} height={wall.height} alt="" loading="lazy"><div class="in">
+<div class="sm-cal" id="cal"><div class="sm-rings" aria-hidden="true">{Array.from({length:14},()=><i></i>)}</div><div class="sm-calh"><b>{S.calendar.title}</b></div><div class="sm-days">{Array.from({length:28},(_,d)=>{const k=(d*7)%18,j=J[k];return <button data-j={k} data-g={j.gi} data-d={d+1} aria-pressed="false" aria-label={`Day ${d+1}: ${j.n}`} style={`--c:${j.c};--t:${j.t};--i:${d}`}><b>{d+1}</b><span>{j.n}</span></button>})}</div><p class="sm-ev"><b>Every day</b> {S.calendar.everyday}</p></div>
+<div class="sm-side"><h2>{S.calendar.heading}</h2><div class="sm-gs" role="group" aria-label="Show one kind of job on the calendar">{SCOPE.map(([g,c,t,j],i)=><button data-g={i} aria-pressed="false" style={`--c:${c};--t:${t}`}><b>{g}</b><span>{j.map(x=>x[0]).join(', ')}</span></button>)}</div><div class="sm-note" id="note" role="status"><b>Pick a day</b><span>See what we do for your page that day.</span></div></div>
+</div></section>
+
+<section class="sm-mid"><div class="in"><h2>{S.band.heading}</h2><p>{S.band.text}</p></div></section>
+
+<section class="sm-run" id="brands" aria-label="Brands we look after">
+<div class="sm-hold"><div class="sm-ph" id="phone"><div class="sm-sc" data-screen set:html={feed(X[0])}/></div></div>
+<div class="sm-list">{C.map((c,i)=>{const b=S.brands[i],p=pic(b.photo);return <article data-b={i} style={`--tone:${b.colour};--fg:${b.words==='light'?'#fff':'#1B1F3B'}`}><div class="sm-bg"><img src={p.src} width={p.width} height={p.height} alt="" loading="lazy"></div>
+<div class="sm-a" data-step="a"><h3>{c.n}</h3><small>{c.k}</small><p>{c.s}</p><div class="sm-ph sm-in"><div class="sm-sc" data-screen set:html={feed(X[i])}/></div></div>
+<div class="sm-w" data-step="w" set:html={work(X[i],0)}/></article>})}</div></section>
+
+<section class="sm-end" id="talk"><img class="sm-pic" src={end.src} width={end.width} height={end.height} alt="" loading="lazy"><div class="in"><div><h2>{S.end.heading}</h2><nav class="sm-more" aria-label="Our other services">{TEAMS.filter(x=>x.page!=='social-media').map((x,i)=><a href={`/services/${x.page}/`} data-svc={x.page+'-page'} data-name={x.role} style={`--c:${x.c};--t:${x.t};--q:${[-1.2,1,-.8,1.2,-1][i]}deg;--x:${[0,14,4,18,6][i]}px`}><b>{x.role}</b><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M3 12H36M26 3L36 12L26 21"/></svg></a>)}</nav><div class="cta"><a class="btn" target="_blank" rel="noopener" href={msg}>Message us on WhatsApp</a><a class="btn alt" href={'tel:'+TEL}>Call {PHONE}</a></div></div></div></section>
+</main><Foot/>
+<script type="application/json" id="sm-d" set:html={JSON.stringify({J,C:X}).replace(/</g,'\\u003c')}></script>
+<script>import '../../scripts/social.js';</script></body></html>
