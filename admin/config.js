@@ -20,6 +20,12 @@ const job=(name,label)=>group(name,label,[words('name','Group name',10),list('jo
 const day=(name,label)=>words(name,label,34);
 const tab=(name,label)=>group(name,label,[words('name','Word on the tab',9),words('says','What is said when it works',30)]);
 
+// short samples on the content page: a few silent seconds are cut out of the video by themselves
+const turned=(name,label)=>group(name,label,[words('name','Word on the stage',9),words('says','What the person watching says',34)]);
+const from={name:'from',label:'Start the 4 seconds at which second?',widget:'number',value_type:'float',min:0,max:3600,hint:'Pick a moment without a price or a phone number on it.'};
+const sampleOf=()=>[words('title','Name of the video',34),words('brand','Brand',24),clip({required:true}),from];
+const pictures=(name,label,folder,min,max)=>({name,label,label_singular:'picture',widget:'list',min,max,field:picture('picture','Picture',folder,1400)});
+
 CMS.init({config:{
  load_config_file:false,
  // ONLINE LOGIN: saves go to this private GitHub project, and the website rebuilds itself
@@ -67,6 +73,26 @@ CMS.init({config:{
   group('demos','The small demos',[picture('photo','Background photo','photos',2000,{hint:'A light, calm photo.'}),words('heading','Heading',34),words('text','Text',70)]),
   group('needs','The checklist',[picture('photo','Background photo','photos',2000,{hint:'A dark, calm photo.'}),words('heading','Heading',30),words('text','Text',80),
    list('list','Things to tick','thing',[words('need','What they tick',28),words('message','The same in the WhatsApp message',50,{hint:'It follows the words "I need a website that can".'}),words('website','Website where we did it',26),words('link','Address',140,{pattern:['^https://.+','Start with https://']}),long('text','What it does there',110),picture('picture','Picture','web',1440)],{min:4,max:12,summary:'{{need}}',thumbnail:'picture'})]),
+  endOf,google]},
+ {name:'content',label:'Content development page',icon:'movie',file:'content/content-development.json',format:'json',fields:[
+  group('header','Header',[words('line1','Headline, first line',12),words('line2','Headline, second line',12),words('line3','Headline, third line',12),group('tabs','The five things on the stage',[turned('video','Video'),turned('podcast','Podcast'),turned('post','Post'),turned('hoarding','Hoarding'),turned('pack','Pack')])]),
+  group('videos','Kinds of video',[picture('photo','Background photo','photos',2000,{hint:'It is darkened by itself.'}),words('heading','Heading',34),words('text','Text',90),
+   list('kinds','Kinds of video on the timeline','kind',[words('name','Name',13),words('text','One line about it',80),list('videos','Samples','sample',sampleOf(),{min:1,max:3,summary:'{{title}}, {{brand}}',hint:'Three upright videos fit side by side. For wide films, use two.'})],{min:3,max:8,summary:'{{name}}',hint:'Drag to change the order.'})]),
+  group('film','Drawn first, then filmed',[words('heading','Heading',34),long('text','Text',160),words('credit','Name of the film and client',80),list('scenes','Scenes','scene',[words('name','Name of the scene',16),picture('drawing','The drawing','content',1400),clip({required:true}),from],{min:1,max:5,summary:'{{name}}',thumbnail:'drawing'})]),
+  group('graphics','Graphics',[picture('photo','Background photo','photos',2000,{hint:'A light, calm photo.'}),words('heading','Heading',40),
+   group('posts','Posts',[words('heading','Heading',20),words('text','Text',90),pictures('list','Posts in the pile','posts',3,12)]),
+   group('banners','Web banners',[words('heading','Heading',20),words('text','Text',90),list('list','Banners','banner',[words('name','Name of the space',10),picture('picture','Banner','content',1456,{hint:'Use the real size, such as 728 by 90. The size is shown on the page.'})],{min:2,max:6,summary:'{{name}}',thumbnail:'picture'})]),
+   group('stories','Stories',[words('heading','Heading',20),words('text','Text',60),pictures('list','Stories','content',2,8)]),
+   group('moving','Moving posts',[words('heading','Heading',20),words('text','Text',60),list('videos','Two animations','animation',sampleOf(),{...fixed,summary:'{{title}}, {{brand}}'})]),
+   group('languages','Three languages',[words('heading','Heading',20),words('text','Text',70),picture('sinhala','Sinhala','content',1000),picture('tamil','Tamil','content',1000),picture('english','English','content',1000)])]),
+  group('branding','The hoarding',[picture('photo','Background photo','photos',2000,{hint:'A wide photo of a city or a road. The words sit on the left.'}),words('heading','Heading',30),words('text','Text',70),words('note','Small note',80),list('hoardings','Designs','design',[words('name','Name',18),picture('picture','Design','content',1600,{hint:'The hoarding takes the shape of the design.'})],{min:2,max:7,summary:'{{name}}',thumbnail:'picture'})]),
+  group('table','Printed things',[picture('photo','Background photo','photos',2000,{hint:'A dark, calm photo.'}),words('heading','Heading',40),
+   group('banner','Shop banner',[words('heading','Heading',20),words('text','Text',60),picture('picture','Picture (square)','content',1000)]),
+   group('card','Loyalty card',[words('heading','Heading',20),words('text','Text',60),picture('front','Front','content',1000),picture('back','Back','content',1000)]),
+   group('vouchers','Vouchers',[words('heading','Heading',20),words('text','Text',60),picture('picture','Picture','content',1000)]),
+   group('shirts','T-shirts',[words('heading','Heading',20),words('text','Text',60),pictures('list','Four T-shirts','content',4,4)]),
+   group('packs','Packaging',[words('heading','Heading',20),words('text','Text',70),pictures('list','Three packs','content',3,3)])]),
+  group('order','The sentence people fill in',[words('heading','Heading',34),{name:'things',label:'I need ...',label_singular:'choice',widget:'list',min:2,max:14,field:words('thing','Choice',34)},{name:'reasons',label:'for ...',label_singular:'choice',widget:'list',min:2,max:10,field:words('reason','Choice',34)}]),
   endOf,google]},
  {name:'work-posts',label:'Our work: social media posts',icon:'grid_view',file:'content/work-posts.json',format:'json',fields:[
   group('header','Header',[words('line1','After the number of posts',12,{hint:'The number counts itself.'}),words('line2','Second line',18)]),
