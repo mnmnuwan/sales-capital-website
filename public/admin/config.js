@@ -22,7 +22,7 @@ const day=(name,label)=>words(name,label,34);
 CMS.init({config:{
  load_config_file:false,
  // ONLINE LOGIN: saves go to this private GitHub project, and the website rebuilds itself
- backend:{name:'github',repo:'mnmnuwan/sales-capital-website',branch:'main'},
+ backend:{name:'github',repo:'mnmnuwan/sales-capital-website',branch:'main',auth_methods:['token']},
  site_url:location.origin,display_url:location.origin,logo:{src:'/admin/logo.png'},app_title:'Edit the website',
  media_folder:'/src/assets/work',public_folder:'/src/assets/work',
  editor:{preview:false},output:{json:{indent_style:'space',indent_size:2}},
