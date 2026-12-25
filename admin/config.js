@@ -18,6 +18,7 @@ const service=(name,label)=>group(name,label,[words('name','Name of the service'
  group('first','First smaller service',[words('name','Name',30),words('line','One line about it',50)]),group('second','Second smaller service',[words('name','Name',30),words('line','One line about it',50)])]);
 const job=(name,label)=>group(name,label,[words('name','Group name',10),list('jobs','The three jobs','job',[words('name','Job',26),words('line','One line about it',50)],{...fixed,summary:'{{name}}'})]);
 const day=(name,label)=>words(name,label,34);
+const tab=(name,label)=>group(name,label,[words('name','Word on the tab',9),words('says','What is said when it works',30)]);
 
 CMS.init({config:{
  load_config_file:false,
@@ -57,6 +58,16 @@ CMS.init({config:{
    ],{min:3,max:6,summary:'{{title}}',thumbnail:'picture',hint:'Six posts fill the phone.'})],{min:1,max:8,summary:'{{name}}',thumbnail:'photo'}),
   group('end','End of the page',[picture('photo','Background photo','photos',2000,{hint:'A wide photo. The words sit on the left, so keep that side calm.'}),words('heading','Heading',40)]),
   google]},
+ {name:'web',label:'Web development page',icon:'web',file:'content/web-development.json',format:'json',fields:[
+  group('header','Header',[words('line1','Headline, first line',12),words('line2','Headline, second line',12),words('line3','Headline, third line',12),group('tabs','The five tabs of the cartoon window',[tab('shop','Shop'),tab('map','Map'),tab('booking','Booking'),tab('homes','Homes'),tab('colours','Colours')])]),
+  group('fly','The flight through the websites',[words('line1','Opening, first line',12,{pattern:['[oO]','Use a word with the letter o in it'],hint:'The first letter o becomes the hole you fly through.'}),words('line2','Opening, second line',12),words('hint','Small line under it',50),words('closing','Words at the end',34)]),
+  list('websites','Websites','website',[words('name','Website',26),words('kind','What it is',28,{hint:'A note for you. It is not shown on the page.'}),words('link','Address',120,{pattern:['^https://.+','Start with https://']}),long('story','One line about it',90),{name:'colour',label:'Colour behind the words',widget:'color',hint:'Keep it dark, because the words on it are white.'},
+   picture('background','Photo behind it','web',2000,{hint:'A wide photo without words, at least 1900 pixels across. It is darkened by itself.'}),picture('window','Picture of the website','web',1440,{hint:'A screenshot of the first screen, 1440 across and 900 down.'}),
+   list('parts','What it can do','part',[words('title','Part',26),words('text','One line about it',84),picture('picture','Picture','web',1440,{hint:'A screenshot, 1440 across and 900 down.'})],{min:1,max:3,summary:'{{title}}',thumbnail:'picture'})],{min:2,max:10,summary:'{{name}}',thumbnail:'window',hint:'Drag to change the order. Six to eight works best.'}),
+  group('demos','The small demos',[picture('photo','Background photo','photos',2000,{hint:'A light, calm photo.'}),words('heading','Heading',34),words('text','Text',70)]),
+  group('needs','The checklist',[picture('photo','Background photo','photos',2000,{hint:'A dark, calm photo.'}),words('heading','Heading',30),words('text','Text',80),
+   list('list','Things to tick','thing',[words('need','What they tick',28),words('message','The same in the WhatsApp message',50,{hint:'It follows the words "I need a website that can".'}),words('website','Website where we did it',26),words('link','Address',140,{pattern:['^https://.+','Start with https://']}),long('text','What it does there',110),picture('picture','Picture','web',1440)],{min:4,max:12,summary:'{{need}}',thumbnail:'picture'})]),
+  endOf,google]},
  {name:'work-posts',label:'Our work: social media posts',icon:'grid_view',file:'content/work-posts.json',format:'json',fields:[
   group('header','Header',[words('line1','After the number of posts',12,{hint:'The number counts itself.'}),words('line2','Second line',18)]),
   list('posts','Posts on the wall','post',[picture('picture','Picture','posts',1400),words('title','Name of the post',40),words('brand','Brand',24,{hint:'Write it the same way each time. A new brand gets its own group by itself.'}),choose('kind','Kind of post',[['product','Products'],['idea','Ideas'],['festival','Festivals'],['launch','Launches'],['tip','Tips'],['offer','Offers']]),choose('occasion','Occasion (leave empty if there is none)',[['avurudu','Avurudu'],['christmas','Christmas and new year'],['vesak','Vesak and Poson'],['eid','Ramadan and Eid'],['family','Mothers and fathers'],['days','Special days']],{required:false})],{min:6,add_to_top:true,summary:'{{brand}}: {{title}}',thumbnail:'picture',hint:'New posts are added at the top.'}),
