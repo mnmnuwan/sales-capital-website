@@ -1,0 +1,43 @@
+# Builds the website whenever something changes on "main" (from the computer or the editing screen)
+# and puts the finished pages on the "live" branch, which Hostinger shows.
+name: Build the website
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+concurrency:
+  group: build
+  cancel-in-progress: true
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - uses: actions/cache@v4
+        with:
+          path: node_modules/.astro
+          key: pictures-${{ github.sha }}
+          restore-keys: pictures-
+      - run: npm ci --no-audit --no-fund
+      - run: npm run build
+      - name: Put the finished pages on the live branch
+        run: |
+          test -s dist/index.html
+          git config --global user.name "Website builder"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          URL="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git clone -q --depth 1 --branch live "$URL" ../live || { mkdir ../live && git -C ../live init -q -b live && git -C ../live remote add origin "$URL"; }
+          find ../live -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -a dist/. ../live/
+          cd ../live
+          git add -A
+          git diff --cached --quiet && { echo "Nothing changed"; exit 0; }
+          git commit -qm "Website built from ${GITHUB_SHA::7}"
+          git push -q origin live
