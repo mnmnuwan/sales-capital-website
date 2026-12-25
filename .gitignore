@@ -4,3 +4,13 @@ dist/
 share/
 content-backups/
 original-videos/
+# longer client videos: only the 4 second silent cuts in src/assets/ready go online
+src/assets/videos/anim-rebecaa-lotion.mp4
+src/assets/videos/calista-dress-dad.mp4
+src/assets/videos/calista-shop-floor.mp4
+src/assets/videos/fireworks-can-opener.mp4
+src/assets/videos/icc-podcast-guest.mp4
+src/assets/videos/icc-podcast-marina.mp4
+src/assets/videos/icc-site-interview.mp4
+src/assets/videos/oceanfront-coast.mp4
+src/assets/videos/residencies-more-time.mp4

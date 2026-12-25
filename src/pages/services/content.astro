@@ -1,0 +1,64 @@
+---
+// CONTENT DEVELOPMENT. Words, pictures and videos: content/content-development.json (change them on the editing screen)
+import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
+import '../../characters/cast.css';import '../../styles/home.css';import '../../styles/web.css';import '../../styles/content.css';
+import {PAGES_READY,PHONE,TEL,wa} from '../../config.js';import {TEAMS} from '../../data.js';import {sizes,sample} from '../../pictures.js';
+import Nav from '../../components/Nav.astro';import ContentHero from '../../components/ContentHero.astro';import Foot from '../../components/Foot.astro';import Pic from '../../components/Pic.astro';
+import S from '../../../content/content-development.json';
+const {title:t,description:d}=S.google,{videos:V,film:F,graphics:G,branding:B,table:T,order:O}=S;
+const COL=[['#C9301F','#fff'],['#F9BC15','#1B1F3B'],['#8E278F','#fff'],['#1F7F3A','#fff'],['#C3E3F4','#1B1F3B'],['#2A3990','#fff']];
+const kinds=await Promise.all(V.kinds.map(async k=>({...k,videos:await Promise.all(k.videos.map(async v=>{const s=sample(v);return {...v,s,p:await sizes(s.poster,[110,480])}}))})));
+const wide=k=>k.videos.reduce((n,v)=>n+v.s.w/v.s.h,0);
+const scenes=await Promise.all(F.scenes.map(async s=>({...s,s:sample(s,true),d:await sizes(s.drawing,[960])})));
+const boards=await Promise.all(B.hoardings.map(async b=>({...b,s:await sizes(b.picture,[1500])})));
+const ban=await Promise.all(G.banners.list.map(async b=>({...b,s:await sizes(b.picture,[1456])})));
+const press=i=>i===0?'true':'false',LANG=[['සිංහල','si','sinhala'],['தமிழ்','ta','tamil'],['English','en','english']];
+const arrow='<svg viewBox="0 0 40 24" aria-hidden="true"><path d="M3 12H36M26 3L36 12L26 21"/></svg>';
+---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{t}</title><meta name="description" content={d}><meta property="og:title" content={t}><meta property="og:description" content={d}><meta name="theme-color" content="#C9301F"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><script is:inline>document.documentElement.classList.add('js')</script></head>
+<body data-ready={PAGES_READY.join(' ')}><a class="skip" href="#main">Skip to the page</a>
+<Nav home="/"/>
+<main id="main">
+<ContentHero/>
+
+<section class="cn-cut" id="videos"><Pic class="cn-bg" src={V.photo}/><div class="in">
+<div class="cn-top"><h2>{V.heading}</h2><p class="lead">{V.text}</p></div>
+<div class="cn-screen">{kinds.map((k,i)=><article class:list={['cn-kind',{on:i===0,w:wide(k)/k.videos.length>1.1}]} style={`--c:${COL[i%6][0]};--n:${k.videos.length};--r:${wide(k).toFixed(3)}`}>
+<div class="cn-say"><h3>{k.name}</h3><p>{k.text}</p></div>
+<div class="cn-reel">{k.videos.map(v=><figure style={`--a:${(v.s.w/v.s.h).toFixed(3)}`}><video data-src={v.s.src} poster={v.p.big} width={v.s.w} height={v.s.h} muted loop playsinline preload="none" aria-label={`${v.title}, a few silent seconds`}></video><figcaption><b>{v.title}</b> {v.brand}</figcaption></figure>)}</div></article>)}</div>
+<div class="cn-edit"><button class="cn-stop" aria-label="Pause the samples"><svg viewBox="0 0 40 40" aria-hidden="true"><path class="pa" d="M11 8H17V32H11ZM23 8H29V32H23Z"/><path class="pl" d="M12 7L33 20L12 33Z"/></svg></button>
+<div class="cn-line"><div class="cn-track" role="group" aria-label="Kinds of video">{kinds.map((k,i)=><button aria-pressed={press(i)} style={`--c:${COL[i%6][0]};--t:${COL[i%6][1]}`}><b>{k.name}</b><span aria-hidden="true">{k.videos.map(v=><i style={`background-image:url(${v.p.small})`}></i>)}</span></button>)}<i class="cn-head" aria-hidden="true"></i></div></div></div>
+<a class="cn-all" href="/work/video/" data-svc="work-video" data-name="Video content">Watch the full videos in Our work</a>
+
+<div class="cn-film" id="drawn"><div class="cn-ftx"><h2>{F.heading}</h2><p class="lead">{F.text}</p><div class="cn-pick" role="group" aria-label="Pick a scene">{scenes.map((s,i)=><button aria-pressed={press(i)}>{s.name}</button>)}</div><p class="cn-cr">{F.credit}</p></div>
+<div class="cn-cmp" style="--x:50%">{scenes.map((s,i)=><div class:list={['cn-sc',{on:i===0}]}><video data-src={s.s.src} poster={s.s.img} width={s.s.w} height={s.s.h} muted loop playsinline preload="none" aria-label={`The filmed scene: ${s.name}`}></video><img src={s.d.big} width={s.d.w} height={s.d.h} alt={`The drawn scene: ${s.name}`} loading="lazy" decoding="async"></div>)}
+<b class="cn-l" aria-hidden="true">Drawn</b><b class="cn-r" aria-hidden="true">Filmed</b><i class="cn-bar" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M18 14L8 24L18 34M30 14L40 24L30 34"/></svg></i><input type="range" min="2" max="98" value="50" aria-label="Slide between the drawing and the film"></div></div>
+</div></section>
+
+<section class="cn-wall" id="graphics"><div class="wd-back"><Pic src={G.photo}/></div><div class="in"><h2>{G.heading}</h2>
+<div class="cn-posts"><div class="cn-pile">{G.posts.list.map((p,i)=><Pic src={p} w={[420,900]} s="(max-width:760px) 74vw, 460px" style={`--i:${i}`}/>)}</div><div><h3>{G.posts.heading}</h3><p>{G.posts.text}</p><div class="cta"><button class="btn cn-next">Next post</button><a class="lk" href="/work/social-media/" data-svc="work-social-media" data-name="Social media content">See the whole wall</a></div></div></div>
+<div class="cn-ban"><div><h3>{G.banners.heading}</h3><p>{G.banners.text}</p><div class="cn-pick dk" role="group" aria-label="Pick a space">{ban.map((b,i)=><button aria-pressed={press(i)}>{b.name}</button>)}</div><p class="cn-px" role="status">{ban[0].s.w} × {ban[0].s.h}</p></div>
+<div class="cn-page"><span class="wd-bar"><i></i><i></i><i></i></span><div class="cn-news"><em style="width:46%"></em><em></em><em></em><em style="width:82%"></em><u></u><em></em><em style="width:70%"></em><em></em><em style="width:55%"></em></div><div class="cn-spot">{ban.map((b,i)=><img class:list={{on:i===0}} src={b.s.big} width={b.s.w} height={b.s.h} style={`--w:${b.s.w};--h:${b.s.h}`} alt={`Monroe banner, ${b.name.toLowerCase()}`} loading="lazy" decoding="async">)}</div></div></div>
+<div class="cn-trio">
+<div class="cn-story"><div class="cn-ph"><div class="cn-bars">{G.stories.list.map((_,i)=><i class:list={{on:i===0}}></i>)}</div>{G.stories.list.map((p,i)=><Pic class={i===0?'on':''} src={p} w={[420,800]} s="280px"/>)}<button aria-label="Next story"></button></div><h3>{G.stories.heading}</h3><p>{G.stories.text}</p></div>
+<div class="cn-move"><div>{G.moving.videos.map(v=>{const s=sample(v);return <video data-src={s.src} poster={s.img} width={s.w} height={s.h} muted loop playsinline preload="none" aria-label={v.title+', '+v.brand}></video>})}</div><h3>{G.moving.heading}</h3><p>{G.moving.text}</p></div>
+<div class="cn-lang"><div class="cn-lp">{LANG.map(([,l,k],i)=><Pic class={i===0?'on':''} src={G.languages[k]} w={[526]} s="360px" alt={`The post in ${l==='si'?'Sinhala':l==='ta'?'Tamil':'English'}`}/>)}</div><div class="cn-pick dk" role="group" aria-label="Pick a language">{LANG.map(([n,l],i)=><button lang={l} aria-pressed={press(i)}>{n}</button>)}</div><h3>{G.languages.heading}</h3><p>{G.languages.text}</p></div>
+</div></div></section>
+
+<section class="cn-big" id="branding"><Pic class="wd-pic" src={B.photo}/><div class="in"><div class="cn-btx"><h2>{B.heading}</h2><p class="lead">{B.text}</p><div class="cn-pick" role="group" aria-label="Pick a design">{boards.map((b,i)=><button aria-pressed={press(i)}>{b.name}</button>)}</div><p class="cn-cr">{B.note}</p></div>
+<div class="cn-hoard" style={`--a:${(boards[0].s.w/boards[0].s.h).toFixed(3)}`}><div class="cn-lamps" aria-hidden="true"><i></i><i></i><i></i></div><div class="cn-face">{boards.map((b,i)=><img class:list={{on:i===0}} data-a={(b.s.w/b.s.h).toFixed(3)} src={b.s.big} width={b.s.w} height={b.s.h} alt={`${b.name} design on a hoarding`} loading="lazy" decoding="async">)}</div><div class="cn-legs" aria-hidden="true"><i></i><i></i><i></i></div></div></div></section>
+
+<section class="cn-table"><Pic class="wd-pic" src={T.photo}/><div class="in"><h2>{T.heading}</h2><div class="cn-things">
+<div class="cn-stand"><div><Pic src={T.banner.picture} w={[480,800]} s="380px"/><i></i></div><h3>{T.banner.heading}</h3><p>{T.banner.text}</p></div>
+<div class="cn-card"><button class="cn-flip" aria-label="Turn the loyalty card over" aria-pressed="false"><span><Pic src={T.card.front} w={[480,900]} s="460px"/><Pic src={T.card.back} w={[480,900]} s="460px"/></span></button><h3>{T.card.heading}</h3><p>{T.card.text}</p></div>
+<div class="cn-vou"><Pic src={T.vouchers.picture} w={[480,900]} s="380px"/><h3>{T.vouchers.heading}</h3><p>{T.vouchers.text}</p></div>
+<div class="cn-tees"><div>{T.shirts.list.map(p=><Pic src={p} w={[320,800]} s="(max-width:760px) 44vw, 260px"/>)}</div><h3>{T.shirts.heading}</h3><p>{T.shirts.text}</p></div>
+<div class="cn-packs"><div>{T.packs.list.map(p=><Pic src={p} w={[320,900]} s="(max-width:760px) 30vw, 240px"/>)}</div><h3>{T.packs.heading}</h3><p>{T.packs.text}</p></div>
+</div></div></section>
+
+<section class="cn-order" id="order"><div class="in"><h2>{O.heading}</h2><p class="cn-sen">I need <select aria-label="What you need">{O.things.map(x=><option>{x}</option>)}</select> for <select aria-label="What it is for">{O.reasons.map(x=><option>{x}</option>)}</select>.</p><a class="btn" id="cn-go" target="_blank" rel="noopener" href={wa(`Hello Sales Capital. I need ${O.things[0]} for ${O.reasons[0]}.`)}>Send this on WhatsApp</a></div></section>
+
+<section class="wd-end" id="talk"><Pic class="wd-pic" src={S.end.photo}/><div class="in"><h2>{S.end.heading}</h2><nav class="wd-more" aria-label="Our other services">{TEAMS.filter(x=>x.id!=='content').map((x,i)=><a href={`/services/${x.page}/`} data-svc={x.page+'-page'} data-name={x.role} style={`--c:${x.c};--t:${x.t};--q:${[-1.2,1,-.8,1.2,-1][i]}deg;--x:${[0,14,4,18,6][i]}px`}><b>{x.role}</b><Fragment set:html={arrow}/></a>)}</nav><div class="cta"><a class="btn" target="_blank" rel="noopener" href={wa('Hello Sales Capital, I’d like to talk about content.')}>Message us on WhatsApp</a><a class="btn alt" href={'tel:'+TEL}>Call {PHONE}</a></div></div></section>
+</main><Foot/>
+<script>import '../../scripts/content.js';</script></body></html>

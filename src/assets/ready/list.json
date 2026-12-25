@@ -32,6 +32,13 @@
   "poster": "/src/assets/ready/anim-berry-emergency.webp",
   "flip": "/src/assets/ready/anim-berry-emergency-pages.webp"
  },
+ "/src/assets/videos/anim-berry-emergency.mp4@0.6": {
+  "size": 184877,
+  "w": 432,
+  "h": 768,
+  "clip": "/src/assets/ready/anim-berry-emergency-at-0_6.mp4",
+  "poster": "/src/assets/ready/anim-berry-emergency-at-0_6.webp"
+ },
  "/src/assets/videos/anim-bingchun-buzzing.mp4": {
   "size": 412759,
   "still": 2,
@@ -49,6 +56,20 @@
   "h": 640,
   "poster": "/src/assets/ready/anim-macbertan.webp",
   "flip": "/src/assets/ready/anim-macbertan-pages.webp"
+ },
+ "/src/assets/videos/anim-macbertan.mp4@0.5": {
+  "size": 184392,
+  "w": 432,
+  "h": 432,
+  "clip": "/src/assets/ready/anim-macbertan-at-0_5.mp4",
+  "poster": "/src/assets/ready/anim-macbertan-at-0_5.webp"
+ },
+ "/src/assets/videos/anim-rebecaa-lotion.mp4@0.5": {
+  "size": 278439,
+  "w": 432,
+  "h": 554,
+  "clip": "/src/assets/ready/anim-rebecaa-lotion-at-0_5.mp4",
+  "poster": "/src/assets/ready/anim-rebecaa-lotion-at-0_5.webp"
  },
  "/src/assets/videos/anim-rebecaa-soaps.mp4": {
   "size": 648108,
@@ -77,6 +98,13 @@
   "poster": "/src/assets/ready/anim-zara-chocolate.webp",
   "flip": "/src/assets/ready/anim-zara-chocolate-pages.webp"
  },
+ "/src/assets/videos/anim-zara-chocolate.mp4@1.5": {
+  "size": 813590,
+  "w": 432,
+  "h": 768,
+  "clip": "/src/assets/ready/anim-zara-chocolate-at-1_5.mp4",
+  "poster": "/src/assets/ready/anim-zara-chocolate-at-1_5.webp"
+ },
  "/src/assets/videos/anim-zara-circle.mp4": {
   "size": 1004170,
   "still": 4,
@@ -104,6 +132,13 @@
   "poster": "/src/assets/ready/anim-zara-firecracker.webp",
   "flip": "/src/assets/ready/anim-zara-firecracker-pages.webp"
  },
+ "/src/assets/videos/anim-zara-firecracker.mp4@0.6": {
+  "size": 820744,
+  "w": 432,
+  "h": 768,
+  "clip": "/src/assets/ready/anim-zara-firecracker-at-0_6.mp4",
+  "poster": "/src/assets/ready/anim-zara-firecracker-at-0_6.webp"
+ },
  "/src/assets/videos/anim-zara-leaves.mp4": {
   "size": 547854,
   "still": 4,
@@ -130,6 +165,13 @@
   "h": 1138,
   "poster": "/src/assets/ready/berry-blackberry.webp"
  },
+ "/src/assets/videos/berry-blackberry.mp4@7": {
+  "size": 2136278,
+  "w": 432,
+  "h": 768,
+  "clip": "/src/assets/ready/berry-blackberry-at-7.mp4",
+  "poster": "/src/assets/ready/berry-blackberry-at-7.webp"
+ },
  "/src/assets/videos/berry-strawberry-splash.mp4": {
   "size": 1372663,
   "still": 5,
@@ -137,6 +179,13 @@
   "w": 640,
   "h": 1138,
   "poster": "/src/assets/ready/berry-strawberry-splash.webp"
+ },
+ "/src/assets/videos/berry-strawberry-splash.mp4@2.5": {
+  "size": 1372663,
+  "w": 432,
+  "h": 768,
+  "clip": "/src/assets/ready/berry-strawberry-splash-at-2_5.mp4",
+  "poster": "/src/assets/ready/berry-strawberry-splash-at-2_5.webp"
  },
  "/src/assets/videos/bingchun-placards.mp4": {
   "size": 2569789,
@@ -146,6 +195,13 @@
   "h": 1138,
   "poster": "/src/assets/ready/bingchun-placards.webp"
  },
+ "/src/assets/videos/bingchun-placards.mp4@7": {
+  "size": 2569789,
+  "w": 432,
+  "h": 768,
+  "clip": "/src/assets/ready/bingchun-placards-at-7.mp4",
+  "poster": "/src/assets/ready/bingchun-placards-at-7.webp"
+ },
  "/src/assets/videos/black-knight-shave.mp4": {
   "size": 2135745,
   "still": 16,
@@ -153,6 +209,13 @@
   "w": 640,
   "h": 640,
   "poster": "/src/assets/ready/black-knight-shave.webp"
+ },
+ "/src/assets/videos/black-knight-shave.mp4@14.5": {
+  "size": 2135745,
+  "w": 432,
+  "h": 432,
+  "clip": "/src/assets/ready/black-knight-shave-at-14_5.mp4",
+  "poster": "/src/assets/ready/black-knight-shave-at-14_5.webp"
  },
  "/src/assets/videos/bts-acorn.mp4": {
   "size": 2263775,
@@ -178,6 +241,27 @@
   "h": 1138,
   "poster": "/src/assets/ready/bts-rancrisp.webp"
  },
+ "/src/assets/videos/calista-dress-dad.mp4@1": {
+  "size": 2102945,
+  "w": 432,
+  "h": 768,
+  "clip": "/src/assets/ready/calista-dress-dad-at-1.mp4",
+  "poster": "/src/assets/ready/calista-dress-dad-at-1.webp"
+ },
+ "/src/assets/videos/calista-shop-floor.mp4@1": {
+  "size": 2905020,
+  "w": 432,
+  "h": 768,
+  "clip": "/src/assets/ready/calista-shop-floor-at-1.mp4",
+  "poster": "/src/assets/ready/calista-shop-floor-at-1.webp"
+ },
+ "/src/assets/videos/fireworks-can-opener.mp4@1.4": {
+  "size": 1103833,
+  "w": 432,
+  "h": 768,
+  "clip": "/src/assets/ready/fireworks-can-opener-at-1_4.mp4",
+  "poster": "/src/assets/ready/fireworks-can-opener-at-1_4.webp"
+ },
  "/src/assets/videos/harrow-breakfast-bowl.mp4": {
   "size": 8529393,
   "still": 49,
@@ -186,6 +270,13 @@
   "h": 1164,
   "poster": "/src/assets/ready/harrow-breakfast-bowl.webp"
  },
+ "/src/assets/videos/harrow-breakfast-bowl.mp4@47": {
+  "size": 8529393,
+  "w": 432,
+  "h": 786,
+  "clip": "/src/assets/ready/harrow-breakfast-bowl-at-47.mp4",
+  "poster": "/src/assets/ready/harrow-breakfast-bowl-at-47.webp"
+ },
  "/src/assets/videos/harrow-detox-tea.mp4": {
   "size": 4977612,
   "still": 37,
@@ -193,6 +284,13 @@
   "w": 640,
   "h": 1138,
   "poster": "/src/assets/ready/harrow-detox-tea.webp"
+ },
+ "/src/assets/videos/harrow-detox-tea.mp4@35": {
+  "size": 4977612,
+  "w": 432,
+  "h": 768,
+  "clip": "/src/assets/ready/harrow-detox-tea-at-35.mp4",
+  "poster": "/src/assets/ready/harrow-detox-tea-at-35.webp"
  },
  "/src/assets/videos/harrow-every-berry.mp4": {
   "size": 1533562,
@@ -226,6 +324,27 @@
   "h": 1138,
   "poster": "/src/assets/ready/harrow-peanut-milkshake.webp"
  },
+ "/src/assets/videos/harrow-peanut-milkshake.mp4@37.5": {
+  "size": 6830289,
+  "w": 432,
+  "h": 768,
+  "clip": "/src/assets/ready/harrow-peanut-milkshake-at-37_5.mp4",
+  "poster": "/src/assets/ready/harrow-peanut-milkshake-at-37_5.webp"
+ },
+ "/src/assets/videos/icc-podcast-guest.mp4@1": {
+  "size": 767750,
+  "w": 432,
+  "h": 768,
+  "clip": "/src/assets/ready/icc-podcast-guest-at-1.mp4",
+  "poster": "/src/assets/ready/icc-podcast-guest-at-1.webp"
+ },
+ "/src/assets/videos/icc-podcast-marina.mp4@2.2": {
+  "size": 937505,
+  "w": 432,
+  "h": 768,
+  "clip": "/src/assets/ready/icc-podcast-marina-at-2_2.mp4",
+  "poster": "/src/assets/ready/icc-podcast-marina-at-2_2.webp"
+ },
  "/src/assets/videos/icc-podcast-trailer.mp4": {
   "size": 3644055,
   "still": 8,
@@ -233,6 +352,20 @@
   "w": 640,
   "h": 1138,
   "poster": "/src/assets/ready/icc-podcast-trailer.webp"
+ },
+ "/src/assets/videos/icc-podcast-trailer.mp4@8": {
+  "size": 3644055,
+  "w": 432,
+  "h": 768,
+  "clip": "/src/assets/ready/icc-podcast-trailer-at-8.mp4",
+  "poster": "/src/assets/ready/icc-podcast-trailer-at-8.webp"
+ },
+ "/src/assets/videos/icc-site-interview.mp4@2": {
+  "size": 774949,
+  "w": 432,
+  "h": 576,
+  "clip": "/src/assets/ready/icc-site-interview-at-2.mp4",
+  "poster": "/src/assets/ready/icc-site-interview-at-2.webp"
  },
  "/src/assets/videos/monroe-australian-made.mp4": {
   "size": 4268959,
@@ -242,6 +375,13 @@
   "h": 640,
   "poster": "/src/assets/ready/monroe-australian-made.webp"
  },
+ "/src/assets/videos/oceanfront-coast.mp4@0.4": {
+  "size": 3002709,
+  "w": 926,
+  "h": 432,
+  "clip": "/src/assets/ready/oceanfront-coast-at-0_4.mp4",
+  "poster": "/src/assets/ready/oceanfront-coast-at-0_4.webp"
+ },
  "/src/assets/videos/residencies-lounge.mp4": {
   "size": 1671256,
   "still": 5.5,
@@ -249,6 +389,48 @@
   "w": 640,
   "h": 640,
   "poster": "/src/assets/ready/residencies-lounge.webp"
+ },
+ "/src/assets/videos/residencies-lounge.mp4@5": {
+  "size": 1671256,
+  "w": 432,
+  "h": 432,
+  "clip": "/src/assets/ready/residencies-lounge-at-5.mp4",
+  "poster": "/src/assets/ready/residencies-lounge-at-5.webp"
+ },
+ "/src/assets/videos/residencies-more-time.mp4@11.5": {
+  "size": 7507994,
+  "w": 904,
+  "h": 432,
+  "clip": "/src/assets/ready/residencies-more-time-at-11_5.mp4",
+  "poster": "/src/assets/ready/residencies-more-time-at-11_5.webp"
+ },
+ "/src/assets/videos/residencies-more-time.mp4@16.2+": {
+  "size": 7507994,
+  "w": 1128,
+  "h": 540,
+  "clip": "/src/assets/ready/residencies-more-time-at-16_2-big.mp4",
+  "poster": "/src/assets/ready/residencies-more-time-at-16_2-big.webp"
+ },
+ "/src/assets/videos/residencies-more-time.mp4@3.2+": {
+  "size": 7507994,
+  "w": 1128,
+  "h": 540,
+  "clip": "/src/assets/ready/residencies-more-time-at-3_2-big.mp4",
+  "poster": "/src/assets/ready/residencies-more-time-at-3_2-big.webp"
+ },
+ "/src/assets/videos/residencies-more-time.mp4@31+": {
+  "size": 7507994,
+  "w": 1128,
+  "h": 540,
+  "clip": "/src/assets/ready/residencies-more-time-at-31-big.mp4",
+  "poster": "/src/assets/ready/residencies-more-time-at-31-big.webp"
+ },
+ "/src/assets/videos/residencies-more-time.mp4@48.5+": {
+  "size": 7507994,
+  "w": 1128,
+  "h": 540,
+  "clip": "/src/assets/ready/residencies-more-time-at-48_5-big.mp4",
+  "poster": "/src/assets/ready/residencies-more-time-at-48_5-big.webp"
  },
  "/src/assets/videos/residencies-pool.mp4": {
   "size": 1933980,
@@ -281,5 +463,12 @@
   "w": 640,
   "h": 1138,
   "poster": "/src/assets/ready/zara-journey.webp"
+ },
+ "/src/assets/videos/zara-journey.mp4@3": {
+  "size": 1208425,
+  "w": 432,
+  "h": 768,
+  "clip": "/src/assets/ready/zara-journey-at-3.mp4",
+  "poster": "/src/assets/ready/zara-journey-at-3.webp"
  }
 }

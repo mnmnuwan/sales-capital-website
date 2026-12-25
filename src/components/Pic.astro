@@ -1,0 +1,6 @@
+---
+// One picture in several sizes. w = the widths to make, s = how wide it is shown
+import {sizes} from '../pictures.js';
+const {src,w=[900,2000],s='100vw',alt='',class:c,style}=Astro.props,p=await sizes(src,w);
+---
+<img class={c} style={style} src={p.big} srcset={p.set} sizes={s} width={p.w} height={p.h} alt={alt} loading="lazy" decoding="async">
