@@ -1,0 +1,4 @@
+// The shape of Sri Lanka, from real map points, for the header map and the charging map. at(longitude, latitude) gives the place on the drawing
+const C=[[79.9,9.72],[80.23,9.83],[80.45,9.55],[80.82,9.26],[80.95,8.95],[81.22,8.58],[81.35,8.3],[81.55,7.95],[81.7,7.68],[81.85,7.25],[81.88,6.9],[81.7,6.5],[81.35,6.2],[81.1,6.12],[80.6,5.93],[80.2,6.03],[80,6.4],[79.86,6.9],[79.82,7.4],[79.78,7.95],[79.72,8.2],[79.9,8.6],[79.95,8.95],[80.12,9.2],[80.06,9.5]];
+export const at=(x,y,k=100)=>[+((x-79.6)*.99*k).toFixed(1),+((9.95-y)*k).toFixed(1)];
+export const lanka=(k=100)=>{const P=C.map(p=>at(...p,k)),n=P.length,q=i=>P[(i+n)%n];return `M${P[0]}`+P.map((p,i)=>{const a=q(i-1),b=q(i+1),c=q(i+2);return `C${p.map((v,j)=>(v+(b[j]-a[j])/6).toFixed(1))} ${b.map((v,j)=>(v-(c[j]-p[j])/6).toFixed(1))} ${b}`}).join('')+'Z'};

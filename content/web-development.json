@@ -1,0 +1,299 @@
+{
+  "google": {
+    "title": "Website development in Sri Lanka | Sales Capital",
+    "description": "Websites with maps, bookings, searches and floor plans that really work. Fly through seven we built, and try the parts yourself."
+  },
+  "header": {
+    "line1": "Websites",
+    "line2": "that do",
+    "line3": "the work",
+    "tabs": {
+      "shop": {
+        "name": "Shop",
+        "says": "Sold, while you slept!"
+      },
+      "map": {
+        "name": "Map",
+        "says": "Found you in two taps"
+      },
+      "booking": {
+        "name": "Booking",
+        "says": "Friday it is. Booked!"
+      },
+      "homes": {
+        "name": "Homes",
+        "says": "Come in, look around"
+      },
+      "colours": {
+        "name": "Colours",
+        "says": "Purple suits it"
+      }
+    }
+  },
+  "fly": {
+    "line1": "Come on",
+    "line2": "in",
+    "hint": "Scroll to fly through our websites",
+    "closing": "Yours could be next"
+  },
+  "websites": [
+    {
+      "name": "XPENG",
+      "kind": "Car brand",
+      "link": "https://xpeng.lk",
+      "colour": "#161A40",
+      "background": "/src/assets/web/bg-xpeng.webp",
+      "window": "/src/assets/web/xpeng-home.webp",
+      "story": "Each car gets its own page, and drivers can plan where to charge.",
+      "parts": [
+        {
+          "title": "A page for every car",
+          "text": "Range, screen size and a test drive button, on top of a moving picture.",
+          "picture": "/src/assets/web/xpeng-home.webp"
+        },
+        {
+          "title": "Charging map",
+          "text": "Find a charger near you. Filter by speed, or by who is open 24/7.",
+          "picture": "/src/assets/web/xpeng-map.webp"
+        },
+        {
+          "title": "Brochures to keep",
+          "text": "Download the full brochure from the car’s own page.",
+          "picture": "/src/assets/web/xpeng-g6.webp"
+        }
+      ]
+    },
+    {
+      "name": "UN Global Compact",
+      "kind": "Network Sri Lanka",
+      "link": "https://unglobalcompact.org.lk",
+      "colour": "#1F7F3A",
+      "background": "/src/assets/web/bg-un.webp",
+      "window": "/src/assets/web/un-home.webp",
+      "story": "A busy network, with events, guides and members to look after.",
+      "parts": [
+        {
+          "title": "Events by access level",
+          "text": "Open, CEO, invitation or exclusive. Members see what they can attend.",
+          "picture": "/src/assets/web/un-events.webp"
+        },
+        {
+          "title": "Library of guides",
+          "text": "Tools and reports, sorted by theme.",
+          "picture": "/src/assets/web/un-tools.webp"
+        }
+      ]
+    },
+    {
+      "name": "Evolution Auto Direct",
+      "kind": "Car marketplace",
+      "link": "https://evautodirect.lk",
+      "colour": "#1F7F3A",
+      "background": "/src/assets/web/bg-direct.webp",
+      "window": "/src/assets/web/direct-home.webp",
+      "story": "One place to buy, sell and trade in cars.",
+      "parts": [
+        {
+          "title": "Search and filter",
+          "text": "Narrow the list by make, fuel, year, condition and price.",
+          "picture": "/src/assets/web/direct-list.webp"
+        },
+        {
+          "title": "Sell your car",
+          "text": "Owners fill in one form and get a valuation.",
+          "picture": "/src/assets/web/direct-sell.webp"
+        },
+        {
+          "title": "Trade in",
+          "text": "Pick a new electric car and offer your old one against it.",
+          "picture": "/src/assets/web/direct-trade.webp"
+        }
+      ]
+    },
+    {
+      "name": "Monroe Australia",
+      "kind": "Shock absorbers",
+      "link": "https://monroe.com.au",
+      "colour": "#161A40",
+      "background": "/src/assets/web/bg-monroe.webp",
+      "window": "/src/assets/web/monroe-home.webp",
+      "story": "Thousands of parts, and a quick way to the right one.",
+      "parts": [
+        {
+          "title": "Number plate look-up",
+          "text": "Type the plate and see the parts that fit that car.",
+          "picture": "/src/assets/web/monroe-home.webp"
+        },
+        {
+          "title": "The whole range",
+          "text": "Each product line has its own page, from trucks to 4x4s.",
+          "picture": "/src/assets/web/monroe-range.webp"
+        },
+        {
+          "title": "Learn before you buy",
+          "text": "Simple pages on what a shock absorber does.",
+          "picture": "/src/assets/web/monroe-learn.webp"
+        }
+      ]
+    },
+    {
+      "name": "Oceanfront Marine Drive",
+      "kind": "Apartments",
+      "link": "https://oceanfrontmarinedrive.com",
+      "colour": "#2A3990",
+      "background": "/src/assets/web/bg-ocean.webp",
+      "window": "/src/assets/web/ocean-home.webp",
+      "story": "Buyers can look around long before they visit.",
+      "parts": [
+        {
+          "title": "Floor plans",
+          "text": "Every apartment type, with its rooms, size and a brochure.",
+          "picture": "/src/assets/web/ocean-plans.webp"
+        },
+        {
+          "title": "The life there",
+          "text": "Pool, gym, lounge and bar, in full-width pictures.",
+          "picture": "/src/assets/web/ocean-pool.webp"
+        }
+      ]
+    },
+    {
+      "name": "AVATR",
+      "kind": "Car brand",
+      "link": "https://avatr.lk",
+      "colour": "#8E278F",
+      "background": "/src/assets/web/bg-avatr.webp",
+      "window": "/src/assets/web/avatr-home.webp",
+      "story": "A luxury launch, from the first look to the guest list.",
+      "parts": [
+        {
+          "title": "Colours inside and out",
+          "text": "Change the paint, then the seats.",
+          "picture": "/src/assets/web/avatr-colour.webp"
+        },
+        {
+          "title": "Launch night booking",
+          "text": "Guests read about the car and reserve a seat.",
+          "picture": "/src/assets/web/avatr-book.webp"
+        }
+      ]
+    },
+    {
+      "name": "DRiV Australia",
+      "kind": "Car parts group",
+      "link": "https://driv.com.au",
+      "colour": "#C9301F",
+      "background": "/src/assets/web/bg-driv.webp",
+      "window": "/src/assets/web/driv-home.webp",
+      "story": "More than 30 car part brands under one roof.",
+      "parts": [
+        {
+          "title": "Reseller map",
+          "text": "Over 1,600 places to buy, searched by brand, region or postcode.",
+          "picture": "/src/assets/web/driv-map.webp"
+        },
+        {
+          "title": "Room for every brand",
+          "text": "Each one gets its own page and its own look.",
+          "picture": "/src/assets/web/driv-brands.webp"
+        }
+      ]
+    }
+  ],
+  "demos": {
+    "photo": "/src/assets/photos/wall.webp",
+    "heading": "Go on, press something",
+    "text": "Small working copies of things we built."
+  },
+  "needs": {
+    "photo": "/src/assets/photos/wood.webp",
+    "heading": "What should yours do?",
+    "text": "Tick what you need and see where we already built it.",
+    "list": [
+      {
+        "need": "Search a long list",
+        "message": "let people search a long list",
+        "website": "Evolution Auto Direct",
+        "link": "https://evautodirect.lk",
+        "text": "Buyers filter the cars by make, fuel, year and price.",
+        "picture": "/src/assets/web/direct-list.webp"
+      },
+      {
+        "need": "Show places on a map",
+        "message": "show places on a map",
+        "website": "DRiV Australia",
+        "link": "https://driv.com.au",
+        "text": "Over 1,600 resellers on one map, searched by brand or postcode.",
+        "picture": "/src/assets/web/driv-map.webp"
+      },
+      {
+        "need": "Take bookings",
+        "message": "take bookings",
+        "website": "AVATR",
+        "link": "https://rsvp.avatr.lk",
+        "text": "Guests reserve a seat for the launch evening.",
+        "picture": "/src/assets/web/avatr-book.webp"
+      },
+      {
+        "need": "Let people pick colours",
+        "message": "let people pick colours",
+        "website": "AVATR",
+        "link": "https://avatr.lk/avatr11",
+        "text": "Six paints and three interiors. The car changes as you click.",
+        "picture": "/src/assets/web/avatr-colour.webp"
+      },
+      {
+        "need": "Find the right part",
+        "message": "help people find the right part",
+        "website": "Monroe Australia",
+        "link": "https://monroe.com.au",
+        "text": "Type a number plate, or the make and year, to see what fits.",
+        "picture": "/src/assets/web/monroe-home.webp"
+      },
+      {
+        "need": "Show floor plans",
+        "message": "show floor plans",
+        "website": "Oceanfront Marine Drive",
+        "link": "https://oceanfrontmarinedrive.com/apartments/",
+        "text": "Each apartment type has its plan, rooms and brochure.",
+        "picture": "/src/assets/web/ocean-plans.webp"
+      },
+      {
+        "need": "List events",
+        "message": "list our events",
+        "website": "UN Global Compact",
+        "link": "https://unglobalcompact.org.lk/Events",
+        "text": "Sorted by date, and by who is allowed to attend.",
+        "picture": "/src/assets/web/un-events.webp"
+      },
+      {
+        "need": "Keep a library",
+        "message": "keep a library of guides",
+        "website": "UN Global Compact",
+        "link": "https://unglobalcompact.org.lk/Tools",
+        "text": "Reports and tools, grouped by theme.",
+        "picture": "/src/assets/web/un-tools.webp"
+      },
+      {
+        "need": "Take in used items",
+        "message": "take in used items",
+        "website": "Evolution Auto Direct",
+        "link": "https://evautodirect.lk/trade-in.html",
+        "text": "Owners offer the old car against a new electric one.",
+        "picture": "/src/assets/web/direct-trade.webp"
+      },
+      {
+        "need": "Hold many brands",
+        "message": "hold many brands",
+        "website": "DRiV Australia",
+        "link": "https://driv.com.au/our-brands/",
+        "text": "Every brand has its own page inside one website.",
+        "picture": "/src/assets/web/driv-brands.webp"
+      }
+    ]
+  },
+  "end": {
+    "photo": "/src/assets/photos/desk.webp",
+    "heading": "Now fill it with visitors"
+  }
+}

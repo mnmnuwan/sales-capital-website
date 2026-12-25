@@ -5,4 +5,4 @@ export const wa=(t='Hello Sales Capital, I’d like to talk about working togeth
 // Each service links to its own page at /services/<slug>/. Pages that are not built yet show a short note instead.
 // The same goes for the menu: 'social-media-page', 'content-page', 'web-development-page', 'call-centre-crm-page', 'activations-page', 'paid-media-page', 'work-social-media', 'work-video', 'work-animation', 'blog'.
 // Add a name here once its page exists and the link starts working, e.g. ['seo','blog'].
-export const PAGES_READY=['social-media-page','social-media','work-social-media','work-video','work-animation'];
+export const PAGES_READY=['social-media-page','social-media','web-development-page','web-development','work-social-media','work-video','work-animation'];
