@@ -7,3 +7,6 @@
 #lead{width:min(480px,calc(100vw - 32px));max-width:none;max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain}#lead .lf{margin-top:14px}#lead .d-t{margin-right:48px;text-wrap:balance}#lead:has(.lf[hidden]) #lead-t{display:none}.lf-ok .d-t{text-wrap:balance}.lf-x{position:absolute;right:22px;top:22px;margin:0!important}.lf-x button{display:grid;place-items:center;width:46px;height:46px;border:0;border-radius:50%;background:var(--ink)}.lf-x svg{width:18px;fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round}
 @media(max-width:620px){#lead{padding:24px 20px}.lf{gap:10px}.lf input,.lf select{height:50px}.rc{display:grid;grid-template-columns:minmax(0,1fr);width:100%;max-width:360px;gap:10px}}
 .lf .lf-pr{font-size:16px;line-height:1.4}.lf-pr a{text-underline-offset:3px;font-weight:600}
+
+/* country code and number. The list shows the country names, the closed box only the code */
+.lf-ph{display:grid;grid-template-columns:122px minmax(0,1fr);gap:0 10px}.lf-ph small{grid-column:1/-1}.lf-ph label{white-space:nowrap}.lf-cc{display:block;position:relative}.lf .lf-cc select{padding-left:20px;color:transparent}.lf-cc option{color:var(--ink);background:#fff}.lf-cc b{position:absolute;left:22px;top:0;bottom:0;display:flex;align-items:center;font-weight:400;font-size:18px;pointer-events:none}

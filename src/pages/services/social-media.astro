@@ -4,7 +4,7 @@ import Reach from '../../components/Reach.astro';
 import Early from '../../components/Early.astro';import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
 import '../../characters/cast.css';import '../../styles/home.css';import '../../styles/social.css';import '../../styles/week.css';
 import {PAGES_READY,PHONE,TEL,wa} from '../../config.js';import {SCOPE} from '../../social.js';import {feed,work} from '../../post.js';
-import Nav from '../../components/Nav.astro';import SocialHero from '../../components/SocialHero.astro';import {TEAMS} from '../../data.js';import Foot from '../../components/Foot.astro';
+import Nav from '../../components/Nav.astro';import Creators from '../../components/Creators.astro';import SocialHero from '../../components/SocialHero.astro';import {TEAMS} from '../../data.js';import Foot from '../../components/Foot.astro';
 import S from '../../../content/social-media.json';import {pic,film} from '../../pictures.js';
 const J=SCOPE.flatMap(([g,c,t,j],gi)=>j.map(([n,d])=>({g,c,t,gi,n,d})));
 const C=S.brands.map(b=>({n:b.name,k:b.sells,s:b.story,[b.fill?'a':'l']:pic(b.profile).src,p:b.posts.map(p=>{const m=pic(p.picture),v=film(p.video);return {f:m.src,w:m.width,h:m.height,v,t:p.title,i:p.idea,x:v?(p.moments||[]).map(n=>[n.second,'',n.words]):(p.pins||[]).map(n=>[n.across,n.down,n.words])}})}));
@@ -33,6 +33,8 @@ const wall=pic(S.calendar.photo),end=pic(S.end.photo);
 <div class="sm-list">{C.map((c,i)=>{const b=S.brands[i],p=pic(b.photo);return <article data-b={i} style={`--tone:${b.colour};--fg:${b.words==='light'?'#fff':'#1B1F3B'}`}><div class="sm-bg"><img src={p.src} width={p.width} height={p.height} alt="" loading="lazy"></div>
 <div class="sm-a" data-step="a"><h3>{c.n}</h3><small>{c.k}</small><p>{c.s}</p><div class="sm-ph sm-in"><div class="sm-sc" data-screen set:html={feed(X[i])}/></div></div>
 <div class="sm-w" data-step="w" set:html={work(X[i],0)}/></article>})}</div></section>
+
+<Creators/>
 
 <section class="sm-end" id="talk"><img class="sm-pic" src={end.src} width={end.width} height={end.height} alt="" loading="lazy"><div class="in"><div><h2>{S.end.heading}</h2><nav class="sm-more" aria-label="Our other services">{TEAMS.filter(x=>x.page!=='social-media').map((x,i)=><a href={`/services/${x.page}/`} data-svc={x.page+'-page'} data-name={x.role} style={`--c:${x.c};--t:${x.t};--q:${[-1.2,1,-.8,1.2,-1][i]}deg;--x:${[0,14,4,18,6][i]}px`}><b>{x.role}</b><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M3 12H36M26 3L36 12L26 21"/></svg></a>)}</nav><Reach service="social" msg={msg}/></div></div></section>
 </main><Foot/>

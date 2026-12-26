@@ -1,12 +1,13 @@
 ---
 // THE ONE FORM of the website: in the pop-up on every page (Foot.astro) and on the Talk to us page.
 // It sends to public/lead.php, which makes the lead in the CRM. Checks and messages: scripts/lead.js. Words: content/contact.json
-import {TEAMS} from '../data.js';import C from '../../content/contact.json';
+import {TEAMS} from '../data.js';import {DIAL} from '../dial.js';import C from '../../content/contact.json';
 const {page=false}=Astro.props,F=C.form,p=page?'pf':'lf';
 ---
 <div class="lf-w"><form class="lf" data-to="/lead.php" data-page={page?'':undefined} novalidate>
 <p><label for={p+'-n'}>Name</label><input id={p+'-n'} name="name" autocomplete="name" maxlength="80" aria-describedby={p+'-ne'}><small id={p+'-ne'}></small></p>
-<p><label for={p+'-p'}>Phone number</label><input id={p+'-p'} name="phone" type="tel" autocomplete="tel" maxlength="24" aria-describedby={p+'-pe'}><small id={p+'-pe'}></small></p>
+<div class="lf-ph"><p><label for={p+'-c'}>Country code</label><span class="lf-cc"><select id={p+'-c'} name="code" autocomplete="tel-country-code">{DIAL.map((d,i)=><option value={d.code} selected={i===0} data-main={d.main?'':undefined}>{d.name} {d.code}</option>)}</select><b aria-hidden="true">+94</b></span></p>
+<p><label for={p+'-p'}>Phone number</label><input id={p+'-p'} name="phone" type="tel" autocomplete="tel-national" maxlength="24" aria-describedby={p+'-pe'}></p><small id={p+'-pe'}></small></div>
 <p><label for={p+'-e'}>Email</label><input id={p+'-e'} name="email" type="email" autocomplete="email" maxlength="120" aria-describedby={p+'-ee'}><small id={p+'-ee'}></small></p>
 <p><label for={p+'-s'}>Service you need</label><select id={p+'-s'} name="service" aria-describedby={p+'-se'}><option value="">Choose one</option>{TEAMS.map(t=><option value={t.id}>{t.role}</option>)}<option value="unsure">{F.unsure}</option></select><small id={p+'-se'}></small></p>
 <div class="lf-hp" aria-hidden="true"><label>Leave this empty<input name="extra_line" tabindex="-1" autocomplete="off"></label></div>

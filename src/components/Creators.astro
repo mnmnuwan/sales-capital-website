@@ -1,0 +1,13 @@
+---
+// INFLUENCERS, on the social media page. You ask once, we do the six jobs, you get the result.
+// Looks: styles/creators.css. Words: content/social-media.json, "influencers"
+import '../styles/creators.css';import Pic from './Pic.astro';import S from '../../content/social-media.json';
+const I=S.influencers;
+---
+<section class="if" id="influencers"><div class="if-bg"><Pic src={I.photo}/></div><div class="in">
+<div class="if-tx"><h2>{I.heading}</h2><p class="lead">{I.text}</p><a class="btn" href="/talk-to-us/#form" data-lead="social">{I.button}</a></div>
+<div class="if-talk" id="if-talk">
+<p class="if-you"><b>You</b>{I.ask}</p>
+<div class="if-us"><h3>{I.handover}</h3><ul>{I.jobs.map((j,i)=><li style={`--i:${i}`}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13L10 19L20 6"/></svg><div><b>{j.name}</b><span>{j.line}</span></div></li>)}</ul></div>
+<p class="if-done"><b>Us</b>{I.answer}</p>
+</div></div></section>

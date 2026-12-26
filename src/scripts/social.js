@@ -14,6 +14,8 @@ days.forEach(b=>b.addEventListener('click',()=>{const j=J[b.dataset.j];press(day
 kinds.forEach(b=>b.addEventListener('click',()=>{const on=b.getAttribute('aria-pressed')!=='true',g=b.dataset.g;press(kinds,on?b:null);press(days,null);days.forEach(x=>x.classList.toggle('off',on&&x.dataset.g!==g));
  if(on)tell($('b',b).textContent,J.filter(j=>j.gi==g).map(j=>j.d).join('. ')+'.');else tell('Pick a day','See what we do for your page that day.')}));
 new IntersectionObserver((e,o)=>{if(e.some(x=>x.isIntersecting)){cal.classList.add('go');o.disconnect()}},{threshold:.25}).observe(cal);
+// INFLUENCERS: the ticks and the answer arrive once, when the section is on screen
+if(!calm){const t=$('#if-talk');t.classList.add('wait');new IntersectionObserver((e,o)=>{if(e.some(x=>x.isIntersecting)){t.classList.replace('wait','go');o.disconnect()}},{threshold:innerWidth<900?.25:.5}).observe(t)}
 // THE BRANDS: one phone stays still and changes as each brand goes past. On a small screen every brand has its own phone
 const arts=$$('.sm-list article'),phone=$('#phone [data-screen]'),at=C.map(()=>0);let was='';
 const paint=(el,h)=>{el.innerHTML=h;el.scrollTop=0;const v=$('video',el);if(v){v.muted=true;if(!calm&&el.offsetParent)v.play().catch(()=>{})}if(!calm)el.animate({opacity:[.5,1],transform:['translateY(18px)','none']},{duration:280,easing:'ease-out'})};

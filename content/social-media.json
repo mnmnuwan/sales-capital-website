@@ -859,6 +859,41 @@
       ]
     }
   ],
+  "influencers": {
+    "photo": "/src/assets/photos/bluewall.webp",
+    "heading": "Influencers, without the running around",
+    "text": "Tell us what you want to say. We find the right people and run it from start to finish, as part of the same plan as the rest of your page.",
+    "button": "Ask about influencers",
+    "ask": "We have a new flavour coming out. Can we get influencers to talk about it?",
+    "handover": "Then we take over",
+    "jobs": [
+      {
+        "name": "Find the right people",
+        "line": "The ones your customers follow"
+      },
+      {
+        "name": "Plan the content",
+        "line": "What they say, show and when"
+      },
+      {
+        "name": "Fit it to your strategy",
+        "line": "Same message as your page and ads"
+      },
+      {
+        "name": "Agree and pay",
+        "line": "Agreements and payments handled"
+      },
+      {
+        "name": "Check every post",
+        "line": "Right message, right day"
+      },
+      {
+        "name": "Look after the engagement",
+        "line": "Comments and questions answered"
+      }
+    ],
+    "answer": "It’s all live, paid for and looked after. Here’s how it did."
+  },
   "end": {
     "photo": "/src/assets/photos/end-bus.webp",
     "heading": "Add another piece to your stack"

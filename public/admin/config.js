@@ -65,6 +65,8 @@ CMS.init({config:{
     list('pins','Numbered notes on the picture','note',[words('words','Note',90),{name:'across',label:'How far across, 0 is left and 100 is right',widget:'number',value_type:'float',min:0,max:100},{name:'down',label:'How far down, 0 is the top and 100 is the bottom',widget:'number',value_type:'float',min:0,max:100}],{max:3,required:false,summary:'{{words}}',hint:'If you change the picture, move the notes to fit it.'}),
     list('moments','Notes on the video','note',[words('words','Note',90),{name:'second',label:'At which second of the video',widget:'number',value_type:'float',min:0,max:600}],{max:3,required:false,summary:'{{words}}',hint:'Only for video posts.'})
    ],{min:3,max:6,summary:'{{title}}',thumbnail:'picture',hint:'Six posts fill the phone.'})],{min:1,max:8,summary:'{{name}}',thumbnail:'photo'}),
+  group('influencers','Influencers',[picture('photo','Background photo','photos',2000,{hint:'A light, calm photo.'}),words('heading','Heading',42),long('text','Text',160),words('button','Button',24),words('ask','What the client asks',90),words('handover','Title above the six jobs',26),
+   list('jobs','The six jobs','job',[words('name','Job',28),words('line','One line about it',40)],{...fixed,summary:'{{name}}'}),words('answer','What we answer at the end',80)]),
   group('end','End of the page',[picture('photo','Background photo','photos',2000,{hint:'A wide photo. The words sit on the left, so keep that side calm.'}),words('heading','Heading',40)]),
   google]},
  {name:'web',label:'Web development page',icon:'web',file:'content/web-development.json',format:'json',fields:[
