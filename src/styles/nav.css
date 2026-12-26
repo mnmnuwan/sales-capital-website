@@ -42,3 +42,5 @@
 
 /* until the header starts, only the big name shows. opacity, because some pieces inside turn themselves visible (scripts/opening.js) */
 @media(prefers-reduced-motion:no-preference){.js :is(.wb-hero,.wk-hero,.ow-hero):not(.go)>:not(.goname){opacity:0;animation:wake 0s 3s forwards}}
+/* the scrollbar is there from the start, so nothing shifts sideways when it appears */
+html{overflow-y:scroll}
