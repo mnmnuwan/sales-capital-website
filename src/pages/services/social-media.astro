@@ -1,6 +1,6 @@
 ---
 // SOCIAL MEDIA MANAGEMENT. Words, pictures and videos: content/social-media.json (change them on the editing screen)
-import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
+import Early from '../../components/Early.astro';import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
 import '../../characters/cast.css';import '../../styles/home.css';import '../../styles/social.css';import '../../styles/week.css';
 import {PAGES_READY,PHONE,TEL,wa} from '../../config.js';import {SCOPE} from '../../social.js';import {feed,work} from '../../post.js';
 import Nav from '../../components/Nav.astro';import SocialHero from '../../components/SocialHero.astro';import {TEAMS} from '../../data.js';import Foot from '../../components/Foot.astro';
@@ -14,8 +14,8 @@ const {title:t,description:d}=S.google;
 const wall=pic(S.calendar.photo),end=pic(S.end.photo);
 ---
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{t}</title><meta name="description" content={d}><meta property="og:title" content={`${S.header.line1} ${S.header.line2} ${S.header.line3}`}><meta property="og:description" content={d}><meta name="theme-color" content="#C3E3F4"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><script is:inline>document.documentElement.classList.add('js')</script></head>
-<body data-ready={PAGES_READY.join(' ')}><a class="skip" href="#main">Skip to the page</a>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{t}</title><meta name="description" content={d}><meta property="og:title" content={`${S.header.line1} ${S.header.line2} ${S.header.line3}`}><meta property="og:description" content={d}><meta name="theme-color" content="#C3E3F4"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><Early/></head>
+<body data-ready={PAGES_READY.join(' ')}><script is:inline>document.fonts.load('700 100px "Gemunu Libre"')</script><a class="skip" href="#main">Skip to the page</a>
 <Nav home="/"/>
 <main id="main">
 <SocialHero/>

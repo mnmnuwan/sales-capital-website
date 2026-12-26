@@ -39,3 +39,6 @@
 /* the change from one page to a service page (scripts/leave.js). .goname is on both pages, in the same place */
 .gone{position:fixed;inset:0;z-index:1;pointer-events:none}.gone i{position:absolute;inset:0}.navbar{z-index:3}
 .goname{position:fixed;z-index:3;left:0;right:0;width:fit-content;margin:auto;top:calc(50vh + var(--hd)/2);translate:0 -50%;font:700 clamp(34px,6.4vw,96px)/1 "Gemunu Libre","Arial Narrow",sans-serif;text-align:center;white-space:nowrap}
+
+/* until the header starts, only the big name shows. opacity, because some pieces inside turn themselves visible (scripts/opening.js) */
+@media(prefers-reduced-motion:no-preference){.js :is(.wb-hero,.wk-hero,.ow-hero):not(.go)>:not(.goname){opacity:0;animation:wake 0s 3s forwards}}

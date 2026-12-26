@@ -1,0 +1,23 @@
+---
+// The cartoon header of the activations page: one big prize wheel. Press it to spin. Movement: scripts/acthero.js
+import {put,dk,K} from '../characters/cast.js';import S from '../../content/activations.json';import {TEAMS} from '../data.js';
+const h=S.header,role=TEAMS.find(t=>t.id==='events').role,INK='#1B1F3B',R=330,C=[380,372];
+// four prizes, twice around. Colours: [wedge, prize, its darker side]
+const W=[['#F9BC15','#C9301F','#97231B'],['#C9301F','#F9BC15','#DD8A0E'],['#FFFDF8','#2A3990','#1F2A6D'],['#2A3990','#FFFDF8','#D3D0E2']];
+const ICON=[(a,b)=>`<path d="M36 -14H46Q62 -14 62 2Q62 20 40 20" fill="none" stroke="${a}" stroke-width="11"/><path d="M-44 -28H42V4Q42 38 8 38H-10Q-44 38 -44 4Z" fill="${a}"/><path d="M-44 -28H-22V8Q-22 32 -8 38H-10Q-44 38 -44 4Z" fill="${b}"/><path d="M-16 -44Q-26 -56 -14 -68M12 -44Q2 -56 14 -68" fill="none" stroke="${a}" stroke-width="8" stroke-linecap="round"/>`,
+(a,b)=>`<path d="M-42 -8H42V40H-42Z" fill="${a}"/><path d="M-42 -8H-20V40H-42Z" fill="${b}"/><rect x="-50" y="-28" width="100" height="24" rx="6" fill="${a}"/><path d="M-9 -28H9V40H-9Z" fill="${b}"/><path d="M0 -30Q-40 -34 -34 -54Q-20 -68 0 -30Q20 -68 34 -54Q40 -34 0 -30Z" fill="none" stroke="${a}" stroke-width="10" stroke-linejoin="round"/>`,
+(a,b)=>`<path d="M0 -8V34Q0 48 15 48Q28 48 28 36" fill="none" stroke="${b}" stroke-width="9" stroke-linecap="round"/><path d="M-60 2Q-54 -54 0 -56Q54 -54 60 2Q45 -12 30 2Q15 -12 0 2Q-15 -12 -30 2Q-45 -12 -60 2Z" fill="${a}"/><path d="M-60 2Q-54 -54 0 -56Q-28 -40 -30 2Q-45 -12 -60 2Z" fill="${b}"/>`,
+(a,b)=>`<path d="M-22 -40L-62 -16L-46 12L-32 4V44H32V4L46 12L62 -16L22 -40Q0 -20 -22 -40Z" fill="${a}"/><path d="M-22 -40L-62 -16L-46 12L-32 4V44H-14V-32Z" fill="${b}"/>`];
+const at=(d,r)=>{const a=d*Math.PI/180;return `${(Math.sin(a)*r).toFixed(1)} ${(-Math.cos(a)*r).toFixed(1)}`};
+const wheel=[...Array(8).keys()].map(i=>{const [c,a,b]=W[i%4];return `<path d="M0 0L${at(i*45-22.5,R)}A${R} ${R} 0 0 1 ${at(i*45+22.5,R)}Z" fill="${c}"/><g transform="rotate(${i*45}) translate(0 -218)">${ICON[i%4](a,b)}</g>`}).join('')+[...Array(16).keys()].map(i=>`<circle cx="${at(i*22.5,R+17).split(' ')[0]}" cy="${at(i*22.5,R+17).split(' ')[1]}" r="8" fill="${i%2?'#F9BC15':'#FFFDF8'}"/>`).join('');
+const paint={[K.g]:K.r,[dk(K.g)]:dk(K.r),[dk(K.g).toUpperCase()]:dk(K.r)};
+---
+<section class="wb-hero ah-hero lv" id="top"><b class="goname wb-name" aria-hidden="true">{role}</b><div class="ah-floor" aria-hidden="true"></div>
+<div class="in"><div class="wb-tx"><span class="pill">{role}</span><h1><span>{h.line1}</span> <span>{h.line2}</span> <span>{h.line3}</span></h1>
+<div class="cta"><a class="btn" href="#talk">Talk to us</a><a class="btn alt" href="#activations">Activations</a><a class="btn alt" href="#promotions">Promotions</a></div></div>
+<div class="ah-stage"><svg class="chr" viewBox="0 0 1000 830" aria-hidden="true"><ellipse cx="480" cy="808" rx="450" ry="15" fill="#D99A00"/>
+<path d="M380 372L210 806M380 372L550 806" fill="none" stroke="#DD8A0E" stroke-width="40" stroke-linecap="round"/><path d="M284 640H476" stroke="#DD8A0E" stroke-width="26"/>
+<g transform={`translate(${C[0]} ${C[1]})`}><circle r={R+34} fill={INK}/><g class="ah-wheel" set:html={wheel}/></g>
+<g class="ah-tick"><path d="M380 62L350 -8Q380 -30 410 -8Z" fill="#fff"/><path d="M380 62L350 -8Q362 -18 376 -20Z" fill="#D3D0E2"/></g>
+<g class="ah-loud"><g transform="translate(850 808)" set:html={put('loud',500,c=>paint[c]||c,1)}/></g></svg>
+<button class="ah-spin" aria-label="Spin the prize wheel"><b>{h.button}</b></button><b class="ah-say" role="status" data-lines={JSON.stringify([h.cup,h.gift,h.umbrella,h.shirt])}>{h.gift}</b></div></div></section>

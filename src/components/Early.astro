@@ -1,0 +1,5 @@
+---
+// In the head of every inner page: get the fonts ready before anything is shown, and hold the last page's colour until the whole header has arrived
+import f4 from '@fontsource/figtree/files/figtree-latin-400-normal.woff2?url';import f6 from '@fontsource/figtree/files/figtree-latin-600-normal.woff2?url';
+---
+<link rel="preload" href={f4} as="font" type="font/woff2" crossorigin><link rel="preload" href={f6} as="font" type="font/woff2" crossorigin><link rel="expect" href="#top" blocking="render"><script is:inline>document.documentElement.classList.add('js')</script>

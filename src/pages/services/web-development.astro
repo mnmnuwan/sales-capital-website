@@ -1,6 +1,6 @@
 ---
 // WEB DEVELOPMENT. Words and pictures: content/web-development.json (change them on the editing screen)
-import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
+import Early from '../../components/Early.astro';import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
 import '../../characters/cast.css';import '../../styles/home.css';import '../../styles/web.css';
 import {PAGES_READY,PHONE,TEL,wa} from '../../config.js';import {TEAMS} from '../../data.js';import {sizes} from '../../pictures.js';import {bird} from '../../characters/peacock.js';import {lanka,at} from '../../lanka.js';
 import Nav from '../../components/Nav.astro';import WebHero from '../../components/WebHero.astro';import Foot from '../../components/Foot.astro';
@@ -23,8 +23,8 @@ const arrow='<svg viewBox="0 0 40 24" aria-hidden="true"><path d="M3 12H36M26 3L
 const Y=[['XPENG','The full map'],['Oceanfront','See every plan'],['UN','See the real events']];
 ---
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{t}</title><meta name="description" content={d}><meta property="og:title" content={t}><meta property="og:description" content={d}><meta name="theme-color" content="#FFF3CC"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><script is:inline>document.documentElement.classList.add('js')</script></head>
-<body data-ready={PAGES_READY.join(' ')}><a class="skip" href="#main">Skip to the page</a>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{t}</title><meta name="description" content={d}><meta property="og:title" content={t}><meta property="og:description" content={d}><meta name="theme-color" content="#FFF3CC"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><Early/></head>
+<body data-ready={PAGES_READY.join(' ')}><script is:inline>document.fonts.load('700 100px "Gemunu Libre"')</script><a class="skip" href="#main">Skip to the page</a>
 <Nav home="/"/>
 <main id="main">
 <WebHero/>

@@ -1,6 +1,6 @@
 ---
 // The frame round the three Our work pages: head, menu, ending and foot. The pages are in src/pages/work, their words in content/work-*.json
-import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
+import Early from './Early.astro';import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
 import '../characters/cast.css';import '../styles/home.css';import '../styles/work.css';
 import {PAGES_READY,PHONE,TEL,wa} from '../config.js';import {WORKS,TEAMS} from '../data.js';import {sizes} from '../pictures.js';
 import Nav from './Nav.astro';import Foot from './Foot.astro';
@@ -9,8 +9,8 @@ const go=[...WORKS.filter(w=>w!==me).map(([n,s,,c,x])=>({n,u:`/work/${s}/`,k:'wo
 const msg=wa(`Hello Sales Capital, I saw your work (${me[0].toLowerCase()}) and I’d like to talk.`);
 ---
 <!doctype html>
-<html lang="en" style={`--bg0:${me[3]}`}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{t}</title><meta name="description" content={d}><meta property="og:title" content={t}><meta property="og:description" content={d}><meta name="theme-color" content={me[3]}><link rel="icon" href="/favicon.svg" type="image/svg+xml"><script is:inline>document.documentElement.classList.add('js')</script></head>
-<body data-ready={PAGES_READY.join(' ')} data-at="work"><a class="skip" href="#main">Skip to the page</a>
+<html lang="en" style={`--bg0:${me[3]}`}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{t}</title><meta name="description" content={d}><meta property="og:title" content={t}><meta property="og:description" content={d}><meta name="theme-color" content={me[3]}><link rel="icon" href="/favicon.svg" type="image/svg+xml"><Early/></head>
+<body data-ready={PAGES_READY.join(' ')} data-at="work"><script is:inline>document.fonts.load('700 100px "Gemunu Libre"')</script><a class="skip" href="#main">Skip to the page</a>
 <Nav home="/"/>
 <main id="main"><slot/>
 <section class="ow-end" id="talk"><img class="ow-pic" src={end.big} srcset={end.set} sizes="100vw" width={end.w} height={end.h} alt="" loading="lazy"><div class="in"><div><h2>{C.end.heading}</h2><nav class="ow-more" aria-label="More to see">{go.map((g,i)=><a href={g.u} data-svc={g.k} data-name={g.n} style={`--c:${g.c};--t:${g.x};--q:${[-1.2,1,-.8,1.2,-1][i]}deg;--x:${[0,14,4,18,6][i]}px`}><b>{g.n}</b><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M3 12H36M26 3L36 12L26 21"/></svg></a>)}</nav><div class="cta"><a class="btn" target="_blank" rel="noopener" href={msg}>Message us on WhatsApp</a><a class="btn alt" href={'tel:'+TEL}>Call {PHONE}</a></div></div></div></section>

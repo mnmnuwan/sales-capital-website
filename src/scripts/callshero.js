@@ -1,4 +1,5 @@
 // The header of the call centre page. The phone rings, somebody picks up, the caller speaks and our agent answers. It goes round the calls once; after that, press the phone for another
+import {opening} from './opening.js';
 export function callshero(gsap,calm){
  const h=document.querySelector('.ch-hero'),$=s=>h.querySelector(s),$$=s=>[...h.querySelectorAll(s)],C=JSON.parse($('#ch-d').textContent),name=$('.wb-name'),hs=$('.ch-hs'),cord=$('.ch-cord'),[a,b]=$$('.ch-say'),ring=$('.ch-ring'),pick=$('.ch-pick'),o={y:0,r:0};
  let i=-1,tl,seen=true,ringing=false,rounds=0;
@@ -15,7 +16,7 @@ export function callshero(gsap,calm){
  pick.addEventListener('click',()=>{if(i<0)return;ringing?lift():call()});
  const wake=()=>{h.classList.toggle('hush',!seen);if(seen&&!document.hidden)tl?.resume();else tl?.pause()};new IntersectionObserver(e=>{seen=e.at(-1).isIntersecting;wake()}).observe(h);document.addEventListener('visibilitychange',wake);
  const go=()=>{const pill=$('.pill'),n=name.getBoundingClientRect(),p=pill.getBoundingClientRect();h.classList.add('go');const t=gsap.timeline();
-  t.set(pill,{opacity:0},0).to(name,{x:p.left+p.width/2-n.left-n.width/2,y:p.top+p.height/2-n.top-n.height/2,scale:p.width/n.width*.86,rotation:-3,duration:.5,ease:'power3.inOut'},.12).to(pill,{opacity:1,duration:.12},.52).to(name,{opacity:0,duration:.12},.54).add(()=>name.remove(),.7);
+  t.to(name,{x:p.left+p.width/2-n.left-n.width/2,y:p.top+p.height/2-n.top-n.height/2,scale:p.width/n.width*.86,rotation:-3,duration:.5,ease:'power3.inOut'},.12).to(pill,{opacity:1,duration:.12},.52).to(name,{opacity:0,duration:.12},.54).add(()=>name.remove(),.7);
   t.from($$('h1 span'),{y:90,opacity:0,duration:.5,stagger:.09,ease:'back.out(1.5)'},.46).from('.wb-tx .cta',{y:40,opacity:0,duration:.4,ease:'power3.out'},.95);
   t.from('.ch-road',{yPercent:100,duration:.45,ease:'power3.out'},.35).from('.ch-stage',{y:()=>innerHeight*.9,duration:.7,ease:'back.out(1)'},.45).add(call,1.35)};
- Promise.race([document.fonts.load('700 100px "Gemunu Libre"','calls'),new Promise(r=>setTimeout(r,800))]).catch(()=>{}).then(go)}
+ opening(gsap,go)}

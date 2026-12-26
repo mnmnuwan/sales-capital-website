@@ -1,5 +1,6 @@
 // The header of the content page. One big thing lands on the stage at a time, and more people stop to watch. Pick one yourself and it stays there
 const WHO=['eye','social','social','guide','numbers'];
+import {opening} from './opening.js';
 export function contenthero(gsap,calm){
  const h=document.querySelector('.ct-hero'),$=s=>h.querySelector(s),$$=s=>[...h.querySelectorAll(s)],btn=$$('.ct-btns button'),th=$$('.ct-t'),nm=$('.ct-name'),say=$('.ct-say'),name=$('.wb-name'),man=k=>$(`.ct-p[data-k="${k}"]`),left=k=>k==='eye'||k==='guide';
  let at=0,t,held=calm,seen=true,ready=calm;const here=new Set(calm?['eye','social','guide','numbers']:[]);
@@ -17,8 +18,8 @@ export function contenthero(gsap,calm){
  new IntersectionObserver(e=>{seen=e.at(-1).isIntersecting;wake()}).observe(h);document.addEventListener('visibilitychange',wake);
  h.classList.add('run');gsap.set($$('.ct-p'),{visibility:'hidden'});gsap.set(say,{scale:0});h.classList.add('empty');
  const go=()=>{const pill=$('.pill'),n=name.getBoundingClientRect(),p=pill.getBoundingClientRect();h.classList.add('go');const a=gsap.timeline();
-  a.set(pill,{opacity:0},0).to(name,{x:p.left+p.width/2-n.left-n.width/2,y:p.top+p.height/2-n.top-n.height/2,scale:p.width/n.width*.86,rotation:-3,duration:.5,ease:'power3.inOut'},.12).to(pill,{opacity:1,duration:.12},.52).to(name,{opacity:0,duration:.12},.54).add(()=>name.remove(),.7);
+  a.to(name,{x:p.left+p.width/2-n.left-n.width/2,y:p.top+p.height/2-n.top-n.height/2,scale:p.width/n.width*.86,rotation:-3,duration:.5,ease:'power3.inOut'},.12).to(pill,{opacity:1,duration:.12},.52).to(name,{opacity:0,duration:.12},.54).add(()=>name.remove(),.7);
   a.from($$('h1 span'),{y:90,opacity:0,duration:.5,stagger:.09,ease:'back.out(1.5)'},.46).from('.wb-tx .cta',{y:40,opacity:0,duration:.4,ease:'power3.out'},.95);
   a.from('.ct-road',{yPercent:100,duration:.45,ease:'power3.out'},.35).from('.ct-stage',{y:()=>innerHeight*.9,duration:.7,ease:'back.out(1)'},.45).add(()=>{come('eye');come('social')},.7);
   a.from(btn,{opacity:0,duration:.3},1.5).add(()=>{h.classList.remove('empty');ready=true;play(at,true)},1.6)};
- Promise.race([document.fonts.load('700 100px "Gemunu Libre"','content'),new Promise(r=>setTimeout(r,800))]).catch(()=>{}).then(go)}
+ opening(gsap,go)}
