@@ -1,0 +1,19 @@
+---
+// The cartoon header of the paid media page. A hand drops a coin into each pot and the plants grow. The one that sells gets more. Movement: scripts/adshero.js
+import {put} from '../characters/cast.js';import S from '../../content/paid-media.json';import {TEAMS} from '../data.js';
+const h=S.header,role=TEAMS.find(t=>t.id==='ads').role;
+const G='#2FA653',D='#1F7F3A',leaf=(x,y,f,s=1)=>`<path d="M0 0Q34 -40 84 -26Q58 18 0 0Z" fill="${f<0?D:G}" transform="translate(${x} ${y}) scale(${f*s} ${s})"/>`;
+const ICON=[`<path d="M0 25C-20 11 -26 1 -26 -7Q-26 -20 -13 -20Q-4 -20 0 -11Q4 -20 13 -20Q26 -20 26 -7C26 1 20 11 0 25Z" fill="#fff"/>`,`<circle cx="-5" cy="-5" r="16" fill="none" stroke="#1B1F3B" stroke-width="8"/><path d="M8 8L24 24" stroke="#1B1F3B" stroke-width="10" stroke-linecap="round"/>`,`<path d="M-13 -21L24 0L-13 21Z" fill="#1B1F3B" stroke="#1B1F3B" stroke-width="7" stroke-linejoin="round"/>`],PET=['#C9301F','#C3E3F4','#F9BC15'];
+const bloom=(i,x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})">${[0,1,2,3,4,5].map(k=>`<circle cx="${(Math.cos(k*1.047)*37).toFixed(1)}" cy="${(Math.sin(k*1.047)*37).toFixed(1)}" r="29" fill="${PET[i]}"/>`).join('')}<circle r="42" fill="${PET[i]}"/>${ICON[i]}</g>`;
+const plant=i=>`<g class="ph-grow"><path d="M0 0C-14 -70 14 -120 0 -214" fill="none" stroke="${D}" stroke-width="14" stroke-linecap="round"/>${leaf(-2,-48,1)}${leaf(-2,-74,-1)}${leaf(3,-122,1,.8)}${leaf(3,-140,-1,.8)}<g class="ph-more"><path d="M2 -120Q-70 -140 -84 -186M2 -110Q74 -126 90 -170" fill="none" stroke="${D}" stroke-width="10" stroke-linecap="round"/>${bloom(i,-86,-206,.62)}${bloom(i,92,-190,.62)}</g>${bloom(i,0,-240,1)}</g>`;
+const X=[150,440,730],N=[S.meta,S.google,S.tiktok].map(s=>s.name.replace(/ ads$/i,''));
+const pot=(x,n)=>`<g transform="translate(${x} 0)"><path d="M-76 684H76L58 806H-58Z" fill="#E8743B"/><path d="M-76 684H-34L-26 806H-58Z" fill="#C75A25"/><rect x="-90" y="654" width="180" height="42" rx="12" fill="#E8743B"/><path d="M-90 666Q-90 654 -78 654H-40V696H-78Q-90 696 -90 684Z" fill="#C75A25"/><text y="765" text-anchor="middle" fill="#fff" font-family="Gemunu Libre,Arial Narrow,sans-serif" font-weight="700" font-size="42">${n}</text></g>`;
+const coin=`<g class="ph-coin"><circle r="33" fill="#F9BC15"/><circle r="23" fill="none" stroke="#D99A00" stroke-width="6"/></g>`;
+const hand=`<path d="M22 -900H102V-96H22Z" fill="#fff"/><path d="M22 -900H48V-96H22Z" fill="#DADDEA"/><rect x="14" y="-122" width="96" height="34" rx="10" fill="#F9BC15"/><path d="M30 -90H94V-52Q94 -18 62 -16Q30 -18 30 -52Z" fill="#8A5333"/><path d="M42 -50Q20 -34 14 -6" fill="none" stroke="#8A5333" stroke-width="22" stroke-linecap="round"/><path d="M76 -40Q68 -14 38 2" fill="none" stroke="#A8693F" stroke-width="22" stroke-linecap="round"/>`;
+---
+<section class="wb-hero ph-hero lv" id="top"><b class="goname wb-name" aria-hidden="true">{role}</b><div class="ph-road" aria-hidden="true"></div>
+<div class="in"><div class="wb-tx"><span class="pill">{role}</span><h1><span>{h.line1}</span> <span>{h.line2}</span> <span>{h.line3}</span></h1>
+<div class="cta"><a class="btn" href="#talk">Talk to us</a>{['meta','google','tiktok'].map((k,i)=><a class="btn alt" href={'#'+k}>{N[i]}</a>)}</div></div>
+<div class="ph-stage"><svg class="chr" viewBox="0 0 1080 830" aria-hidden="true"><ellipse cx="530" cy="806" rx="500" ry="16" fill="#D99A00"/><g class="ph-num"><g transform="translate(965 806)" set:html={put('numbers',470,c=>({'#8E278F':'#2A3990'})[c]||c,1)}/></g>
+{X.map((x,i)=><g class="ph-plant" transform={`translate(${x} 672)`} set:html={plant(i)}/>)}<g set:html={X.map((x,i)=>pot(x,N[i])).join('')}/><g class="ph-drop" set:html={coin}/><g class="ph-hand"><Fragment set:html={hand+coin.replace('ph-coin','ph-held')}/></g></svg>
+<b class="ph-say">{h.says}</b>{N.map((n,i)=><button class="ph-pot" style={`--i:${i}`} aria-label={`Put a coin in the ${n} pot`}></button>)}</div></div></section>

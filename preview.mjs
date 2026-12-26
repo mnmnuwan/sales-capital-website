@@ -8,6 +8,7 @@ const PAGES=[
 {src:'services/web-development/index.html',file:'Home page/share/site/web.html',path:'/services/web-development/',one:'web.html',site:true},
 {src:'services/content/index.html',file:'Home page/share/site/content.html',path:'/services/content/',one:'content.html',site:true},
 {src:'services/call-centre-crm/index.html',file:'Home page/share/site/calls.html',path:'/services/call-centre-crm/',one:'calls.html',site:true},
+{src:'services/paid-media/index.html',file:'Home page/share/site/ads.html',path:'/services/paid-media/',one:'ads.html',site:true},
 {src:'team/index.html',file:'Home page/share/site/team.html',path:'/team/',one:'team.html',site:true},
 // the Our work pages hold too many pictures to pack into one file, so they are made only in share/site
 ...[['social-media','posts'],['video','video'],['animation','animation']].map(([d,n])=>({src:`work/${d}/index.html`,file:'Home page/share/site/'+n+'.html',path:`/work/${d}/`,one:n+'.html',site:true}))];

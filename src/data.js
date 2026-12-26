@@ -8,8 +8,8 @@ export const TEAMS=[
 {id:'web',who:'guide',page:'web-development',...I,c:'#FFFFFF',bg:'#FFF3CC',s:['web-development','seo']},
 {id:'calls',who:'voice',page:'call-centre-crm',...Y,c:'#2A3990',bg:'#2A3990',s:['call-centre-crm','call-centre-crm#crm']},
 {id:'events',who:'loud',page:'activations',...Y,c:'#1F7F3A',bg:'#1F7F3A',s:['events','promotions']},
-{id:'ads',who:'numbers',page:'paid-media',...Y,c:'#8E278F',bg:'#8E278F',s:['meta-ads','google-ads']}
-].map(t=>{const w=W[t.id];return {...t,role:w.name,bean:w.name,h:w.heading,p:w.text,say:w.says,s:[[w.first.name,t.s[0],w.first.line],[w.second.name,t.s[1],w.second.line]]}});
+{id:'ads',who:'numbers',page:'paid-media',...Y,c:'#8E278F',bg:'#8E278F',s:['paid-media#meta','paid-media#google','paid-media#tiktok']}
+].map(t=>{const w=W[t.id];return {...t,role:w.name,bean:w.name,h:w.heading,p:w.text,say:w.says,s:[[w.first.name,t.s[0],w.first.line],[w.second.name,t.s[1],w.second.line],...(w.third?[[w.third.name,t.s[2],w.third.line]]:[])]}});
 // the address of a service page. A # goes to a part of the page
 export const svc=s=>{const [p,h]=s.split('#');return `/services/${p}/${h?'#'+h:''}`};
 // OUR WORK in the menu: name, address (/work/<page>/), one line, colours, character ('' = the animation picture)

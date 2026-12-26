@@ -255,6 +255,13 @@
   "clip": "/src/assets/ready/calista-shop-floor-at-1.mp4",
   "poster": "/src/assets/ready/calista-shop-floor-at-1.webp"
  },
+ "/src/assets/videos/calista-shop-floor.mp4@3": {
+  "size": 2905020,
+  "w": 432,
+  "h": 768,
+  "clip": "/src/assets/ready/calista-shop-floor-at-3.mp4",
+  "poster": "/src/assets/ready/calista-shop-floor-at-3.webp"
+ },
  "/src/assets/videos/call-centre-floor.mp4@0.6+": {
   "size": 941679,
   "w": 968,

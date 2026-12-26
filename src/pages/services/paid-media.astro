@@ -1,0 +1,50 @@
+---
+// PAID MEDIA: what paid ads are, Meta, Google and TikTok. Words, pictures and videos: content/paid-media.json (change them on the editing screen)
+import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
+import '../../characters/cast.css';import '../../styles/home.css';import '../../styles/web.css';import '../../styles/ads.css';
+import {PAGES_READY,PHONE,TEL,wa} from '../../config.js';import {TEAMS} from '../../data.js';import {sizes,sample,pic} from '../../pictures.js';
+import Nav from '../../components/Nav.astro';import AdsHero from '../../components/AdsHero.astro';import Foot from '../../components/Foot.astro';import Pic from '../../components/Pic.astro';
+import S from '../../../content/paid-media.json';
+const {title:t,description:d}=S.seo,{what:W,meta:M,google:G,tiktok:T}=S,press=i=>i===0?'true':'false';
+const ppl=await Promise.all(M.people.map(async p=>({...p,s:await sizes(p.picture,[420,840])}))),tube=sample(G.tube,true),vids=T.videos.map(v=>({...v,s:sample(v)})),ban=pic(G.display.picture);
+// the lights over the city. a = follows you already, b = the people you would choose
+let sd=5;const rnd=()=>(sd=sd*16807%2147483647)/2147483647;const lights=Array.from({length:74},(_,i)=>({x:(3+rnd()*94).toFixed(1),y:(4+rnd()*90).toFixed(1),k:i<4?'a':i%2?'b':'',d:(rnd()*.9).toFixed(2),s:(.8+rnd()*.7).toFixed(2)}));
+const arrow='<svg viewBox="0 0 40 24" aria-hidden="true"><path d="M3 12H36M26 3L36 12L26 21"/></svg>',tick='<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 17L13 25L27 7"/></svg>',lens='<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="13" cy="13" r="9"/><path d="M20 20L29 29"/></svg>';
+---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{t}</title><meta name="description" content={d}><meta property="og:title" content={t}><meta property="og:description" content={d}><meta name="theme-color" content="#8E278F"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><script is:inline>document.documentElement.classList.add('js')</script></head>
+<body data-ready={PAGES_READY.join(' ')}><a class="skip" href="#main">Skip to the page</a>
+<Nav home="/"/>
+<main id="main">
+<AdsHero/>
+
+<section class="pm-w" id="paid"><Pic class="pm-bg" src={W.photo}/><div class="in"><div class="pm-wt"><div><h2>{W.heading}</h2><p class="lead">{W.text}</p></div>
+<div class="pm-try"><div class="pm-sw" role="group" aria-label="Compare"><button aria-pressed="true">{W.off}</button><button aria-pressed="false">{W.on}</button></div><p role="status" data-off={W.offLine} data-on={W.onLine}>{W.offLine}</p></div></div>
+<div class="pm-town" aria-hidden="true">{lights.map(l=><i class={l.k} style={`left:${l.x}%;top:${l.y}%;--d:${l.d}s;--s:${l.s}`}></i>)}</div><p class="pm-note">{W.note}</p>
+<ul class="pm-vals">{W.values.map(v=><li><h3>{v.name}</h3><p>{v.text}</p></li>)}</ul></div></section>
+
+<section class="pm-m" id="meta"><Pic class="pm-bg" src={M.photo}/><div class="in"><div class="pm-two"><div><span class="pill">{M.name}</span><h2>{M.heading}</h2><p class="lead">{M.text}</p>
+<div class="pm-ppl" role="group" aria-label="Choose a person">{ppl.map((p,i)=><button aria-pressed={press(i)}>{p.who}</button>)}</div></div>
+<div class="pm-seen"><div class="pm-ph" aria-live="polite">{ppl.map((p,i)=><article class:list={['pm-ad',{on:i===0}]}><header><i>{p.brand[0]}</i><div><b>{p.brand}</b><span>Sponsored</span></div></header><img src={i===0?p.s.big:undefined} data-src={p.s.big} data-set={p.s.set} width={p.s.w} height={p.s.h} alt={`An ad for ${p.brand}`} loading="lazy" decoding="async"><footer>{p.button}<Fragment set:html={arrow}/></footer></article>)}</div>
+<div class="pm-why">{ppl.map((p,i)=><ul class:list={[{on:i===0}]}><li class="h">Why this ad?</li>{p.why.map(w=><li><Fragment set:html={tick}/>{w}</li>)}</ul>)}</div></div></div>
+<p class="pm-note">{M.note}</p><h3 class="pm-vh">{M.valueHeading}</h3><ol class="pm-steps">{M.values.map(v=><li><h4>{v.name}</h4><p>{v.text}</p></li>)}</ol></div></section>
+
+<section class="pm-g" id="google"><div class="wd-back"><Pic src={G.photo}/></div><div class="in"><div class="pm-gt"><div><span class="pill">{G.name}</span><h2>{G.heading}</h2></div><p class="lead">{G.text}</p></div>
+<div class="pm-serp"><div class="pm-bar"><div class="pm-q"><Fragment set:html={lens}/><b aria-live="polite">{G.searches[0].search}</b></div><button class="pm-nx">Another search</button></div>
+<div class="pm-set"><label>{G.label}<input id="pm-b" maxlength="22" placeholder={G.placeholder} autocomplete="organization" enterkeyhint="done"></label><div class="pm-sw" role="group" aria-label="Compare"><button aria-pressed="true">{G.off}</button><button aria-pressed="false">{G.on}</button></div></div>
+<ol class="pm-res"><li class="o"><b><span class="ot">{G.searches[0].other}</span> one</b><i></i></li><li class="o"><b><span class="ot">{G.searches[0].other}</span> two</b><i></i></li><li class="o"><b><span class="ot">{G.searches[0].other}</span> three</b><i></i></li>
+<li class="me"><small data-off="You, on page two" data-on="Sponsored">You, on page two</small><b class="bn">{G.placeholder}</b><p>{G.searches[0].line}</p></li></ol></div><p class="pm-note">{G.note}</p>
+<div class="pm-gv"><h3 class="pm-vh">{G.valueHeading}</h3><ul>{G.values.map(v=><li><Fragment set:html={tick}/><div><h4>{v.name}</h4><p>{v.text}</p></div></li>)}</ul></div>
+<h3 class="pm-vh">{G.placesHeading}</h3><div class="pm-places"><figure><div class="pm-tube"><video data-src={tube.src} poster={tube.img} width={tube.w} height={tube.h} muted loop playsinline preload="none" aria-label="A few silent seconds of a film we made for The Residencies"></video><span>Skip ad</span></div><figcaption><h4>{G.tube.name}</h4><p>{G.tube.text}</p></figcaption></figure>
+<figure><div class="pm-site"><div class="ln2"><i></i><i></i><i></i><i></i><i></i><i></i></div><img src={ban.src} width={ban.width} height={ban.height} alt="A web banner we made" loading="lazy"></div><figcaption><h4>{G.display.name}</h4><p>{G.display.text}</p></figcaption></figure></div></div></section>
+<script type="application/json" id="pm-d" set:html={JSON.stringify(G.searches).replace(/</g,'\\u003c')}></script>
+
+<section class="pm-t" id="tiktok"><div class="pm-blur" aria-hidden="true">{vids.map((v,i)=><img class:list={[{on:i===0}]} src={v.s.img} width={v.s.w} height={v.s.h} alt="" loading="lazy">)}</div><div class="in"><div class="pm-tk"><div class="pm-tt"><span class="pill">{T.name}</span><h2>{T.heading}</h2><p class="lead">{T.text}</p></div>
+<div class="pm-tv"><div class="pm-vs">{vids.map((v,i)=><div class:list={['pm-v',{on:i===0}]}><video data-src={v.s.src} poster={v.s.img} width={v.s.w} height={v.s.h} muted loop playsinline preload="none" aria-label={`${v.brand}: a few silent seconds`}></video><b>{v.brand}</b></div>)}<div class="pm-ring" aria-hidden="true"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="33"/><circle class="r" cx="40" cy="40" r="33" pathLength="1"/></svg><b>3</b></div></div>
+<div class="pm-ask"><p>{T.ask}</p><button class="stay">Stay</button><button class="next">Swipe</button></div></div>
+<div class="pm-hook" aria-live="polite">{vids.map((v,i)=><div class:list={[{on:i===0}]}><h3>{v.title}</h3><p>{v.text}</p></div>)}</div></div>
+<p class="pm-note">{T.note}</p><h3 class="pm-vh">{T.valueHeading}</h3><ul class="pm-tl">{T.values.map(v=><li><h4>{v.name}</h4><p>{v.text}</p></li>)}</ul></div></section>
+
+<section class="wd-end" id="talk"><Pic class="wd-pic" src={S.end.photo}/><div class="in"><h2>{S.end.heading}</h2><nav class="wd-more" aria-label="Our other services">{TEAMS.filter(x=>x.id!=='ads').map((x,i)=><a href={`/services/${x.page}/`} data-svc={x.page+'-page'} data-name={x.role} style={`--c:${x.c};--t:${x.t};--q:${[-1.2,1,-.8,1.2,-1][i]}deg;--x:${[0,14,4,18,6][i]}px`}><b>{x.role}</b><Fragment set:html={arrow}/></a>)}</nav><div class="cta"><a class="btn" target="_blank" rel="noopener" href={wa('Hello Sales Capital, I’d like to talk about paid ads for my brand.')}>Message us on WhatsApp</a><a class="btn alt" href={'tel:'+TEL}>Call {PHONE}</a></div></div></section>
+</main><Foot/>
+<script>import '../../scripts/ads.js';</script></body></html>
