@@ -5,7 +5,7 @@ const Y={pill:'#F9BC15',pt:'#1B1F3B',fg:'#fff',t:'#fff'},I={pill:'#2A3990',pt:'#
 export const TEAMS=[
 {id:'social',who:'social',page:'social-media',...I,c:'#C3E3F4',bg:'#C3E3F4',s:['social-media','influencers']},
 {id:'content',who:'eye',page:'content',...Y,c:'#C9301F',bg:'#C9301F',s:['content','content']},
-{id:'web',who:'guide',page:'web-development',...I,c:'#FFFFFF',bg:'#FFF3CC',s:['web-development','seo']},
+{id:'web',who:'guide',page:'web-development',...I,c:'#FFFFFF',bg:'#FFF3CC',s:['web-development','web-development#seo']},
 {id:'calls',who:'voice',page:'call-centre-crm',...Y,c:'#2A3990',bg:'#2A3990',s:['call-centre-crm','call-centre-crm#crm']},
 {id:'events',who:'loud',page:'activations',...Y,c:'#1F7F3A',bg:'#1F7F3A',s:['activations#activations','activations#promotions']},
 {id:'ads',who:'numbers',page:'paid-media',...Y,c:'#8E278F',bg:'#8E278F',s:['paid-media#meta','paid-media#google','paid-media#tiktok']}

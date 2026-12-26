@@ -3,25 +3,16 @@ import Reach from '../../components/Reach.astro';
 // WEB DEVELOPMENT. Words and pictures: content/web-development.json (change them on the editing screen)
 import Early from '../../components/Early.astro';import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
 import '../../characters/cast.css';import '../../styles/home.css';import '../../styles/web.css';
-import {PAGES_READY,PHONE,TEL,wa} from '../../config.js';import {TEAMS} from '../../data.js';import {sizes} from '../../pictures.js';import {bird} from '../../characters/peacock.js';import {lanka,at} from '../../lanka.js';
-import Nav from '../../components/Nav.astro';import WebHero from '../../components/WebHero.astro';import Foot from '../../components/Foot.astro';
+import {PAGES_READY,PHONE,TEL,wa} from '../../config.js';import {TEAMS} from '../../data.js';import {sizes} from '../../pictures.js';import {bird} from '../../characters/peacock.js';
+import Nav from '../../components/Nav.astro';import WebHero from '../../components/WebHero.astro';import Seo from '../../components/Seo.astro';import Foot from '../../components/Foot.astro';
 import S from '../../../content/web-development.json';
 const {title:t,description:d}=S.google,host=u=>u.replace(/^https?:\/\/(www\.)?/,'').replace(/\/.*$/,'');
 const sites=await Promise.all(S.websites.map(async w=>({...w,bg:await sizes(w.background,[900,1920]),win:await sizes(w.window,[720,1440]),parts:await Promise.all(w.parts.map(async p=>({...p,s:await sizes(p.picture,[320,1440])})))})));
 const needs=await Promise.all(S.needs.list.map(async n=>({n:n.need,m:n.message,w:n.website,u:n.link,h:host(n.link),t:n.text,s:await sizes(n.picture,[720,1440])})));
-const photo=async p=>sizes(p,[900,2000]),wall=await photo(S.demos.photo),wood=await photo(S.needs.photo),end=await photo(S.end.photo);
+const photo=async p=>sizes(p,[900,2000]),wood=await photo(S.needs.photo),end=await photo(S.end.photo);
 // the first letter o in the opening words is the hole you fly through
 const [o1,o2]=(i=>i<0?[S.fly.line1,'']:[S.fly.line1.slice(0,i),S.fly.line1.slice(i+1)])(S.fly.line1.toLowerCase().indexOf('o'));
-// THE SMALL DEMOS. Made-up samples, so nobody mistakes them for live information
-const web=async n=>sizes(`/src/assets/web/${n}.webp`,[900]);
-const PAINT=await Promise.all([['Matte White','#EEEEEE'],['Liquid Caramel','#C3A485'],['Matte Grey','#474747'],['Obsidian Ash','#2B2B2B'],['Obsidian Black','#111111'],['Obsidian White','#FAFAFA']].map(async([n,c])=>({n,c,s:(await web('paint-'+n.toLowerCase().replace(' ','-'))).big})));
-const CARS=await Promise.all([['sealion','BYD Sealion 6','Electric'],['q3','Audi Q3 Sportback','Petrol'],['rd6','Geely Riddara RD6','Electric'],['kingwin','Kingwin Plus','Electric']].map(async([f,n,k])=>({n,k,s:await web('car-'+f)})));
-const PLANS=await Promise.all([['2','2 bedrooms','2 bathrooms and parking for one car.'],['3','3 bedrooms','3 bathrooms and parking for one car.']].map(async([f,n,x])=>({n,x,s:await web('plan-'+f)})));
-const PINS=[[79.95,6.93,1,1],[80.05,7.25,1,0],[80.63,7.29,1,1],[80.4,6.68,0,1],[80.22,6.06,1,1],[80.55,5.98,0,0],[81.1,6.18,1,1],[80.77,6.96,0,0],[81.05,6.98,0,1],[80.4,8.33,1,1],[81.18,8.55,0,0],[81.65,7.7,1,0],[79.9,8.05,0,1],[80.05,9.63,1,0]].map(([x,y,f,a])=>({p:at(x,y),f,a}));
-const DOORS=[['Open','Public talk','#1F7F3A'],['Members','Working group','#2A3990'],['CEO','Round table','#C9301F'],['Invitation','Private dinner','#8E278F']],WHO=[['Visitor','0'],['Member','01'],['CEO','012'],['Invited guest','03']];
-const link=n=>S.websites.find(w=>w.name.startsWith(n))||S.websites[0];
 const arrow='<svg viewBox="0 0 40 24" aria-hidden="true"><path d="M3 12H36M26 3L36 12L26 21"/></svg>',tick='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13L10 19L20 6"/></svg>';
-const Y=[['XPENG','The full map'],['Oceanfront','See every plan'],['UN','See the real events']];
 ---
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{t}</title><meta name="description" content={d}><meta property="og:title" content={t}><meta property="og:description" content={d}><meta name="theme-color" content="#FFF3CC"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><Early/></head>
@@ -39,18 +30,10 @@ const Y=[['XPENG','The full map'],['Oceanfront','See every plan'],['UN','See the
 <div class="wd-fin run"><div set:html={bird('',{live:true})}/><h3>{S.fly.closing}</h3><a class="btn" href="#needs">Tell us what you need</a></div>
 </div></section>
 
-<section class="wd-try" id="try"><div class="wd-back"><img src={wall.big} srcset={wall.set} sizes="100vw" width={wall.w} height={wall.h} alt="" loading="lazy"></div><div class="in"><h2>{S.demos.heading}</h2><p class="lead">{S.demos.text}</p>
-<div class="wd-toys">
-<article class="wd-toy t1" style="--c:#8E278F;--t:#fff"><h3>Paint the car</h3><div class="wd-box"><img class="wd-car" src={PAINT[1].s} width="900" height="342" alt="The car in the paint you picked" loading="lazy"><div class="wd-sw" role="group" aria-label="Paint">{PAINT.map((p,i)=><button style={`--c:${p.c}`} data-s={p.s} aria-label={p.n} aria-pressed={i===1?'true':'false'}></button>)}</div><p role="status">Liquid Caramel</p></div><a href={link('AVATR').link+'/avatr11'} target="_blank" rel="noopener">Paint it on the AVATR website</a></article>
-<article class="wd-toy t2" style="--c:#F9BC15;--t:#1B1F3B"><h3>Type any number plate</h3><div class="wd-box"><form class="wd-plate"><label class="vh" for="plate">Number plate, a made-up one is fine</label><input id="plate" maxlength="8" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ABC 1234"><button class="btn s">Find my parts</button></form><div class="wd-parts" role="status"><p>Make one up. We’ll pretend to know the car.</p></div></div><a href={link('Monroe').link} target="_blank" rel="noopener">Use a real plate on the Monroe website</a></article>
-<article class="wd-toy t3" style="--c:#2A3990;--t:#fff"><h3>Find a charger</h3><div class="wd-box wd-map"><svg viewBox="-10 0 260 410" role="img" aria-label="Map of Sri Lanka with sample charging stations"><path d={lanka()} fill="#5FA66F"/>{PINS.map(p=><g class="wd-pin" data-f={p.f} data-a={p.a} transform={`translate(${p.p[0]} ${p.p[1]})`}><path d="M0 0C-5-11-14-16-14-27A14 14 0 0 1 14-27C14-16 5-11 0 0Z"/><circle cy="-27" r="5.500" fill="#fff"/></g>)}</svg><div class="wd-opts" role="group" aria-label="Kind of station"><button data-k="" aria-pressed="true">All</button><button data-k="f" aria-pressed="false">Fast</button><button data-k="a" aria-pressed="false">Open 24/7</button><p role="status">{PINS.length} sample stations</p></div></div><a href={link(Y[0][0]).link+'/charging_network'} target="_blank" rel="noopener">See the real map on the XPENG website</a></article>
-<article class="wd-toy t4" style="--c:#C3E3F4;--t:#1B1F3B"><h3>Pick your home</h3><div class="wd-box wd-plan"><div class="wd-plans">{PLANS.map((p,i)=><img class:list={{on:i===1}} src={p.s.big} width={p.s.w} height={p.s.h} alt={`Floor plan, ${p.n}`} loading="lazy">)}</div><div class="wd-opts" role="group" aria-label="Bedrooms">{PLANS.map((p,i)=><button data-x={p.x} aria-pressed={i===1?'true':'false'}>{p.n}</button>)}</div><p role="status">{PLANS[1].x}</p></div><a href={link(Y[1][0]).link+'/apartments/'} target="_blank" rel="noopener">See every plan on the Oceanfront website</a></article>
-<article class="wd-toy t5" style="--c:#1F7F3A;--t:#fff"><h3>Which doors open for you?</h3><div class="wd-box"><div class="wd-doors">{DOORS.map(([n,e,c],i)=><div class:list={['wd-door',{open:i===0}]} style={`--c:${c}`}><span>{e}</span><b>{n}</b></div>)}</div><div class="wd-opts" role="group" aria-label="Who are you?">{WHO.map(([n,k],i)=><button data-k={k} aria-pressed={i===0?'true':'false'}>{n}</button>)}</div><p role="status">1 of 4 sample events is open to you.</p></div><a href={link(Y[2][0]).link+'/Events'} target="_blank" rel="noopener">See the events on the UN Global Compact website</a></article>
-<article class="wd-toy t6" style="--c:#C9301F;--t:#fff"><h3>Find a car</h3><div class="wd-box"><div class="wd-opts" role="group" aria-label="Fuel">{['All','Electric','Petrol'].map((f,i)=><button data-k={i?f:''} aria-pressed={i===0?'true':'false'}>{f}</button>)}</div><div class="wd-cars">{CARS.map(c=><figure data-k={c.k}><img src={c.s.big} width={c.s.w} height={c.s.h} alt="" loading="lazy"><figcaption><b>{c.n}</b>{c.k}</figcaption></figure>)}</div></div><a href={link('Evolution').link} target="_blank" rel="noopener">Search them all on Evolution Auto Direct</a></article>
-</div></div></section>
-
 <section class="wd-needs" id="needs"><img class="wd-pic" src={wood.big} srcset={wood.set} sizes="100vw" width={wood.w} height={wood.h} alt="" loading="lazy"><div class="in"><div class="wd-paper"><h2>{S.needs.heading}</h2><p>{S.needs.text}</p><div class="wd-ticks">{needs.map((n,i)=><button data-n={i} aria-pressed={i===0?'true':'false'}><i set:html={tick}/>{n.n}</button>)}</div></div>
 <div class="wd-side"><div class="wd-proof" aria-live="polite"></div><div class="wd-send"><a class="btn" target="_blank" rel="noopener" href={wa()}>Send us this list</a><span></span></div></div></div></section>
+
+<Seo/>
 
 <section class="wd-end" id="talk"><img class="wd-pic" src={end.big} srcset={end.set} sizes="100vw" width={end.w} height={end.h} alt="" loading="lazy"><div class="in"><h2>{S.end.heading}</h2><nav class="wd-more" aria-label="Our other services">{TEAMS.filter(x=>x.id!=='web').map((x,i)=><a href={`/services/${x.page}/`} data-svc={x.page+'-page'} data-name={x.role} style={`--c:${x.c};--t:${x.t};--q:${[-1.2,1,-.8,1.2,-1][i]}deg;--x:${[0,14,4,18,6][i]}px`}><b>{x.role}</b><Fragment set:html={arrow}/></a>)}</nav><Reach service="web" msg={wa('Hello Sales Capital, I’d like to talk about a website.')}/></div></section>
 </main><Foot/>

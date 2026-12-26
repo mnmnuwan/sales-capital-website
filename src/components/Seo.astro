@@ -1,0 +1,25 @@
+---
+// SEO, on the web development page. A sample shop climbs the search results while you read our six steps.
+// Movement: scripts/seo.js. Looks: styles/seo.css. Words: content/web-development.json, "seo"
+import '../styles/seo.css';import Pic from './Pic.astro';import W from '../../content/web-development.json';
+const S=W.seo,M=S.sample,tick='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13L10 19L20 6"/></svg>',cross='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5L19 19M19 5L5 19"/></svg>';
+---
+<section class="se" id="seo"><div class="wd-back"><Pic src={S.photo}/></div><div class="in">
+<div class="se-top"><h2>{S.heading}</h2><p class="lead">{S.text}</p></div>
+<div class="se-climb">
+<div class="se-card" data-s="6" role="img" aria-label="A sample search page. As our work goes on, the shop climbs from place 14 to the top.">
+<div class="se-bar"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.500"/><path d="M15 15L21 21"/></svg><span class="se-q">{M.search}</span><small>Sample search</small></div>
+<div class="se-list"><div class="se-sug">{M.others.map(o=><span>{o}</span>)}</div>
+{Array.from({length:18},(_,i)=><div class="se-row" data-n={i+1} style={`--w:${[62,48,71,55,66,44][i%6]}%`}><b>{i+1}</b><span><i></i><i></i></span></div>)}
+<div class="se-me"><b class="se-n">1</b><div><p class="se-u">{M.address}</p><p class="se-t"><span class="old">{M.before}</span><span class="new">{M.title}</span></p>
+<p class="se-x"><span class="old">{M.beforeText}</span><span class="new">{M.text}</span></p>
+<p class="se-g">{M.checks.map(c=><span><i class="bad" set:html={cross}/><i class="ok" set:html={tick}/><span class="bad">{c.before}</span><span class="ok">{c.after}</span></span>)}</p>
+<p class="se-k">{M.pages.map(p=><span>{p}</span>)}</p>
+<p class="se-m"><svg viewBox="0 0 24 24"><path d="M12 22C7 16 5 13 5 9.500A7 7 0 0 1 19 9.500C19 13 17 16 12 22Z"/></svg>{M.place}</p></div></div>
+<div class="se-rep"><p>{M.report}</p><div>{[18,26,33,49,68,92].map((h,i)=><i style={`--h:${h}%;--i:${i}`}></i>)}</div></div>
+</div></div>
+<ol class="se-steps">{S.steps.map((s,i)=><li><b>{i+1}</b><div><h3>{s.name}</h3><p>{s.text}</p></div></li>)}</ol>
+</div>
+<div class="se-ans"><h3>{S.answers.heading}</h3><dl>{S.answers.list.map(a=><div><dt>{a.question}</dt><dd>{a.answer}</dd></div>)}</dl><a class="btn" href="/talk-to-us/#form" data-lead="web">{S.button}</a></div>
+</div></section>
+<script>import '../scripts/seo.js';</script>

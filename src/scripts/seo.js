@@ -1,0 +1,7 @@
+// SEO: the step you are reading decides what the sample search page shows. The rows are placed by hand, CSS moves them
+{const card=document.querySelector('.se-card'),list=card.querySelector('.se-list'),me=card.querySelector('.se-me'),no=card.querySelector('.se-n'),rep=card.querySelector('.se-rep'),rows=[...card.querySelectorAll('.se-row')],L=[...document.querySelectorAll('.se-steps li')],PLACE=[14,14,9,5,2,1];let now=-1,raf=0;
+const put=()=>{const s=now+1,p=PLACE[now],h=rows[0].offsetHeight,sug=card.querySelector('.se-sug'),top=s===1?sug.offsetHeight+Math.min(h,list.offsetHeight-sug.offsetHeight-me.offsetHeight-10):p===1?0:h,mh=me.offsetHeight;
+ me.style.transform=`translateY(${top}px)`;rows.forEach((r,i)=>{const n=i+1;r.style.transform=`translateY(${n<p?top-(p-n)*h:top+mh+(n-p-1)*h}px)`;r.style.visibility=n===p?'hidden':''});rep.style.transform=`translateY(${top+mh}px)`};
+const show=i=>{if(i===now)return;now=i;card.dataset.s=i+1;no.textContent=PLACE[i];L.forEach((l,k)=>l.classList.toggle('on',k===i));put()};
+const look=()=>{raf=0;const c=card.getBoundingClientRect(),line=innerWidth<900?(c.bottom+innerHeight)/2+20:innerHeight*.56;let i=0;L.forEach((l,k)=>{if(l.getBoundingClientRect().top<line)i=k});show(i)};
+card.classList.add('live');addEventListener('scroll',()=>{raf||=requestAnimationFrame(look)},{passive:true});new ResizeObserver(()=>{if(now>=0)put()}).observe(list);document.fonts.ready.then(()=>{if(now>=0)put()});look()}

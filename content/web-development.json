@@ -1,7 +1,7 @@
 {
   "google": {
-    "title": "Website development in Sri Lanka | Sales Capital",
-    "description": "Websites with maps, bookings, searches and floor plans that really work. Fly through seven we built, and try the parts yourself."
+    "title": "Website development and SEO in Sri Lanka | Sales Capital",
+    "description": "Fly through seven websites we built, tick what yours should do, and see the six steps we take to help people find it on Google."
   },
   "header": {
     "line1": "Websites",
@@ -200,11 +200,6 @@
       ]
     }
   ],
-  "demos": {
-    "photo": "/src/assets/photos/wall.webp",
-    "heading": "Go on, press something",
-    "text": "Small working copies of things we built."
-  },
   "needs": {
     "photo": "/src/assets/photos/wood.webp",
     "heading": "What should yours do?",
@@ -291,6 +286,94 @@
         "picture": "/src/assets/web/driv-brands.webp"
       }
     ]
+  },
+  "seo": {
+    "photo": "/src/assets/photos/wall.webp",
+    "heading": "Now help people find it",
+    "text": "SEO is short for search engine optimisation. It helps your website come up when people search for what you sell, and you don’t pay for each click.",
+    "steps": [
+      {
+        "name": "Find the words",
+        "text": "We look up what your customers really type, in English, Sinhala and Tamil. Your pages are then built around those words."
+      },
+      {
+        "name": "Check the website",
+        "text": "We look for anything that holds it back: slow pages, missing titles, broken links, or pages Google can’t read."
+      },
+      {
+        "name": "Fix what’s broken",
+        "text": "We make the pages fast, give each one a clear title, and repair the links. That’s good for Google and good for people."
+      },
+      {
+        "name": "Answer the questions",
+        "text": "We write pages and articles that answer what people ask before they buy. Each one is another way in."
+      },
+      {
+        "name": "Get known nearby",
+        "text": "We set up your Google Business Profile, keep your details right, and ask trusted websites to link to you."
+      },
+      {
+        "name": "Show you the numbers",
+        "text": "Every month you see what moved: searches, visits, calls and forms. Then we pick the next words and go again."
+      }
+    ],
+    "sample": {
+      "search": "birthday cakes in colombo",
+      "others": [
+        "birthday cake delivery near me",
+        "eggless chocolate cake colombo",
+        "උපන්දින කේක්",
+        "பிறந்தநாள் கேக்"
+      ],
+      "address": "yourshop.lk",
+      "before": "Home",
+      "beforeText": "Welcome to our website. Click here.",
+      "title": "Birthday cakes in Colombo | Your Shop",
+      "text": "Pick a size and a flavour. We bake it and bring it to your door.",
+      "checks": [
+        {
+          "before": "Slow on phones",
+          "after": "Fast on phones"
+        },
+        {
+          "before": "No clear title",
+          "after": "Clear title"
+        },
+        {
+          "before": "Broken links",
+          "after": "Links work"
+        }
+      ],
+      "pages": [
+        "Cake sizes",
+        "Delivery areas",
+        "How to order"
+      ],
+      "place": "Colombo 5. Open until 8 pm",
+      "report": "Sample report: visits from Google"
+    },
+    "answers": {
+      "heading": "Straight answers",
+      "list": [
+        {
+          "question": "How long does it take?",
+          "answer": "Longer than an ad. Google has to find your new pages, read them and trust them. We start with the fixes that work fastest, and you see what moved every month."
+        },
+        {
+          "question": "Can you promise first place?",
+          "answer": "No, and be careful with anyone who does. Google decides the order, and it keeps changing. We promise the work, and honest numbers."
+        },
+        {
+          "question": "SEO or paid ads?",
+          "answer": "Ads bring people today, and stop when the budget stops. SEO is slower and keeps working. Many brands start with both."
+        },
+        {
+          "question": "What about ChatGPT and other AI answers?",
+          "answer": "They read websites too. Clear pages with direct answers give them something to quote, so the same work helps there."
+        }
+      ]
+    },
+    "button": "Ask us about SEO"
   },
   "end": {
     "photo": "/src/assets/photos/end.webp",

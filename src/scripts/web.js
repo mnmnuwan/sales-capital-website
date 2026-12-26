@@ -32,20 +32,6 @@ const D=$('.wd-big');$$('.wd-fts button').forEach(b=>b.addEventListener('click',
  const to=(i,b)=>scrollTo({top:F.getBoundingClientRect().top+scrollY-top()+C(i)*H,behavior:b});
  R.forEach((b,i)=>b.addEventListener('click',()=>to(i,Math.abs(i-cur)>1?'instant':'smooth')))}
 }
-{// TRY IT: small working pieces
- const T=n=>$('.t'+n),opts=(r,f)=>{const L=$$('.wd-opts button',r);L.forEach((b,i)=>b.addEventListener('click',()=>{press(L,b);f(b,i)}))},say=(r,x)=>{$('[role=status]',r).textContent=x};
- // paint. The other colours start loading when the car comes near
- const S=$$('.wd-sw button'),car=$('.wd-car');new IntersectionObserver((e,ob)=>{if(e.some(x=>x.isIntersecting)){S.forEach(b=>{new Image().src=b.dataset.s});ob.disconnect()}},{rootMargin:'600px'}).observe(car);
- S.forEach(b=>b.addEventListener('click',()=>{press(S,b);car.src=b.dataset.s;say(T(1),b.getAttribute('aria-label'))}));
- // number plate. The same plate always finds the same pretend car
- const P=$('.wd-parts'),inp=$('#plate'),V=[['Small hatchback','Front shocks','Rear shocks','Mounting kit'],['Family SUV','Front struts','Rear shocks','Coil springs'],['Pickup truck','Heavy duty shocks','Steering damper','Leaf springs'],['Delivery van','Front struts','Heavy duty shocks','Mounting kit']];
- $('.wd-plate').addEventListener('submit',e=>{e.preventDefault();const v=inp.value.trim().toUpperCase();if(v.length<3){P.replaceChildren(make('p','','Three letters or numbers, at least.'));inp.focus();return}const c=V[[...v].reduce((a,x)=>a+x.charCodeAt(0),0)%4],u=make('ul');c.slice(1).forEach(x=>{const l=make('li','',x);l.append(make('b','','Fits'));u.append(l)});P.replaceChildren(make('p','',`Sample result for ${v}: ${c[0].toLowerCase()}`),u);inp.blur()});
- // charging map
- const N=$$('.wd-pin');opts(T(3),b=>{let n=0;N.forEach(p=>{const k=b.dataset.k,ok=!k||p.dataset[k]==='1';p.classList.toggle('no',!ok);n+=ok});say(T(3),`${n} sample stations`)});
- // floor plans, doors, cars
- const I=$$('.wd-plans img');opts(T(4),(b,i)=>{I.forEach((x,k)=>x.classList.toggle('on',k===i));say(T(4),b.dataset.x)});
- const O=$$('.wd-door');opts(T(5),b=>{const k=b.dataset.k;O.forEach((d,i)=>d.classList.toggle('open',k.includes(i)));say(T(5),`${k.length} of 4 sample events ${k.length>1?'are':'is'} open to you.`)});
- const Q=$$('.wd-cars figure');opts(T(6),b=>Q.forEach(c=>c.classList.toggle('no',!!b.dataset.k&&c.dataset.k!==b.dataset.k)))}
 {// THE CHECKLIST. The button writes the WhatsApp message
  const {needs:A,wa}=JSON.parse($('#wd-d').textContent),P=$('.wd-proof'),H=P.parentNode,B=$$('.wd-ticks>button'),a=$('.wd-send a'),n=$('.wd-send span');
  const show=i=>{const s=A[i],l=make('a','lk','Visit the website');l.href=s.u;l.target='_blank';l.rel='noopener';P.replaceChildren(frame(s.s.big,s.h,s.u,s.s.set),make('h3','',`Yes. We did it for ${s.w}`),make('p','',s.t),l)};
