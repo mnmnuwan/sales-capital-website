@@ -5,11 +5,11 @@ const calm=matchMedia('(prefers-reduced-motion:reduce)').matches||location.searc
 nav(gsap,calm);soon();leave(gsap,calm);callshero(gsap,calm);$$('.tail').forEach(e=>e.classList.remove('hush'));
 const once=(el,f,o)=>{const io=new IntersectionObserver(e=>{if(e.at(-1).isIntersecting){io.disconnect();f()}},o);io.observe(el)};
 {// QUALIFY. Each question gets its answer, then the lead is sorted
- const B=$$('.cc-leads button'),C=$$('.cc-call');let T=[];
+ const B=$$('.cc-leads button'),C=$$('.cc-call');let T=[],mine=false;
  const call=i=>{T.forEach(clearTimeout);T=[];press(B,B[i]);only(C,i);const L=$$('li',C[i]),v=$('.cc-ver',C[i]),end=()=>{v.classList.add('show');B[i].classList.add('done')};
   if(calm){L.forEach(l=>l.classList.add('show','ans'));end();return}
   L.forEach(l=>l.classList.remove('show','ans'));v.classList.remove('show');L.forEach((l,k)=>{T.push(setTimeout(()=>l.classList.add('show'),200+k*950),setTimeout(()=>l.classList.add('ans'),700+k*950))});T.push(setTimeout(end,4300))};
- B.forEach((b,i)=>b.addEventListener('click',()=>call(i)));if(calm)call(0);else once($('.cc-calls'),()=>call(0),{threshold:.35})}
+ B.forEach((b,i)=>b.addEventListener('click',()=>{mine=true;call(i)}));if(calm)call(0);else once($('.cc-calls'),()=>{if(!mine)call(0)},{threshold:.35})}
 {// THE KEYPAD
  const B=$$('.cc-keys button'),K=$$('.cc-k'),load=i=>{const m=$('img',K[i]);if(m&&!m.getAttribute('src')){m.sizes='(max-width:1000px) 92vw, 640px';m.srcset=m.dataset.set;m.src=m.dataset.src}};
  const show=i=>{load(i);press(B,B[i]);only(K,i)};B.forEach((b,i)=>{b.addEventListener('click',()=>show(i));b.addEventListener('pointerenter',()=>load(i))});
