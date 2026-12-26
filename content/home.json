@@ -223,26 +223,9 @@
       }
     ]
   },
-  "results": {
-    "label": "Real clients, real numbers",
-    "heading": "We climb until the number moves",
-    "steps": [
-      {
-        "number": "57%+",
-        "words": "more leads and conversions",
-        "source": "SafetyKleen, Europe. Google Search ads."
-      },
-      {
-        "number": "60%",
-        "words": "of 232 apartments sold in 18 months",
-        "source": "Residencies Kotte, by ICC. Meta, Google and YouTube."
-      },
-      {
-        "number": "Rs 700,000+",
-        "words": "in online conversion value every month",
-        "source": "Berry Much. Social media and online ordering."
-      }
-    ]
+  "team": {
+    "heading": "Meet who’s on the other end of the line.",
+    "button": "Meet the team"
   },
   "guarantee": {
     "label": "Our guarantee",

@@ -1,0 +1,10 @@
+---
+// The cartoon header of the team page: the six characters squeeze in for a group photo. Movement: scripts/teamhero.js
+import {put} from '../characters/cast.js';import S from '../../content/team.json';const h=S.header;
+const WHO=['social','loud','guide','voice','eye','numbers'],XS=[92,262,418,582,738,908];
+const men=WHO.map((k,i)=>`<g class="tp-m" data-x="${XS[i]}"><g transform="translate(${XS[i]} ${i%2?672:690})">${put(k,i%2?545:520,c=>c,i>2)}</g></g>`),scene=`<path d="M0 604H1000V740H0Z" fill="#F6D98A"/>${[1,3,5,0,2,4].map(i=>men[i]).join('')}`;
+---
+<section class="wb-hero tp-hero lv" id="top"><b class="goname wb-name" aria-hidden="true">{S.name}</b>
+<div class="in"><div class="wb-tx"><span class="pill">{S.name}</span><h1><span>{h.line1}</span> <span>{h.line2}</span></h1><p class="lead">{h.text}</p>
+<div class="cta"><a class="btn" href="#people">Meet everyone</a><button class="btn alt tp-again">Take another photo</button></div></div>
+<div class="tp-pic" aria-hidden="true"><svg class="chr" viewBox="0 0 1000 740" set:html={scene}/><i class="tp-flash"></i><b class="tp-cap" data-all={JSON.stringify(h.captions)}>{h.captions[0]}</b></div></div></section>

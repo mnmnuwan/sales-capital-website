@@ -12,6 +12,9 @@ export const TEAMS=[
 ].map(t=>{const w=W[t.id];return {...t,role:w.name,bean:w.name,h:w.heading,p:w.text,say:w.says,s:[[w.first.name,t.s[0],w.first.line],[w.second.name,t.s[1],w.second.line]]}});
 // OUR WORK in the menu: name, address (/work/<page>/), one line, colours, character ('' = the animation picture)
 export const WORKS=[['Social media content','social-media','Posts and stories people stop for','#C3E3F4','#1B1F3B','social'],['Video content','video','Reels, commercials and product films','#C9301F','#fff','eye'],['Animation','animation','Ideas that move','#8E278F','#fff','']];
+// OUR TEAM page: the colour and name that fill the screen on the way in
+import TP from '../content/team.json';
+export const TEAMPAGE={role:TP.name,c:'#F9BC15',t:'#1B1F3B'};
 // The kinds of brand on the shelf
 export const GROUPS=[['','All'],['f','Food and drink'],['r','Shops and fun'],['h','Home and health'],['b','Business']];
 // The kinds of post, occasions and kinds of animation you can sort Our work by. The same lists are on the editing screen (public/admin/config.js)

@@ -3,10 +3,11 @@ import fs from 'node:fs';import path from 'node:path';import {rolldown} from 'ro
 const M={'.webp':'image/webp','.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.gif':'image/gif','.svg':'image/svg+xml','.woff2':'font/woff2','.woff':'font/woff'},uri=f=>`data:${M[path.extname(f)]};base64,${fs.readFileSync('dist'+f).toString('base64')}`;
 // where each page lives: on this computer, and at its private link (empty until the link exists)
 const PAGES=[
-{src:'index.html',file:'Sales Capital home page.html',link:'https://claude.ai/artifact/AzcnpmDiVDsC59992PjEMu',share:'share',path:'/',one:'home.html',find:'Draft Sales Capital website: a full stack digital agency in Colombo. Services, brands, results, guarantee and sample work, joined by one yellow line. The social media management page is linked from it.'},
+{src:'index.html',file:'Sales Capital home page.html',link:'https://claude.ai/artifact/AzcnpmDiVDsC59992PjEMu',share:'share',path:'/',one:'home.html',find:'Draft Sales Capital website: a full stack digital agency in Colombo. Services, brands, team, guarantee and sample work, joined by one yellow line. The social media management page is linked from it.'},
 {src:'services/social-media/index.html',file:'Sales Capital social media page.html',link:fs.existsSync('share/social-link.txt')?fs.readFileSync('share/social-link.txt','utf8').trim():'',share:'share/social-media',path:'/services/social-media/',one:'social.html',find:'Draft Sales Capital service page for social media management: a wall calendar of 18 monthly jobs, then six client brands shown on a phone with real posts and reels and the thinking behind each one.'},
 {src:'services/web-development/index.html',file:'Home page/share/site/web.html',path:'/services/web-development/',one:'web.html',site:true},
 {src:'services/content/index.html',file:'Home page/share/site/content.html',path:'/services/content/',one:'content.html',site:true},
+{src:'team/index.html',file:'Home page/share/site/team.html',path:'/team/',one:'team.html',site:true},
 // the Our work pages hold too many pictures to pack into one file, so they are made only in share/site
 ...[['social-media','posts'],['video','video'],['animation','animation']].map(([d,n])=>({src:`work/${d}/index.html`,file:'Home page/share/site/'+n+'.html',path:`/work/${d}/`,one:n+'.html',site:true}))];
 fs.rmSync('share/site',{recursive:true,force:true});

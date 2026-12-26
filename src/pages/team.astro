@@ -1,0 +1,22 @@
+---
+// OUR TEAM. Words, people and videos: content/team.json (change them on the editing screen)
+import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
+import '../characters/cast.css';import '../styles/home.css';import '../styles/web.css';import '../styles/team.css';
+import {PAGES_READY,PHONE,TEL,wa} from '../config.js';import {TEAMS} from '../data.js';import {svg} from '../characters/cast.js';
+import Nav from '../components/Nav.astro';import TeamHero from '../components/TeamHero.astro';import Team from '../components/Team.astro';import Foot from '../components/Foot.astro';import Pic from '../components/Pic.astro';
+import S from '../../content/team.json';const {title:t,description:d}=S.google,W=S.teams,ids=TEAMS.map(x=>x.id);
+const needs=[{name:W.all.name,says:W.all.says,w:ids},...W.needs.map(n=>({...n,w:ids.filter(i=>n.teams.includes(i))}))];
+const arrow='<svg viewBox="0 0 40 24" aria-hidden="true"><path d="M3 12H36M26 3L36 12L26 21"/></svg>';
+---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{t}</title><meta name="description" content={d}><meta property="og:title" content={t}><meta property="og:description" content={d}><meta name="theme-color" content="#F9BC15"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><script is:inline>document.documentElement.classList.add('js')</script></head>
+<body data-ready={PAGES_READY.join(' ')} data-at="team"><a class="skip" href="#main">Skip to the page</a>
+<Nav home="/"/>
+<main id="main"><TeamHero/>
+<section class="tp-teams" id="teams"><div class="wd-back"><Pic src={W.photo}/></div><div class="in"><div class="tp-top"><h2>{W.heading}</h2><p class="lead">{W.text}</p></div>
+<div class="tp-ask"><p id="tp-q">{W.question}</p><div class="tp-need" role="group" aria-labelledby="tp-q">{needs.map((n,i)=><button data-w={n.w.join(' ')} data-s={n.says} aria-pressed={i?'false':'true'}>{n.name}</button>)}</div><p class="tp-says" role="status">{needs[0].says}</p></div>
+<ul class="tp-row lv">{TEAMS.map((x,i)=><li data-k={x.id} class="in-job" style={`--c:${x.id==='web'?'#F9BC15':x.c}`}><div class="tp-fig" set:html={svg(x.who,i>2?'c-flip tp-l':'')}/><h3>{x.role}</h3><p>{W.does[x.id]}</p></li>)}</ul></div></section>
+<Team/>
+<section class="wd-end" id="talk"><Pic class="wd-pic" src={S.end.photo}/><div class="in"><h2>{S.end.heading}</h2><nav class="wd-more" aria-label="Our services">{TEAMS.map((x,i)=><a href={`/services/${x.page}/`} data-svc={x.page+'-page'} data-name={x.role} style={`--c:${x.c};--t:${x.t};--q:${[-1.2,1,-.8,1.2,-1,.8][i]}deg;--x:${[0,14,4,18,6,12][i]}px`}><b>{x.role}</b><Fragment set:html={arrow}/></a>)}</nav><div class="cta"><a class="btn" target="_blank" rel="noopener" href={wa()}>Message us on WhatsApp</a><a class="btn alt" href={'tel:'+TEL}>Call {PHONE}</a></div></div></section>
+</main><Foot/>
+<script>import '../scripts/teampage.js';</script></body></html>

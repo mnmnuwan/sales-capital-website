@@ -1,0 +1,11 @@
+---
+// The people. Each box shows the cartoon; point at it (or tap it) and it turns over to the real person: a few silent seconds of video and what they say about themselves. Movement: scripts/team.js
+import S from '../../content/team.json';import {person} from '../characters/people.js';import {sample} from '../pictures.js';import Pic from './Pic.astro';const T=S.people;
+// a colour behind each person that is never close to their clothes, or the same as the box before
+const BG={yellow:'#F9BC15',sky:'#C3E3F4',red:'#C9301F',pink:'#F9C9BE',green:'#1F7F3A',purple:'#8E278F'},N=Object.keys(BG),near={lilac:['sky'],white:['pink']};let was='';
+const back=T.list.map((p,i)=>{const c=p.look.colour,n=N.map((_,k)=>N[(i+k)%6]).find(x=>x!==c&&!near[c]?.includes(x)&&x!==was);was=n;return BG[n]});
+---
+<section class="tp-people" id="people"><Pic class="tp-bg" src={T.photo}/><div class="in"><h2>{T.heading}</h2><p class="lead">{T.text}</p></div>
+<ul class="tm-l lv">{T.list.map((p,i)=>{const v=p.video?sample(p):null;return <li><div class="tm"><div class="tm-i"><div class="tm-f" style={`--c:${back[i]}`} set:html={person(p.look)}/>
+<div class="tm-b">{v?<video data-src={v.src} poster={v.img} muted loop playsinline preload="none" aria-hidden="true"></video>:<div class="tm-v" aria-hidden="true"><Fragment set:html={person(p.look)}/><i></i><b>Real video goes here</b></div>}<p id={`tm-${i}`}>{p.words}</p></div></div>
+<button aria-label={`Meet ${p.name}`} aria-expanded="false" aria-controls={`tm-${i}`}></button></div><h3>{p.name}</h3><p>{p.job}</p></li>})}</ul></section>

@@ -1,7 +1,7 @@
 // The peacock walks to the word you point at. On Services and Our work it jumps down, opens its tail and the menu fans out. Move away and it all folds back.
 export function nav(gsap,calm){
  const $=s=>document.querySelector(s),hd=$('#hd'),sheet=$('#menu'),mb=$('#mb'),wk=$('#wk'),box=wk.firstElementChild,big=$('#big-pk').firstElementChild,links=[...hd.querySelectorAll('.navbar nav>a')],menus=links.filter(a=>a.dataset.menu),small=()=>innerWidth<900;
- let open=null,late,tail,step,home=menus.find(a=>a.dataset.menu===document.body.dataset.at)||links[0],y0=0;
+ let open=null,late,tail,step,home=links.find(a=>[a.dataset.menu,a.dataset.sec].includes(document.body.dataset.at||'-'))||links[0],y0=0;
  // the small peacock on the bar
  const mid=a=>a.offsetLeft+(a.dataset.menu?a.offsetWidth-19:a.offsetWidth)/2,stand=a=>{gsap.killTweensOf(wk);box.classList.remove('step');gsap.set(wk,{x:mid(a)})};
  const walk=a=>{const t=mid(a),now=+gsap.getProperty(wk,'x');if(calm||open||small())return stand(a);if(Math.abs(t-now)<2)return;gsap.set(box,{scaleX:t<now?-1:1});box.classList.add('step');gsap.to(wk,{x:t,duration:Math.max(.3,Math.abs(t-now)/260),ease:'none',overwrite:true,onComplete:()=>{box.classList.remove('step');gsap.set(box,{scaleX:1})}})};

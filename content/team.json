@@ -1,0 +1,348 @@
+{
+  "google": {
+    "title": "Our team | Sales Capital, Colombo",
+    "description": "Meet the people behind Sales Capital: one account manager to call and six teams for social media, content, web, calls, events and paid media."
+  },
+  "name": "Our team",
+  "header": {
+    "line1": "Squeeze in,",
+    "line2": "everyone",
+    "text": "Six teams in one photo. It took a few goes.",
+    "captions": [
+      "Take 1. Nobody blinked.",
+      "Take 2. Somebody blinked.",
+      "Take 3. Who jumped?",
+      "Take 4. Print this one."
+    ]
+  },
+  "teams": {
+    "photo": "/src/assets/photos/wall.webp",
+    "heading": "One number to call. Six teams behind it.",
+    "text": "Your account manager learns your business once. After that they bring in whoever the job needs, so you never explain it twice.",
+    "question": "What do you need?",
+    "all": {
+      "name": "Everything",
+      "says": "Full stack. All six teams, one plan."
+    },
+    "needs": [
+      {
+        "name": "A product launch",
+        "teams": [
+          "social",
+          "content",
+          "events",
+          "ads"
+        ],
+        "says": "Films, posts, a crowd and the ads to find them. Four teams."
+      },
+      {
+        "name": "More leads",
+        "teams": [
+          "web",
+          "calls",
+          "ads"
+        ],
+        "says": "Ads bring them in, the site signs them up, the call centre rings back. Three teams."
+      },
+      {
+        "name": "A livelier page",
+        "teams": [
+          "social",
+          "content"
+        ],
+        "says": "One plans the month, one films it. Two teams."
+      },
+      {
+        "name": "A new website",
+        "teams": [
+          "web",
+          "content"
+        ],
+        "says": "One builds it, one fills it. Two teams."
+      }
+    ],
+    "does": {
+      "social": "Plans the month, writes the posts and answers the comments.",
+      "content": "Films, draws and edits everything you see.",
+      "web": "Builds the site and gets it found on Google.",
+      "calls": "Answers your customers and rings your leads.",
+      "events": "Takes your brand to the street, the mall and the stage.",
+      "ads": "Spends the ad money and shows you where it went."
+    }
+  },
+  "people": {
+    "photo": "/src/assets/photos/wood.webp",
+    "heading": "You’ve met the cartoons. Meet the humans.",
+    "text": "Pick anyone. They turn into the real person.",
+    "list": [
+      {
+        "name": "Milinda Mendis",
+        "job": "Director Digital Service",
+        "words": "I say “one small change” and the whole room reaches for tea. I sign off the work, so if you’re not happy, I’m the one you call.",
+        "video": "/src/assets/videos/team-milinda.mp4",
+        "from": 1.6,
+        "look": {
+          "skin": "5",
+          "face": "oval",
+          "hair": "spiky",
+          "hairColour": "black",
+          "beard": "no",
+          "glasses": "no",
+          "mouth": "closed",
+          "lashes": false,
+          "earrings": "no",
+          "necklace": false,
+          "clothes": "suit",
+          "colour": "black",
+          "tilt": 0
+        }
+      },
+      {
+        "name": "Shathwika Krishnamoorthy",
+        "job": "Senior Account Manager",
+        "words": "I speak fluent client. “Make it pop” means a bigger logo. “Quick call” means forty minutes. I translate, so you never say it twice.",
+        "video": "/src/assets/videos/team-shathwika.mp4",
+        "from": 0,
+        "look": {
+          "skin": "4",
+          "face": "oval",
+          "hair": "swept",
+          "hairColour": "brown",
+          "beard": "no",
+          "glasses": "head",
+          "mouth": "smile",
+          "lashes": true,
+          "earrings": "hoops",
+          "necklace": false,
+          "clothes": "shirt",
+          "colour": "navy",
+          "tilt": 0
+        }
+      },
+      {
+        "name": "Vaishnavi Vijaykumar",
+        "job": "Senior Digital Marketing Specialist",
+        "words": "I know the best time to post on a Poya day. Nobody has ever asked me at a party. I’m ready, though.",
+        "video": "/src/assets/videos/team-vaishnavi.mp4",
+        "from": 1.6,
+        "look": {
+          "skin": "5",
+          "face": "heart",
+          "hair": "sidelong",
+          "hairColour": "black",
+          "beard": "no",
+          "glasses": "no",
+          "mouth": "smile",
+          "lashes": true,
+          "earrings": "studs",
+          "necklace": true,
+          "clothes": "blazer",
+          "colour": "navy",
+          "tilt": 0
+        }
+      },
+      {
+        "name": "Tharanie Fernando",
+        "job": "Senior Digital Marketing Specialist",
+        "words": "I read every comment so you don’t have to. Yes, all of them. Yes, even that one.",
+        "video": "/src/assets/videos/team-tharanie.mp4",
+        "from": 0,
+        "look": {
+          "skin": "2",
+          "face": "heart",
+          "hair": "flowing",
+          "hairColour": "brown",
+          "beard": "no",
+          "glasses": "no",
+          "mouth": "smile",
+          "lashes": true,
+          "earrings": "drops",
+          "necklace": false,
+          "clothes": "vneck",
+          "colour": "black",
+          "tilt": -4
+        }
+      },
+      {
+        "name": "Fahad Fairooz",
+        "job": "Senior Digital Marketing Specialist",
+        "words": "I check your ads before I check my own messages. My messages have noticed. So has your cost per lead.",
+        "video": "/src/assets/videos/team-fahad.mp4",
+        "from": 0,
+        "look": {
+          "skin": "4",
+          "face": "oval",
+          "hair": "messy",
+          "hairColour": "black",
+          "beard": "trim",
+          "glasses": "no",
+          "mouth": "closed",
+          "lashes": false,
+          "earrings": "no",
+          "necklace": false,
+          "clothes": "tee",
+          "colour": "navy",
+          "tilt": 0
+        }
+      },
+      {
+        "name": "Nelisa Algama",
+        "job": "Account Manager, Business Development",
+        "words": "I say hello for a living. By the second coffee we’ve found the problem. By the third, it has a plan.",
+        "video": "/src/assets/videos/team-nelisa.mp4",
+        "from": 0,
+        "look": {
+          "skin": "2",
+          "face": "round",
+          "hair": "sleek",
+          "hairColour": "black",
+          "beard": "no",
+          "glasses": "no",
+          "mouth": "smile",
+          "lashes": true,
+          "earrings": "hoops",
+          "necklace": true,
+          "clothes": "vneck",
+          "colour": "navy",
+          "tilt": 5
+        }
+      },
+      {
+        "name": "Dulshee Abeyanayake",
+        "job": "Digital Marketing Specialist",
+        "words": "I write a caption. Then I cut it in half. Then I cut it again. This one took all morning.",
+        "video": "/src/assets/videos/team-dulshee.mp4",
+        "from": 0,
+        "look": {
+          "skin": "1",
+          "face": "heart",
+          "hair": "straight",
+          "hairColour": "black",
+          "beard": "no",
+          "glasses": "no",
+          "mouth": "closed",
+          "lashes": true,
+          "earrings": "no",
+          "necklace": false,
+          "clothes": "shirt",
+          "colour": "sky",
+          "tilt": -3
+        }
+      },
+      {
+        "name": "Roshendra Perera",
+        "job": "Digital Marketing Specialist",
+        "words": "I test two versions of everything. Ads, headlines, lunch. The second rice and curry won by eleven percent.",
+        "video": "/src/assets/videos/team-roshendra.mp4",
+        "from": 0,
+        "look": {
+          "skin": "6",
+          "face": "long",
+          "hair": "fringe",
+          "hairColour": "black",
+          "beard": "no",
+          "glasses": "square",
+          "mouth": "closed",
+          "lashes": false,
+          "earrings": "no",
+          "necklace": false,
+          "clothes": "shirt",
+          "colour": "lilac",
+          "tilt": 0
+        }
+      },
+      {
+        "name": "Samitha Ranga Embuldeniya",
+        "job": "Senior Creative Lead",
+        "words": "I can spot a logo two pixels off from across the room. It’s a gift. My friends call it something else.",
+        "video": "/src/assets/videos/team-samitha.mp4",
+        "from": 0.6,
+        "look": {
+          "skin": "5",
+          "face": "round",
+          "hair": "quiff",
+          "hairColour": "black",
+          "beard": "full",
+          "glasses": "slim",
+          "mouth": "smirk",
+          "lashes": false,
+          "earrings": "no",
+          "necklace": false,
+          "clothes": "print",
+          "colour": "navy",
+          "tilt": -5
+        }
+      },
+      {
+        "name": "Jacob Luke Jeroshan",
+        "job": "Manager Creative Services",
+        "words": "I look after the creative team. Half the job is ideas. The other half is asking who named the file final_final_2.",
+        "video": "/src/assets/videos/team-jacob.mp4",
+        "from": 0,
+        "look": {
+          "skin": "5",
+          "face": "square",
+          "hair": "thick",
+          "hairColour": "black",
+          "beard": "full",
+          "glasses": "no",
+          "mouth": "closed",
+          "lashes": false,
+          "earrings": "studs",
+          "necklace": false,
+          "clothes": "badge",
+          "colour": "pink",
+          "tilt": 0
+        }
+      },
+      {
+        "name": "Sam Neson",
+        "job": "Creative Lead Director",
+        "words": "I see everything as a shot. The traffic, the rain, your lunch. Please don’t eat yet. The light is perfect.",
+        "video": "/src/assets/videos/team-sam.mp4",
+        "from": 0.9,
+        "look": {
+          "skin": "7",
+          "face": "long",
+          "hair": "wave",
+          "hairColour": "black",
+          "beard": "full",
+          "glasses": "no",
+          "mouth": "closed",
+          "lashes": false,
+          "earrings": "no",
+          "necklace": false,
+          "clothes": "tee",
+          "colour": "green",
+          "tilt": 0
+        }
+      },
+      {
+        "name": "Chalana Fernando",
+        "job": "Senior Creative Lead",
+        "words": "You ask for one small poster. I bring three ideas. One is safe, one is brave and one gets me a funny look.",
+        "video": "/src/assets/videos/team-chalana.mp4",
+        "from": 0,
+        "look": {
+          "skin": "5",
+          "face": "oval",
+          "hair": "curly",
+          "hairColour": "black",
+          "beard": "trim",
+          "glasses": "no",
+          "mouth": "smirk",
+          "lashes": false,
+          "earrings": "no",
+          "necklace": false,
+          "clothes": "print",
+          "colour": "black",
+          "tilt": 4
+        }
+      }
+    ]
+  },
+  "end": {
+    "photo": "/src/assets/photos/end.webp",
+    "heading": "That’s us. Now, about you."
+  }
+}

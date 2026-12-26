@@ -1,0 +1,6 @@
+---
+// The way in to the team page from the home page: the team stands on the yellow line. A click opens /team/
+import H from '../../content/home.json';import S from '../../content/team.json';import {person} from '../characters/people.js';const T=H.team;
+---
+<section class="team sx" id="team" data-line="team"><div class="in"><h2 data-up>{T.heading}</h2><a class="btn" href="/team/" data-svc="team" data-name={S.name}>{T.button}</a></div>
+<a class="tt lv" href="/team/" data-svc="team" data-name={S.name} tabindex="-1" aria-hidden="true">{S.people.list.slice(0,12).map(p=><span set:html={person(p.look)}/>)}</a></section>

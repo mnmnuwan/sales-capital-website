@@ -3,9 +3,6 @@ import H from '../../content/home.json';const G=H.guarantee;
 import {bird} from '../characters/peacock.js';
 import {svg} from '../characters/cast.js';
 ---
-<div class="climbw"><section class="climb sx" id="results" data-line="stairs"><div class="walker lv" aria-hidden="true"><div set:html={bird('',{live:true})}/></div>
-<div class="cheer lv" aria-hidden="true" set:html={svg("loud","c-flip fxs")}/><div class="hdg"><span class="pill" style="--a:-2deg">{H.results.label}</span><h2>{H.results.heading}</h2></div>
-<ol id="steps">{H.results.steps.map(({number:n,words:w,source:c})=><li><b>{n}</b><p>{w}</p><small>{c}</small></li>)}<li class="you"><b class="bn">Your brand</b><p>is next. Tell us the number.</p></li></ol></section></div>
 <section class="prom sx" id="guarantee" data-line="right"><div class="in"><div><span class="pill" style="--a:-2deg">{G.label}</span><h2 data-up>{G.heading}</h2>
 <ol class="how">{G.steps.map((s,i)=><li><b>{i+1}</b><div><h3>{s.title}</h3><p>{s.words}</p></div></li>)}</ol>
 <p class="nt">{G.note}</p></div>

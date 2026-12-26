@@ -440,6 +440,90 @@
   "h": 640,
   "poster": "/src/assets/ready/residencies-pool.webp"
  },
+ "/src/assets/videos/team-chalana.mp4@0": {
+  "size": 381321,
+  "w": 432,
+  "h": 768,
+  "clip": "/src/assets/ready/team-chalana-at-0.mp4",
+  "poster": "/src/assets/ready/team-chalana-at-0.webp"
+ },
+ "/src/assets/videos/team-dulshee.mp4@0": {
+  "size": 725668,
+  "w": 432,
+  "h": 768,
+  "clip": "/src/assets/ready/team-dulshee-at-0.mp4",
+  "poster": "/src/assets/ready/team-dulshee-at-0.webp"
+ },
+ "/src/assets/videos/team-fahad.mp4@0": {
+  "size": 763667,
+  "w": 432,
+  "h": 768,
+  "clip": "/src/assets/ready/team-fahad-at-0.mp4",
+  "poster": "/src/assets/ready/team-fahad-at-0.webp"
+ },
+ "/src/assets/videos/team-jacob.mp4@0": {
+  "size": 671747,
+  "w": 432,
+  "h": 768,
+  "clip": "/src/assets/ready/team-jacob-at-0.mp4",
+  "poster": "/src/assets/ready/team-jacob-at-0.webp"
+ },
+ "/src/assets/videos/team-milinda.mp4@1.6": {
+  "size": 670571,
+  "w": 432,
+  "h": 766,
+  "clip": "/src/assets/ready/team-milinda-at-1_6.mp4",
+  "poster": "/src/assets/ready/team-milinda-at-1_6.webp"
+ },
+ "/src/assets/videos/team-nelisa.mp4@0": {
+  "size": 736190,
+  "w": 432,
+  "h": 768,
+  "clip": "/src/assets/ready/team-nelisa-at-0.mp4",
+  "poster": "/src/assets/ready/team-nelisa-at-0.webp"
+ },
+ "/src/assets/videos/team-roshendra.mp4@0": {
+  "size": 323413,
+  "w": 432,
+  "h": 768,
+  "clip": "/src/assets/ready/team-roshendra-at-0.mp4",
+  "poster": "/src/assets/ready/team-roshendra-at-0.webp"
+ },
+ "/src/assets/videos/team-sam.mp4@0.9": {
+  "size": 592635,
+  "w": 432,
+  "h": 768,
+  "clip": "/src/assets/ready/team-sam-at-0_9.mp4",
+  "poster": "/src/assets/ready/team-sam-at-0_9.webp"
+ },
+ "/src/assets/videos/team-samitha.mp4@0.6": {
+  "size": 882052,
+  "w": 432,
+  "h": 768,
+  "clip": "/src/assets/ready/team-samitha-at-0_6.mp4",
+  "poster": "/src/assets/ready/team-samitha-at-0_6.webp"
+ },
+ "/src/assets/videos/team-shathwika.mp4@0": {
+  "size": 921013,
+  "w": 432,
+  "h": 768,
+  "clip": "/src/assets/ready/team-shathwika-at-0.mp4",
+  "poster": "/src/assets/ready/team-shathwika-at-0.webp"
+ },
+ "/src/assets/videos/team-tharanie.mp4@0": {
+  "size": 804212,
+  "w": 432,
+  "h": 768,
+  "clip": "/src/assets/ready/team-tharanie-at-0.mp4",
+  "poster": "/src/assets/ready/team-tharanie-at-0.webp"
+ },
+ "/src/assets/videos/team-vaishnavi.mp4@1.6": {
+  "size": 631305,
+  "w": 432,
+  "h": 766,
+  "clip": "/src/assets/ready/team-vaishnavi-at-1_6.mp4",
+  "poster": "/src/assets/ready/team-vaishnavi-at-1_6.webp"
+ },
  "/src/assets/videos/zara-backpack.mp4": {
   "size": 1028610,
   "still": 3.6,
