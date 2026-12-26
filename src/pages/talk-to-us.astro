@@ -1,0 +1,18 @@
+---
+// TALK TO US. Words and photos: content/contact.json. Number, WhatsApp, address and map link: content/settings.json
+import Early from '../components/Early.astro';import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
+import '../characters/cast.css';import '../styles/home.css';import '../styles/web.css';import '../styles/talk.css';
+import {PAGES_READY,PHONE,TEL,ADDRESS,MAP,wa} from '../config.js';
+import Nav from '../components/Nav.astro';import DoorHero from '../components/DoorHero.astro';import Foot from '../components/Foot.astro';import Pic from '../components/Pic.astro';import LeadForm from '../components/LeadForm.astro';import Reach from '../components/Reach.astro';
+import S from '../../content/contact.json';const {title:t,description:d}=S.google,cut=ADDRESS.indexOf(','),street=cut<0?ADDRESS:ADDRESS.slice(0,cut),town=cut<0?'':ADDRESS.slice(cut+1).trim();
+---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{t}</title><meta name="description" content={d}><meta property="og:title" content={t}><meta property="og:description" content={d}><meta name="theme-color" content="#161A40"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><Early/></head>
+<body data-ready={PAGES_READY.join(' ')} data-at="talk"><script is:inline>document.fonts.load('700 100px "Gemunu Libre"')</script><a class="skip" href="#main">Skip to the page</a>
+<Nav home="/"/>
+<main id="main"><DoorHero/>
+<section class="tk-call" id="call"><Pic class="tk-her" src={S.phone.photo} w={[700,1154]} s="(max-width:899px) 100vw, 46vw"/><div class="in"><h2>{S.phone.heading}</h2><a class="tk-num" href={'tel:'+TEL}>{PHONE}</a><p class="lead">{S.phone.text}</p><a class="btn rc-w tk-wa" target="_blank" rel="noopener" href={wa()}>{S.phone.button}</a></div></section>
+<section class="tk-form" id="form"><div class="wd-back"><Pic src={S.form.photo}/></div><div class="in"><div><h2>{S.form.heading}</h2><p class="lead">{S.form.text}</p></div><div class="tk-card"><LeadForm page/></div></div></section>
+<section class="tk-place" id="place"><Pic class="wd-pic" src={S.place.photo}/><div class="in"><h2>{S.place.heading}</h2><a class="tk-sign" target="_blank" rel="noopener" href={MAP}><b>{street}</b><span>{town}</span></a><a class="btn tk-map" target="_blank" rel="noopener" href={MAP}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22C7 16 5 13 5 9.500A7 7 0 0 1 19 9.500C19 13 17 16 12 22Z"/><circle cx="12" cy="9.500" r="2.500"/></svg>{S.place.button}</a><Reach/></div></section>
+</main><Foot popup={false}/>
+<script>import '../scripts/talk.js';</script></body></html>

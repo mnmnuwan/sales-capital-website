@@ -17,6 +17,9 @@ export const WORKS=[['Social media content','social-media','Posts and stories pe
 // OUR TEAM page: the colour and name that fill the screen on the way in
 import TP from '../content/team.json';
 export const TEAMPAGE={role:TP.name,c:'#F9BC15',t:'#1B1F3B'};
+// TALK TO US page: the same
+import CP from '../content/contact.json';
+export const TALKPAGE={role:CP.name,c:'#161A40',t:'#fff'};
 // The kinds of brand on the shelf
 export const GROUPS=[['','All'],['f','Food and drink'],['r','Shops and fun'],['h','Home and health'],['b','Business']];
 // The kinds of post, occasions and kinds of animation you can sort Our work by. The same lists are on the editing screen (public/admin/config.js)

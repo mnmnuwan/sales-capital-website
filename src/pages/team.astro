@@ -1,4 +1,5 @@
 ---
+import Reach from '../components/Reach.astro';
 // OUR TEAM. Words, people and videos: content/team.json (change them on the editing screen)
 import Early from '../components/Early.astro';import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
 import '../characters/cast.css';import '../styles/home.css';import '../styles/web.css';import '../styles/team.css';
@@ -17,6 +18,6 @@ const arrow='<svg viewBox="0 0 40 24" aria-hidden="true"><path d="M3 12H36M26 3L
 <div class="tp-ask"><p id="tp-q">{W.question}</p><div class="tp-need" role="group" aria-labelledby="tp-q">{needs.map((n,i)=><button data-w={n.w.join(' ')} data-s={n.says} aria-pressed={i?'false':'true'}>{n.name}</button>)}</div><p class="tp-says" role="status">{needs[0].says}</p></div>
 <ul class="tp-row lv">{TEAMS.map((x,i)=><li data-k={x.id} class="in-job" style={`--c:${x.id==='web'?'#F9BC15':x.c}`}><div class="tp-fig" set:html={svg(x.who,i>2?'c-flip tp-l':'')}/><h3>{x.role}</h3><p>{W.does[x.id]}</p></li>)}</ul></div></section>
 <Team/>
-<section class="wd-end" id="talk"><Pic class="wd-pic" src={S.end.photo}/><div class="in"><h2>{S.end.heading}</h2><nav class="wd-more" aria-label="Our services">{TEAMS.map((x,i)=><a href={`/services/${x.page}/`} data-svc={x.page+'-page'} data-name={x.role} style={`--c:${x.c};--t:${x.t};--q:${[-1.2,1,-.8,1.2,-1,.8][i]}deg;--x:${[0,14,4,18,6,12][i]}px`}><b>{x.role}</b><Fragment set:html={arrow}/></a>)}</nav><div class="cta"><a class="btn" target="_blank" rel="noopener" href={wa()}>Message us on WhatsApp</a><a class="btn alt" href={'tel:'+TEL}>Call {PHONE}</a></div></div></section>
+<section class="wd-end" id="talk"><Pic class="wd-pic" src={S.end.photo}/><div class="in"><h2>{S.end.heading}</h2><nav class="wd-more" aria-label="Our services">{TEAMS.map((x,i)=><a href={`/services/${x.page}/`} data-svc={x.page+'-page'} data-name={x.role} style={`--c:${x.c};--t:${x.t};--q:${[-1.2,1,-.8,1.2,-1,.8][i]}deg;--x:${[0,14,4,18,6,12][i]}px`}><b>{x.role}</b><Fragment set:html={arrow}/></a>)}</nav><Reach/></div></section>
 </main><Foot/>
 <script>import '../scripts/teampage.js';</script></body></html>

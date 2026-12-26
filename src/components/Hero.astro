@@ -10,7 +10,7 @@ const O=['guide','eye','social','numbers','voice','loud'],crew=TEAMS.map((t,i)=>
 ---
 <section class="hero" id="top"><div class="in">
 <div class="tx"><h1 aria-label={LINE}><svg class="look" id="look" viewBox="0 0 1000 692" aria-hidden="true"><g data-l="a"><text x="-3" y="77" font-size="112">Full stack digital agency,</text></g><g data-l="b"><text x="-3" y="212" font-size="150">stacked to</text></g>{BARS.map(([l,h,c],i)=><g class="bar" data-h={h}><rect x={i*253} y={500-h} width="241" height={h} rx="26" fill={c}/><g transform={`translate(${i*253+120.5} ${500-h})`}><text y="112" font-size="186" text-anchor="middle" fill="#fff">{l}</text></g></g>)}<g data-l="c"><text x="-2" y="652" font-size="188.5">your business.</text></g></svg></h1>
-<div class="cta"><a class="btn" href="#talk">Talk to us</a><button class="play" data-film><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24"/><path d="M19 14.500L35 24L19 33.500Z"/></svg>Watch our intro</button></div></div>
+<div class="cta"><a class="btn" href="/talk-to-us/" data-svc="talk" data-name="Talk to us">Talk to us</a><button class="play" data-film><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24"/><path d="M19 14.500L35 24L19 33.500Z"/></svg>Watch our intro</button></div></div>
 <div class="tower" id="tower"><div class="top lv" id="pk"><b class="bub hint" id="pk-b">Go on, pull one out</b><div set:html={bird('',{live:true})}/></div>
 {TEAMS.map((t,i)=><button class="pc" data-i={i} data-say={t.say} style={`--c:${t.c};--t:${t.t};--i:${i}`}><span>{t.bean}</span></button>)}</div>
 <div class="crew lv" id="crew" aria-hidden="true">{crew.map(t=><div data-i={t.i}><b class="bub">{t.say}</b><div set:html={svg(t.who)}/></div>)}</div>

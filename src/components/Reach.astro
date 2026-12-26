@@ -1,0 +1,6 @@
+---
+// The three ways to reach us, at the end of every page. service = the one already chosen when the form opens
+import {PHONE,TEL,wa} from '../config.js';
+const {service='',msg=wa(),id}=Astro.props;
+---
+<div class="cta rc"><a class="btn rc-w" target="_blank" rel="noopener" id={id} href={msg}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 20.500L4.800 16A8.600 8.600 0 1 1 8 19.200Z"/><path class="rc-f" d="M8.600 7.600C7.500 8.500 7.600 10.500 9.800 12.900S14.500 16.400 16 15.300C16.600 14.800 16.500 14.200 16 13.900L14.600 13.100C14.200 12.900 13.900 13 13.600 13.400C12.300 13.300 10.800 11.700 10.700 10.500C11.100 10.200 11.200 9.900 11 9.500L10.300 8C10 7.300 9.300 7.100 8.600 7.600Z"/></svg>WhatsApp us</a><a class="btn alt" href={'tel:'+TEL}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4H9L11 9L8.500 10.500A11 11 0 0 0 13.500 15.500L15 13L20 15V19A2 2 0 0 1 18 21A15 15 0 0 1 3 6A2 2 0 0 1 5 4Z"/></svg>Call {PHONE}</a><a class="btn" href="/talk-to-us/#form" data-lead={service}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3H19V21H5ZM9 8H15M9 12H15M9 16H12"/></svg>Fill in the form</a></div>

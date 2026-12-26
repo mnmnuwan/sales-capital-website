@@ -1,0 +1,12 @@
+---
+// The cartoon header of the Talk to us page: our front door. Ring the bell and somebody else opens it each time. Movement: scripts/talk.js
+import {svg} from '../characters/cast.js';import S from '../../content/contact.json';const h=S.header;
+const WHO=['guide','voice','loud','social','eye','numbers'];
+---
+<section class="wb-hero dr-hero lv" id="top"><b class="goname wb-name" aria-hidden="true">{S.name}</b><div class="dr-floor" aria-hidden="true"></div>
+<div class="in"><div class="dr-tx"><span class="pill">{S.name}</span><h1><span class="dr-a">{h.left}</span> <span class="dr-b">{h.right}</span></h1></div>
+<div class="dr-way"><div class="dr-frame" aria-hidden="true"><div class="dr-room">{WHO.map((k,i)=><div class="dr-who" data-on={i?undefined:''} set:html={svg(k)}/>)}</div>
+<div class="dr-door"><svg viewBox="0 0 340 600" preserveAspectRatio="none"><rect width="340" height="600" fill="#C9301F"/><g fill="#A92516"><rect x="40" y="150" width="118" height="180" rx="10"/><rect x="182" y="150" width="118" height="180" rx="10"/><rect x="40" y="396" width="118" height="160" rx="10"/><rect x="182" y="396" width="118" height="160" rx="10"/></g><rect x="122" y="52" width="96" height="66" rx="14" fill="#F9BC15"/><text x="170" y="101" text-anchor="middle" fill="#1B1F3B" font-family="Gemunu Libre,Arial Narrow,sans-serif" font-weight="700" font-size="50">21</text><rect x="110" y="350" width="120" height="26" rx="13" fill="#F9BC15"/><circle cx="306" cy="366" r="17" fill="#F9BC15"/></svg></div></div>
+<b class="dr-say" role="status" data-lines={JSON.stringify(h.hellos)}></b>
+<button class="dr-bell" aria-label={h.bell}><i></i></button></div>
+<div class="dr-bt"><p class="lead">{h.text}</p><button class="btn dr-ring">{h.bell}</button></div></div></section>

@@ -1,4 +1,5 @@
 ---
+import Reach from '../../components/Reach.astro';
 // WEB DEVELOPMENT. Words and pictures: content/web-development.json (change them on the editing screen)
 import Early from '../../components/Early.astro';import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
 import '../../characters/cast.css';import '../../styles/home.css';import '../../styles/web.css';
@@ -51,7 +52,7 @@ const Y=[['XPENG','The full map'],['Oceanfront','See every plan'],['UN','See the
 <section class="wd-needs" id="needs"><img class="wd-pic" src={wood.big} srcset={wood.set} sizes="100vw" width={wood.w} height={wood.h} alt="" loading="lazy"><div class="in"><div class="wd-paper"><h2>{S.needs.heading}</h2><p>{S.needs.text}</p><div class="wd-ticks">{needs.map((n,i)=><button data-n={i} aria-pressed={i===0?'true':'false'}><i set:html={tick}/>{n.n}</button>)}</div></div>
 <div class="wd-side"><div class="wd-proof" aria-live="polite"></div><div class="wd-send"><a class="btn" target="_blank" rel="noopener" href={wa()}>Send us this list</a><span></span></div></div></div></section>
 
-<section class="wd-end" id="talk"><img class="wd-pic" src={end.big} srcset={end.set} sizes="100vw" width={end.w} height={end.h} alt="" loading="lazy"><div class="in"><h2>{S.end.heading}</h2><nav class="wd-more" aria-label="Our other services">{TEAMS.filter(x=>x.id!=='web').map((x,i)=><a href={`/services/${x.page}/`} data-svc={x.page+'-page'} data-name={x.role} style={`--c:${x.c};--t:${x.t};--q:${[-1.2,1,-.8,1.2,-1][i]}deg;--x:${[0,14,4,18,6][i]}px`}><b>{x.role}</b><Fragment set:html={arrow}/></a>)}</nav><div class="cta"><a class="btn" target="_blank" rel="noopener" href={wa('Hello Sales Capital, I’d like to talk about a website.')}>Message us on WhatsApp</a><a class="btn alt" href={'tel:'+TEL}>Call {PHONE}</a></div></div></section>
+<section class="wd-end" id="talk"><img class="wd-pic" src={end.big} srcset={end.set} sizes="100vw" width={end.w} height={end.h} alt="" loading="lazy"><div class="in"><h2>{S.end.heading}</h2><nav class="wd-more" aria-label="Our other services">{TEAMS.filter(x=>x.id!=='web').map((x,i)=><a href={`/services/${x.page}/`} data-svc={x.page+'-page'} data-name={x.role} style={`--c:${x.c};--t:${x.t};--q:${[-1.2,1,-.8,1.2,-1][i]}deg;--x:${[0,14,4,18,6][i]}px`}><b>{x.role}</b><Fragment set:html={arrow}/></a>)}</nav><Reach service="web" msg={wa('Hello Sales Capital, I’d like to talk about a website.')}/></div></section>
 </main><Foot/>
 <dialog class="wd-big" aria-label="A closer look"></dialog>
 <script type="application/json" id="wd-d" set:html={JSON.stringify({needs,wa:wa('')}).replace(/</g,'\\u003c')}></script>

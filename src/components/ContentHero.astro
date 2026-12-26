@@ -19,7 +19,7 @@ const scene=`<path d="M-85 805V640A585 585 0 0 1 1085 640V805Z" fill="#FFF3CC"/>
 ---
 <section class="wb-hero ct-hero lv" id="top"><b class="goname wb-name" aria-hidden="true">{role}</b><div class="ct-road" aria-hidden="true"></div>
 <div class="in"><div class="wb-tx"><span class="pill">{role}</span><h1><span>{h.line1}</span> <span>{h.line2}</span> <span>{h.line3}</span></h1>
-<div class="cta"><a class="btn" href="#talk">Talk to us</a><a class="btn alt" href="#videos">See what we make</a></div></div>
+<div class="cta"><a class="btn" href="/talk-to-us/" data-svc="talk" data-name="Talk to us">Talk to us</a><a class="btn alt" href="#videos">See what we make</a></div></div>
 <div class="ct-stage"><div class="ct-in"><svg class="chr" viewBox="-20 40 1040 860" aria-hidden="true" set:html={scene}/>
 <b class="ct-name" id="ct-name">{T.video.name}</b><b class="ct-say" id="ct-say">{T.video.says}</b></div>
 <div class="ct-btns" role="group" aria-label="Choose what is on the stage">{L.map((k,i)=><button data-w={i} data-q={T[k].says} data-n={T[k].name} aria-label={T[k].name} aria-pressed={i===0?'true':'false'}></button>)}</div></div></div></section>
