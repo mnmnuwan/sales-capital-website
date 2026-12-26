@@ -5,3 +5,6 @@
 .ft-b{display:flex;flex-wrap:wrap;gap:0 28px;margin-top:22px;font-size:16px;line-height:24px}.ft-b>*{padding-block:9px}.ft-b>span{margin-right:auto}.ft-b nav{display:flex;flex-wrap:wrap;gap:0 28px;padding:0}.ft-b nav a{padding-block:9px}
 @media(max-width:899px){.ft-a{flex-wrap:wrap}.ft-s{margin-left:0}.ft-b>span{width:100%}}
 @media(max-width:620px){.ft-a{flex-direction:column;align-items:flex-start;gap:16px}.ft-a nav{gap:26px}.ft-a nav a{padding-block:10px}.ft-b{gap:0 24px;margin-top:14px}.ft-b>span{order:9}.ft-b nav{gap:0 24px;width:100%}}
+
+/* upright tablets: the photo at the end of a page sits above the words, whole, as on phones */
+@media(min-width:700px) and (max-width:1024px) and (orientation:portrait){section:is(.wd-end,.sm-end,.ow-end){display:block;min-height:0;padding-block:0 60px;background:#1D140E}section.wd-end::before{content:none}section.wd-end .in{padding-block:0}section:is(.sm-end,.ow-end) .in>div{max-width:none}section:is(.wd-end,.sm-end,.ow-end)>:is(.wd-pic,.sm-pic,.ow-pic){position:relative;height:auto;aspect-ratio:16/10;object-position:92% 100%;margin-bottom:40px}}
