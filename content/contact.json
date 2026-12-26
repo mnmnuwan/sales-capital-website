@@ -5,6 +5,6 @@
   "hellos": ["Hello! Nice to see you.", "Good timing. Tea?", "Hi! We heard the bell.", "There you are!", "Hello! What are we making?", "Come in, come in."]},
  "phone": {"photo": "/src/assets/calls/agent.webp", "heading": "Call our hotline", "text": "Prefer to type? The same number is on WhatsApp.", "button": "Message us on WhatsApp"},
  "form": {"photo": "/src/assets/photos/wall.webp", "heading": "Or we’ll call you", "text": "Leave your name and number. Tell us which service you need, and the right person will call you back.", "popup": "We’ll call you",
-  "unsure": "I’m not sure yet", "button": "Send", "thanks": "Thank you, we have it.", "next": "Somebody from our team will call you."},
+  "unsure": "I’m not sure yet", "button": "Send", "agree": "We’ll use your details to contact you.", "thanks": "Thank you, we have it.", "next": "Somebody from our team will call you."},
  "place": {"photo": "/src/assets/photos/colombo.webp", "heading": "Visit us", "button": "Open in Google Maps"}
 }

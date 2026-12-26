@@ -11,5 +11,6 @@ const {page=false}=Astro.props,F=C.form,p=page?'pf':'lf';
 <p><label for={p+'-s'}>Service you need</label><select id={p+'-s'} name="service" aria-describedby={p+'-se'}><option value="">Choose one</option>{TEAMS.map(t=><option value={t.id}>{t.role}</option>)}<option value="unsure">{F.unsure}</option></select><small id={p+'-se'}></small></p>
 <div class="lf-hp" aria-hidden="true"><label>Leave this empty<input name="extra_line" tabindex="-1" autocomplete="off"></label></div>
 <button class="btn">{F.button}</button>
+<p class="lf-pr">{F.agree} <a href="/privacy-policy/" target="_blank">Privacy policy</a></p>
 <div class="lf-bad" role="alert" hidden><b>That didn’t send.</b> <span>Your details are still here. Send them on WhatsApp instead, or try again.</span><a class="btn s rc-w" target="_blank" rel="noopener">Send on WhatsApp</a></div></form>
 <div class="lf-ok" tabindex="-1" hidden><p class="d-t">{F.thanks}</p><p>{F.next}</p><p class="lf-demo" hidden>This is a preview, so nothing was sent.</p></div></div>

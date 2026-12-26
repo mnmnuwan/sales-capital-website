@@ -1,0 +1,35 @@
+{
+ "updated": "26 December 2026",
+ "pages": [
+  {"link": "privacy-policy", "name": "Privacy policy", "description": "What Sales Capital does with the details you give us, who can see them, and how to have them changed or removed.",
+   "intro": "This page explains what we do with your details when you visit our website, contact us, or answer one of our ads. “We” means Sales Capital (Pvt) Ltd.",
+   "sections": [
+    {"heading": "What we collect", "text": "- Details you type into our form: your name, phone number, email address and the service you need. We also note which page you sent it from.\n- Details you share when you call us, message us on WhatsApp or write to us on social media.\n- Details you send through a form in one of our ads on Facebook, Instagram, LinkedIn or TikTok.\n- Business contact details that are already public, such as your company’s website or your LinkedIn page. We may use these to introduce ourselves to your company.\n- The usual technical details that every website receives, such as your internet address and the type of browser you use."},
+    {"heading": "What we use it for", "text": "- To call or write back to you about the service you asked for.\n- To prepare a proposal, and to do the work if you hire us.\n- To tell you about our services. You can ask us to stop at any time.\n- To stop spam and keep the website safe.\n\nWe use your details because you asked us to contact you, because we need them to work with you, or because we have a fair business reason to introduce our services to your company."},
+    {"heading": "Who can see it", "text": "Our own team sees your details. So do the companies that run the tools we work with: our customer system, our website hosting, and the messaging and social media apps you contact us through. They may keep the information on computers outside Sri Lanka.\n\nWe don’t sell your details. We share them with the authorities only when the law says we must."},
+    {"heading": "Ads and tracking", "text": "This website does not use advertising or visitor tracking today. If we add it, we will update this page and our cookie policy first, and ask for your permission where the law requires it."},
+    {"heading": "How long we keep it", "text": "We keep your details while we are talking or working with you. If nothing comes of it, we delete them two years after we last spoke. We keep bills and contracts for as long as the law requires."},
+    {"heading": "Your choices", "text": "You can ask us at any time to:\n- show you the details we hold about you\n- correct them\n- delete them\n- stop contacting you\n\nContact us using the details at the end of this page. We may ask a question or two to make sure it is really you."},
+    {"heading": "Changes to this page", "text": "If we change how we use your details, we will update this page and the date at the top."}
+   ]},
+  {"link": "terms-and-conditions", "name": "Terms and conditions", "description": "The rules for using the Sales Capital website: who owns what you see, what our examples mean, and how our guarantee works.",
+   "intro": "These terms are for using this website. If you hire us, the written agreement we sign with you covers the work itself.",
+   "sections": [
+    {"heading": "Using the website", "text": "You are welcome to look around, share our pages and contact us. Please don’t try to break the website, copy it in bulk, or send false details through the form."},
+    {"heading": "Who owns what", "text": "The Sales Capital name, logo, characters, drawings and words belong to us. Client names, logos and work belong to those clients and are shown as examples of what we do. Please ask before you use any of it."},
+    {"heading": "Examples and results", "text": "Some numbers and screens on this website are samples that show how a service works. They are marked as samples. What we achieve for one client is not a promise of the same result for another."},
+    {"heading": "Our guarantee", "text": "The guarantee on this website applies to clients who have signed an agreement with us. The agreement sets the goal, how it is measured and what each side needs to do."},
+    {"heading": "Links to other websites", "text": "We link to other websites and apps, such as client websites, WhatsApp, Google Maps and social media. We don’t run them, so their own rules apply once you are there."},
+    {"heading": "If something goes wrong", "text": "We try to keep everything here correct and working, but we can’t promise that it always will be. As far as the law allows, we are not responsible for losses that come from relying on this website alone. Please talk to us before you make a decision."},
+    {"heading": "The law", "text": "The laws of Sri Lanka apply to these terms."}
+   ]},
+  {"link": "cookie-policy", "name": "Cookie policy", "description": "Which cookies the Sales Capital website uses, and what happens when you play a YouTube film or open another website.",
+   "intro": "Cookies are small files that a website saves on your phone or computer.",
+   "sections": [
+    {"heading": "What we use", "text": "Our own pages don’t save any cookies, and we don’t use advertising or visitor tracking."},
+    {"heading": "YouTube films", "text": "Some of the films in our work are shown by YouTube. Nothing is loaded from YouTube until you press play. After that, YouTube may save information on your device under its own rules."},
+    {"heading": "Links to other apps", "text": "When you open WhatsApp, Google Maps or one of our social media pages, you leave our website. Those companies use cookies of their own."},
+    {"heading": "If this changes", "text": "If we add advertising or visitor tracking, we will list it here first, and ask for your permission where the law requires it. You can also block or delete cookies in your browser’s settings."}
+   ]}
+ ]
+}

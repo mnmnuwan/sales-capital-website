@@ -74,7 +74,7 @@ h2{font-size:clamp(44px,6.6vw,108px);max-width:13em}h3{font-size:30px}p{margin:0
 .ft-w{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:12px}.ar{display:flex;gap:10px}.ar button{flex:none;width:60px;height:60px;border-radius:50%;border:0;background:var(--ink);padding:16px}.ar button:hover{background:var(--b)}.ar svg{display:block;width:100%;fill:none;stroke:#fff;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
 /* the end */
 .end{background:var(--y);padding-block:110px 0;overflow:clip}.end .in{display:grid;justify-items:center;text-align:center}.end h2{max-width:11.5em}.end .lead{max-width:44ch;margin-bottom:28px;font-weight:600}.end .cta{justify-content:center}.all{display:flex;align-items:flex-end;justify-content:center;margin-top:56px;width:100%}.all>div{flex:0 1 200px;margin-inline:-4px}.all .bp{flex:0 1 360px;margin-inline:-20px}.all .fx .chr{transform:scaleX(-1)}.all .chr,.all .pea{width:100%;height:auto;display:block}
-.ft{background:#fff;padding-block:48px 56px}.ft .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:40px}.ft p a{display:inline-block;padding-block:10px}.ft img{width:190px;margin-bottom:16px}.ft nav{columns:3;column-gap:28px}.ft nav a{display:block;padding-block:9px;text-underline-offset:4px;break-inside:avoid}
+
 dialog{border:0;border-radius:36px;padding:34px;max-width:min(460px,calc(100vw - 32px));color:var(--ink)}dialog::backdrop{background:rgb(22 26 64/.82)}.d-t{font:700 36px/1 "Gemunu Libre","Arial Narrow",sans-serif;margin-bottom:12px}dialog form{margin-top:20px}#big{max-width:min(660px,calc(100vw - 32px));padding:20px}#big img{width:100%;max-height:70vh;object-fit:contain;border-radius:20px}#big p{margin-top:14px;font-weight:600}#big form{margin-top:12px}
 .bit{position:fixed;z-index:15;left:0;top:0;width:34px;height:20px;border-radius:10px;pointer-events:none}
 @media(max-width:1180px) and (min-width:900px){.pan .in{gap:30px}.who{width:min(18vw,40vh)}.pan .in{padding-right:calc(var(--pad) + 18vw)}.pan.alt .in{padding-left:calc(var(--pad) + 18vw)}}
@@ -90,7 +90,7 @@ dialog{border:0;border-radius:36px;padding:34px;max-width:min(460px,calc(100vw -
 .team{padding-block:64px calc(26px + var(--lw)/2)}.team .in{display:block}.team .btn{margin-top:24px}.tt{padding-inline:12px;margin-top:30px}.tt span:nth-child(n+6){display:none}
 .prom{padding-block:76px}.prom .in{grid-template-columns:minmax(0,1fr);gap:44px}.how li{grid-template-columns:48px minmax(0,1fr);gap:14px}.how li>b{width:48px;height:48px;font-size:28px}.flip{border-radius:40px;padding:28px 18px 24px}.flip .q{font-size:30px}.stg{height:210px}.s-p{width:220px;margin-left:-124px}.s-g,.s-l{width:88px}.no .s-p{width:124px;margin-left:-72px}
 .work{padding-block:76px 90px}.rail{margin-top:44px}.rail ul{gap:20px}.rail button{width:240px}.rail li:nth-child(3n+2) button{width:210px}.rail li:nth-child(4n+3) button{width:264px}.ft-w p{font-size:16px}.ar button{width:52px;height:52px;padding:13px}.web{width:52%}.van{width:84%}
-.end{padding-top:76px}.end .cta{flex-direction:column;width:100%}.end .btn{width:100%;max-width:340px}.all{width:calc(100% + 40px);margin-inline:-20px}.ft .in{grid-template-columns:minmax(0,1fr);gap:20px}.ft nav{columns:2}}
+.end{padding-top:76px}.end .cta{flex-direction:column;width:100%}.end .btn{width:100%;max-width:340px}.all{width:calc(100% + 40px);margin-inline:-20px}}
 /* on computers the characters' speech sits low on them, so it never covers the buttons */
 @media(min-width:900px){.crew .bub{bottom:10px}}
 

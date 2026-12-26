@@ -1,10 +1,18 @@
 ---
 // The foot of every page, and the short note for links that are not built yet (scripts/soon.js)
-import {TEAMS,svc} from '../data.js';import {PHONE,TEL,ADDRESS,MAP} from '../config.js';import '../styles/lead.css';import LeadForm from './LeadForm.astro';import C from '../../content/contact.json';
+import {PHONE,TEL,ADDRESS,MAP,SOCIAL,PAGES_READY} from '../config.js';import '../styles/lead.css';import '../styles/foot.css';import L from '../../content/legal.json';import LeadForm from './LeadForm.astro';import C from '../../content/contact.json';
 // popup={false} on the Talk to us page, which has the form on the page itself
 const {popup=true}=Astro.props;
 import logo from '../assets/logo.png';
+// the home page jumps to its own sections; the Blog link shows up by itself once 'blog' is in PAGES_READY
+const home=Astro.url.pathname==='/'?'':'/';
+const I={Facebook:'<path d="M14 22V13.500H17L17.500 10H14V7.800C14 6.700 14.500 6 15.900 6H17.700V2.900C17.300 2.800 16.200 2.700 15 2.700C12.300 2.700 10.400 4.300 10.400 7.300V10H7.400V13.500H10.400V22Z"/>',
+Instagram:'<path fill-rule="evenodd" d="M8 2.500H16A5.500 5.500 0 0 1 21.500 8V16A5.500 5.500 0 0 1 16 21.500H8A5.500 5.500 0 0 1 2.500 16V8A5.500 5.500 0 0 1 8 2.500ZM8 4.700A3.300 3.300 0 0 0 4.700 8V16A3.300 3.300 0 0 0 8 19.300H16A3.300 3.300 0 0 0 19.300 16V8A3.300 3.300 0 0 0 16 4.700ZM12 7.200A4.800 4.800 0 1 1 12 16.800A4.800 4.800 0 0 1 12 7.200ZM12 9.400A2.600 2.600 0 1 0 12 14.600A2.600 2.600 0 0 0 12 9.400Z"/><circle cx="17" cy="7" r="1.250"/>',
+LinkedIn:'<path d="M4 9H8V20.500H4ZM10.200 9H14V10.700C14.600 9.600 15.900 8.700 17.600 8.700C20.900 8.700 21.700 10.900 21.700 14V20.500H17.700V14.700C17.700 13.300 17.500 12.100 16.100 12.100C14.700 12.100 14.200 13.200 14.200 14.700V20.500H10.200Z"/><circle cx="6" cy="5.300" r="2.200"/>',
+TikTok:'<path d="M12.800 2.500H16.300C16.500 5 18.200 6.700 20.500 6.900V10.300C18.900 10.300 17.500 9.800 16.300 8.900V15.500C16.300 19 13.800 21.500 10.500 21.500S4.700 19 4.700 15.800C4.700 12.300 7.700 9.800 11.200 10.200V13.700C9.500 13.300 8.200 14.300 8.200 15.800C8.200 17.100 9.200 18 10.500 18C12 18 12.800 17 12.800 15.400Z"/>'};
 ---
-<footer class="ft"><div class="in"><div><img src={logo.src} width="440" height="131" alt="Sales Capital"><p><a target="_blank" rel="noopener" href={MAP}>{ADDRESS}</a><br><a href={'tel:'+TEL}>{PHONE}</a><br><a href="/talk-to-us/" data-svc="talk" data-name="Talk to us">Talk to us</a></p></div><nav aria-label="Services">{TEAMS.flatMap(t=>t.s).map(([n,s])=><a href={svc(s)} data-svc={s} data-name={n}>{n}</a>)}</nav></div></footer>
+<footer class="ft"><div class="in"><div class="ft-a"><img src={logo.src} width="440" height="131" alt="Sales Capital"><nav aria-label="Main pages"><a href={home+'#services'}>Services</a><a href={home+'#work'}>Our work</a><a href="/team/" data-svc="team" data-name="Our team">Team</a>{PAGES_READY.includes('blog')&&<a href="/blog/">Blog</a>}</nav>
+<div class="ft-s">{SOCIAL.map(([n,u])=><a href={u} aria-label={'Sales Capital on '+n} target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" set:html={I[n]}/></a>)}</div></div>
+<div class="ft-b"><span>© {new Date().getFullYear()} Sales Capital</span><a target="_blank" rel="noopener" href={MAP}>{ADDRESS}</a><a href={'tel:'+TEL}>{PHONE}</a><nav aria-label="Legal">{L.pages.map(p=><a href={`/${p.link}/`}>{p.name}</a>)}</nav></div></div></footer>
 <dialog id="soon"><p class="d-t"></p><p>We haven’t built this page yet. When it’s ready, this link will open it.</p><form method="dialog"><button class="btn s">Back to the page</button></form></dialog>
 {popup&&<dialog id="lead" aria-labelledby="lead-t"><form method="dialog" class="lf-x"><button aria-label="Close"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 3L17 17M17 3L3 17"/></svg></button></form><p class="d-t" id="lead-t">{C.form.popup}</p><LeadForm/></dialog>}
