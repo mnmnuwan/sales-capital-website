@@ -7,6 +7,7 @@ const PAGES=[
 {src:'services/social-media/index.html',file:'Sales Capital social media page.html',link:fs.existsSync('share/social-link.txt')?fs.readFileSync('share/social-link.txt','utf8').trim():'',share:'share/social-media',path:'/services/social-media/',one:'social.html',find:'Draft Sales Capital service page for social media management: a wall calendar of 18 monthly jobs, then six client brands shown on a phone with real posts and reels and the thinking behind each one.'},
 {src:'services/web-development/index.html',file:'Home page/share/site/web.html',path:'/services/web-development/',one:'web.html',site:true},
 {src:'services/content/index.html',file:'Home page/share/site/content.html',path:'/services/content/',one:'content.html',site:true},
+{src:'services/call-centre-crm/index.html',file:'Home page/share/site/calls.html',path:'/services/call-centre-crm/',one:'calls.html',site:true},
 {src:'team/index.html',file:'Home page/share/site/team.html',path:'/team/',one:'team.html',site:true},
 // the Our work pages hold too many pictures to pack into one file, so they are made only in share/site
 ...[['social-media','posts'],['video','video'],['animation','animation']].map(([d,n])=>({src:`work/${d}/index.html`,file:'Home page/share/site/'+n+'.html',path:`/work/${d}/`,one:n+'.html',site:true}))];
@@ -20,7 +21,7 @@ for(const p of PAGES){let h=fs.readFileSync('dist/'+p.src,'utf8').replace(/,\s*u
  h=h.replace(/<link rel="stylesheet" href="([^"]+)">/g,(m,f)=>'<style>'+fs.readFileSync('dist'+f,'utf8').replace(/,\s*url\([^)]*\.woff\)\s*format\(["']woff["']\)/g,'')+'</style>');
  const pics=/\/(?:_astro\/[\w.@-]+|favicon)\.(?:webp|png|jpe?g|gif|svg|woff2|woff)/g,raw=h;h=h.replace(pics,uri);
  const vids=[...new Set(h.match(/\/_astro\/[\w.@-]+\.mp4/g)||[])];
- const go=(t,to)=>{for(const q of PAGES){const u=to(q);if(!u||q===p)continue;t=q.path==='/'?t.replace(/href="\/(#[\w-]*)?"/g,(m,a='')=>`href="${u}${a}"`):t.replaceAll(`href="${q.path}"`,`href="${u}"`)}return t.replaceAll(`href="${p.path}"`,'href="#main"')};
+ const go=(t,to)=>{for(const q of PAGES){const u=to(q);if(!u||q===p)continue;t=q.path==='/'?t.replace(/href="\/(#[\w-]*)?"/g,(m,a='')=>`href="${u}${a}"`):t.replaceAll(`href="${q.path}"`,`href="${u}"`).replaceAll(`href="${q.path}#`,`href="${u}#`)}return t.replaceAll(`href="${p.path}"`,'href="#main"')};
  if(p.site){const D='share/site/',seen=NAMES,keep=(f,dir)=>{const x=path.extname(f),n=seen[f]??=dir+(1+Math.max(0,...Object.values(seen).filter(k=>k.startsWith(dir)).map(k=>parseInt(k.slice(dir.length)))))+x;fs.mkdirSync(D+dir,{recursive:true});fs.copyFileSync('dist'+f,D+n);return n};
   // small pictures go inside the page here, to keep the number of files down. The real website keeps them separate and light
   let b=go(raw.replace(pics,f=>/\.(webp|jpe?g|gif|png)$/.test(f)&&fs.statSync('dist'+f).size>45000?keep(f,'w/'):uri(f)).replace(/\/_astro\/[\w.@-]+\.mp4/g,f=>keep(f,'f/')),q=>q.one);fs.writeFileSync(D+p.one,b);console.log(p.one,Math.round(b.length/1024)+' KB','files '+Object.keys(seen).length,'left over:',(b.match(/["'(]\/_astro\/[^"')]+/g)||[]).join(' ')||'none');continue}

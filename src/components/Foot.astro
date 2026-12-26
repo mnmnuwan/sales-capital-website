@@ -1,6 +1,6 @@
 ---
 // The foot of every page, and the short note for links that are not built yet (scripts/soon.js)
-import {TEAMS} from '../data.js';import {PHONE,TEL,ADDRESS} from '../config.js';import logo from '../assets/logo.png';
+import {TEAMS,svc} from '../data.js';import {PHONE,TEL,ADDRESS} from '../config.js';import logo from '../assets/logo.png';
 ---
-<footer class="ft"><div class="in"><div><img src={logo.src} width="440" height="131" alt="Sales Capital"><p>{ADDRESS}<br><a href={'tel:'+TEL}>{PHONE}</a></p></div><nav aria-label="Services">{TEAMS.flatMap(t=>t.s).map(([n,s])=><a href={`/services/${s}/`} data-svc={s} data-name={n}>{n}</a>)}</nav></div></footer>
+<footer class="ft"><div class="in"><div><img src={logo.src} width="440" height="131" alt="Sales Capital"><p>{ADDRESS}<br><a href={'tel:'+TEL}>{PHONE}</a></p></div><nav aria-label="Services">{TEAMS.flatMap(t=>t.s).map(([n,s])=><a href={svc(s)} data-svc={s} data-name={n}>{n}</a>)}</nav></div></footer>
 <dialog id="soon"><p class="d-t"></p><p>We haven’t built this page yet. When it’s ready, this link will open it.</p><form method="dialog"><button class="btn s">Back to the page</button></form></dialog>

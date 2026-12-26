@@ -1,0 +1,110 @@
+{
+ "header": {
+  "line1": "We pick up,",
+  "line2": "then we",
+  "line3": "follow up.",
+  "calls": [
+   {"caller": "Is the blue one in stock?", "reply": "It is. Shall I keep one for you?"},
+   {"caller": "My order is late!", "reply": "Let me find it while you’re here."},
+   {"caller": "Can I come on Saturday?", "reply": "Done. Ten o’clock is yours."},
+   {"caller": "I’ll think about it.", "reply": "No rush. I’ll call on Tuesday."}
+  ]
+ },
+ "qualify": {
+  "photo": "/src/assets/calls/after-hours.webp",
+  "agent": "/src/assets/calls/agent.webp",
+  "heading": "We find the buyers in your leads",
+  "text": "Ads bring you names. Our agents call them, ask the right questions, and send your sales team the people who are ready to talk.",
+  "questions": ["What do you need?", "Does the budget fit?", "Who else decides?", "When do you need it?"],
+  "leads": [
+   {"name": "Nimal", "asked": "Filled in your form", "answers": ["40 office chairs", "Yes, it’s approved", "Just me", "This month"], "result": "ready", "next": "Meeting booked with your sales team, notes included."},
+   {"name": "Dilini", "asked": "Sent a message", "answers": ["A sofa for a new house", "Yes, roughly", "My husband too", "After we move"], "result": "later", "next": "Not yet. The CRM keeps her, and we stay in touch."},
+   {"name": "Ruwan", "asked": "Clicked your ad", "answers": ["A job at your shop", "Not buying", "Not buying", "Not buying"], "result": "no", "next": "Not a buyer. Your sales team never has to call."}
+  ],
+  "note": "Sample calls for a furniture shop. The names are made up. You decide what a good lead looks like, and we ask about exactly that."
+ },
+ "support": {
+  "photo": "/src/assets/calls/follow-ups.webp",
+  "heading": "And when your customers call, we answer",
+  "text": "In your brand’s name, the way you would. Press a key to hear what we can take off your hands.",
+  "keys": [
+   {"name": "Questions", "caller": "How much is the big one?", "text": "Prices, stock and opening hours. Your customer talks to a person, and gets a proper answer.", "photo": "/src/assets/calls/questions.webp"},
+   {"name": "Orders", "caller": "Where is my parcel?", "text": "Order updates, deliveries, returns and account questions, handled the way you want them handled.", "photo": "/src/assets/calls/orders.webp"},
+   {"name": "Bookings", "caller": "Can we make it Friday?", "text": "We book, confirm, move and cancel appointments, straight into your calendar.", "photo": "/src/assets/calls/bookings.webp"},
+   {"name": "Complaints", "caller": "This is the third time!", "text": "We listen, write it down, solve what we can and pass the serious ones to the right person on your side.", "photo": "/src/assets/calls/complaints.webp"},
+   {"name": "Technical help", "caller": "It won’t switch on.", "text": "First-line help with your product, so your own team can get on with their day.", "photo": "/src/assets/calls/technical.webp"},
+   {"name": "After hours", "caller": "Hello? Anyone there?", "text": "Nights, weekends and busy days. We take the calls your team can’t get to.", "photo": "/src/assets/calls/after-hours.webp"},
+   {"name": "Sales calls", "caller": "Who is this, please?", "text": "We call new customers with a script you approve, introduce your product and book the meeting.", "photo": "/src/assets/calls/sales-calls.webp"},
+   {"name": "Follow-ups", "caller": "I meant to call you back.", "text": "After a quote or a demo, we keep in touch politely until it’s a yes or a no.", "photo": "/src/assets/calls/follow-ups.webp"},
+   {"name": "Win back", "caller": "I used to buy from you.", "text": "We call customers who went quiet, find out why, and invite them back.", "photo": "/src/assets/calls/win-back.webp"}
+  ],
+  "more": "Prefer to type? We answer email, live chat and social media messages too."
+ },
+ "floor": {
+  "photo": "/src/assets/calls/briefing.webp",
+  "video": "/src/assets/videos/call-centre-floor.mp4",
+  "from": 0.6,
+  "heading": "Your own team, on our floor",
+  "facts": ["Fluent in English, Sinhala and Tamil", "Agents who work only on your brand", "A team that grows for the season and shrinks after it", "Cover for nights, weekends and other time zones", "Calls checked, and results reported to you"],
+  "steps": ["We learn your business", "We write the script with you", "We train your agents", "We start the calls", "You get the reports"],
+  "quotes": [
+   {"text": "We’ve seen a clear improvement in customer follow-ups since working with their call centre team.", "name": "Shalini Fernando"},
+   {"text": "We were able to achieve targets month on month with the help of Sales Capital’s call centre.", "name": "Nadeesha Gunasekara"},
+   {"text": "The team has been responsive and consistent in handling customer calls.", "name": "Dinesh Perera"}
+  ]
+ },
+ "crack": {
+  "heading": "Leads fall through the cracks",
+  "text": "They sit in an inbox, a notebook, somebody’s phone. A week later, nobody remembers who to call.",
+  "off": "Without a CRM",
+  "on": "With a CRM",
+  "notes": [
+   {"note": "Nimal wants 40 chairs", "next": "Meeting, Tuesday 10 am"},
+   {"note": "Dilini, after she moves", "next": "Call after the 20th"},
+   {"note": "Mr Silva asked for a quote", "next": "Quote sent, call Friday"},
+   {"note": "Fathima, blue or grey?", "next": "Send photos today"},
+   {"note": "Hotel in Galle, 12 rooms", "next": "Visit on Monday"},
+   {"note": "Kumar called twice", "next": "Call back at 3 pm"},
+   {"note": "Ishara, birthday order", "next": "Reminder in May"},
+   {"note": "Perera & Sons, new office", "next": "Send the catalogue"}
+  ],
+  "whatHeading": "So what is a CRM?",
+  "what": "One place that remembers every customer: who they are, what they asked for, what you promised, and what to do next. CRM is short for customer relationship management."
+ },
+ "nurture": {
+  "photo": "/src/assets/calls/desk.webp",
+  "heading": "Remember Dilini? She’s not ready yet.",
+  "text": "Most people don’t buy the day they ask. The CRM stays in touch for you, with the right message on the right day.",
+  "name": "Dilini",
+  "days": [
+   {"day": 1, "what": "Says thank you", "from": "us", "message": "Hi Dilini, thanks for asking about the sofa. Here are the sizes and colours.", "ready": 20},
+   {"day": 4, "what": "Sends something useful", "from": "us", "message": "Moving soon? Here’s how to measure a room before you buy a sofa.", "ready": 35},
+   {"day": 12, "what": "Reminds our agent to call", "from": "note", "message": "Our agent called. They move on the 20th. Next message set for the 21st.", "ready": 60},
+   {"day": 21, "what": "Checks in", "from": "us", "message": "How is the new house? Your sofa is still in stock.", "ready": 80},
+   {"day": 30, "what": "Tells your sales team", "from": "her", "message": "Perfect timing! Can you deliver on Saturday?", "ready": 100}
+  ]
+ },
+ "growth": {
+  "photo": "/src/assets/photos/wall.webp",
+  "heading": "Same leads. More customers.",
+  "text": "You already paid for every lead. When more of them buy, each new customer costs you less.",
+  "slider": "Out of 100 leads, how many do you follow up?",
+  "note": "Sample numbers, to show how it works. Yours will be different.",
+  "gains": [
+   {"name": "Less busywork", "text": "Reminders, messages and notes happen by themselves, so your team spends its hours on customers."},
+   {"name": "Ads that earn it", "text": "You see which ad brought the buyers, and stop spending on the one that didn’t."},
+   {"name": "Customers who return", "text": "It remembers the last order, the renewal and the birthday, so you know when to say hello again."}
+  ]
+ },
+ "built": {
+  "photo": "/src/assets/calls/bookings.webp",
+  "heading": "It’s already inside your package",
+  "text": "Our packages come with the CRM built in. We set it up, connect your ads, website, WhatsApp and calls, and take care of every lead that comes in. Nothing slips through.",
+  "button": "Ask us about it"
+ },
+ "end": {"photo": "/src/assets/photos/end.webp", "heading": "Need more leads to call?"},
+ "google": {
+  "title": "Call centre and CRM in Sri Lanka | Sales Capital",
+  "description": "Our agents in Colombo qualify your leads and answer your customers in English, Sinhala and Tamil. A CRM is built into our packages, so every lead gets a follow-up."
+ }
+}

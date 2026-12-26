@@ -1,0 +1,16 @@
+---
+// The cartoon header of the call centre and CRM page. One big phone rings, gets picked up, and the caller gets an answer. Movement: scripts/callshero.js
+import {figure} from '../characters/cast.js';import S from '../../content/call-centre-crm.json';import {TEAMS} from '../data.js';
+const h=S.header,role=TEAMS.find(t=>t.id==='calls').role,C=h.calls;
+const keys=[0,1,2,3].flatMap(r=>[0,1,2].map(c=>`<rect x="${330+c*52-r*2+c*r*2}" y="${588+r*46}" width="${40+r*1.4}" height="32" rx="9" fill="#fff"/>`)).join('');
+const phone=`<ellipse cx="400" cy="806" rx="300" ry="20" fill="#D99A00"/>
+<path d="M176 566Q180 520 226 520H574Q620 520 624 566L668 770Q674 808 636 808H164Q126 808 132 770Z" fill="#C9301F"/><path d="M176 566Q180 520 226 520H262Q220 640 214 808H164Q126 808 132 770Z" fill="#9F2114"/>
+<path d="M222 462H288V528H222ZM512 462H578V528H512Z" fill="#9F2114"/><rect x="300" y="564" width="200" height="214" rx="24" fill="#9F2114"/>${keys}`;
+const hand=`<path d="M118 446Q124 366 214 360H586Q676 366 682 446V474Q682 506 650 506H566Q536 506 536 476V462Q536 442 514 442H286Q264 442 264 462V476Q264 506 234 506H150Q118 506 118 474Z" fill="#F9BC15"/><path d="M118 446Q124 366 214 360H300Q196 384 190 506H150Q118 506 118 474Z" fill="#E09F00"/><path d="M330 380H560" stroke="#FFD65C" stroke-width="12" stroke-linecap="round"/>`;
+---
+<section class="wb-hero ch-hero lv" id="top"><b class="goname wb-name" aria-hidden="true">{role}</b><div class="ch-road" aria-hidden="true"></div>
+<div class="in"><div class="wb-tx"><span class="pill">{role}</span><h1><span>{h.line1}</span> <span>{h.line2}</span> <span>{h.line3}</span></h1>
+<div class="cta"><a class="btn" href="#talk">Talk to us</a><a class="btn alt" href="#calls">Call centre</a><a class="btn alt" href="#crm">CRM</a></div></div>
+<div class="ch-stage"><svg class="chr" viewBox="0 0 1040 830" aria-hidden="true"><g class="ch-v"><g transform="translate(850 806)" set:html={`<g transform="scale(-.93 .93) translate(-172 -556)" class="c-flip">${figure('voice')}</g>`}/></g><path class="ch-cord" fill="none" stroke="#E09F00" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><g set:html={phone}/><g class="ch-ring" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round"><path d="M84 400Q62 436 74 478"/><path d="M42 380Q8 436 30 500"/><path d="M716 400Q738 436 726 478"/></g><g class="ch-hs" set:html={hand}/></svg>
+<b class="ch-say a">{C[0].caller}</b><b class="ch-say b">{C[0].reply}</b><button class="ch-pick" aria-label="Pick up the phone"></button></div></div>
+<script type="application/json" id="ch-d" set:html={JSON.stringify(C).replace(/</g,'\\u003c')}></script></section>

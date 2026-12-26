@@ -1,0 +1,58 @@
+---
+// CALL CENTRE AND CRM. Words, pictures and the video: content/call-centre-crm.json (change them on the editing screen)
+import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
+import '../../characters/cast.css';import '../../styles/home.css';import '../../styles/web.css';import '../../styles/calls.css';
+import {PAGES_READY,PHONE,TEL,wa} from '../../config.js';import {TEAMS} from '../../data.js';import {sizes,sample} from '../../pictures.js';
+import Nav from '../../components/Nav.astro';import CallsHero from '../../components/CallsHero.astro';import Foot from '../../components/Foot.astro';import Pic from '../../components/Pic.astro';
+import S from '../../../content/call-centre-crm.json';
+const {title:t,description:d}=S.google,{qualify:Q,support:U,floor:F,crack:X,nurture:N,growth:G,built:B}=S,press=i=>i===0?'true':'false';
+const TAG={ready:'Ready to talk',later:'Not yet',no:'Not a buyer'},film=sample(F,true);
+const keys=await Promise.all(U.keys.map(async k=>({...k,s:await sizes(k.photo,[700,1300])})));
+// the crack: two ragged edges, the same every time
+let sd=11;const rnd=()=>(sd=sd*16807%2147483647)/2147483647;const edge=(y,amp)=>{const p=[];for(let x=-10;x<=1810;x+=9+rnd()*26)p.push([x|0,Math.round(y+Math.sin(x/150)*amp+Math.sin(x/47+1)*amp*.5+(rnd()-.5)*amp*1.3)]);return p};
+const up=edge(38,11),low=edge(88,10),line=p=>p.map(q=>q.join(' ')).join('L'),hole='M'+line(up)+'L'+line([...low].reverse())+'Z';
+const vein=(x,y,d)=>{let s=`M${x} ${y}`;for(let k=0;k<6;k++)s+=`l${Math.round((rnd()-.3)*26)} ${Math.round(d*(5+rnd()*8))}`;return s},veins=[210,520,890,1240,1600].map((x,i)=>vein(x,i%2?84:44,i%2?1:-1)).join('');
+const arrow='<svg viewBox="0 0 40 24" aria-hidden="true"><path d="M3 12H36M26 3L36 12L26 21"/></svg>';
+---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{t}</title><meta name="description" content={d}><meta property="og:title" content={t}><meta property="og:description" content={d}><meta name="theme-color" content="#2A3990"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><script is:inline>document.documentElement.classList.add('js')</script></head>
+<body data-ready={PAGES_READY.join(' ')}><a class="skip" href="#main">Skip to the page</a>
+<Nav home="/"/>
+<main id="main">
+<CallsHero/>
+
+<section class="cc-q" id="calls"><Pic class="cc-bg" src={Q.photo}/><div class="in"><div class="cc-top"><h2>{Q.heading}</h2><p class="lead">{Q.text}</p></div>
+<div class="cc-desk"><div class="cc-leads" role="group" aria-label="Sample leads. Choose one to call">{Q.leads.map((l,i)=><button aria-pressed={press(i)} data-r={l.result}><b>{l.name}</b><span>{l.asked}</span><em>{TAG[l.result]}</em></button>)}</div>
+<div class="cc-calls">{Q.leads.map((l,i)=><article class:list={['cc-call',{on:i===0}]} data-r={l.result}><h3>{l.name}</h3><ul>{Q.questions.map((q,k)=><li><span>{q}</span><b>{l.answers[k]}</b></li>)}</ul><div class="cc-ver"><strong>{TAG[l.result]}</strong><p>{l.next}</p></div></article>)}</div>
+<Pic class="cc-ag" src={Q.agent} w={[500,1000]} s="(max-width:1000px) 90vw, 400px" alt="One of our call centre agents, wearing a headset"/></div><p class="cc-note">{Q.note}</p></div></section>
+
+<section class="cc-s" id="support"><div class="wd-back"><Pic src={U.photo}/></div><div class="in"><div class="cc-pad"><h2>{U.heading}</h2><p class="lead">{U.text}</p>
+<div class="cc-keys" role="group" aria-label="What we answer">{keys.map((k,i)=><button aria-pressed={press(i)}><b>{i+1}</b><span>{k.name}</span></button>)}</div></div>
+<div class="cc-scr" aria-live="polite">{keys.map((k,i)=><figure class:list={['cc-k',{on:i===0}]}><div><img src={i===0?k.s.big:undefined} data-src={k.s.big} data-set={k.s.set} width={k.s.w} height={k.s.h} alt="" loading="lazy" decoding="async"><b>“{k.caller}”</b></div><figcaption><h3>{k.name}</h3><p>{k.text}</p></figcaption></figure>)}<p class="cc-more">{U.more}</p></div></div></section>
+
+<section class="cc-f"><Pic class="cc-bg" src={F.photo}/><div class="in"><div class="cc-two"><div class="cc-film"><video data-src={film.src} poster={film.img} width={film.w} height={film.h} muted loop playsinline preload="none" aria-label="Our agents at work, a few silent seconds"></video><button class="cc-stop" aria-label="Pause the video"><svg viewBox="0 0 40 40" aria-hidden="true"><path class="pa" d="M11 8H17V32H11ZM23 8H29V32H23Z"/><path class="pl" d="M12 7L33 20L12 33Z"/></svg></button></div>
+<div><h2>{F.heading}</h2><ul class="cc-facts">{F.facts.map(f=><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 17L13 25L27 7"/></svg>{f}</li>)}</ul></div></div>
+<ol class="cc-steps">{F.steps.map((s,i)=><li><b>{i+1}</b><span>{s}</span></li>)}</ol>
+<div class="cc-quotes">{F.quotes.map(q=><blockquote><p>{q.text}</p><cite>{q.name}</cite></blockquote>)}</div></div></section>
+
+<section class="cc-x" id="crm"><div class="in"><div class="cc-top"><h2>{X.heading}</h2><div><p class="lead">{X.text}</p><div class="cc-sw" role="group" aria-label="Compare"><button aria-pressed="true">{X.off}</button><button aria-pressed="false">{X.on}</button></div></div></div>
+<div class="cc-fl"><ul class="cc-notes">{X.notes.map((n,i)=><li style={`--q:${[-3,2,-1.5,3,2.5,-2,3,-2.5][i%8]}deg;--c:${['#FFE58A','#BFE3F5','#F9C9BE','#CFE8C5'][(i*3+(i>3?1:0))%4]}`}><b>{n.note}</b><span>{n.next}</span></li>)}</ul>
+<svg class="cc-gap" viewBox="0 0 1800 130" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="v" d={veins}/><path class="e" d={hole}/><path d={hole}/><path class="d" d={'M'+line(up)}/></svg></div>
+<div class="cc-what"><p class="cc-count" role="status"></p><div><h3>{X.whatHeading}</h3><p>{X.what}</p></div></div></div></section>
+
+<section class="cc-n"><Pic class="cc-bg" src={N.photo} w={[900,1200]}/><div class="in"><div class="cc-ntx"><h2>{N.heading}</h2><p class="lead">{N.text}</p>
+<div class="cc-days" role="group" aria-label="Choose a day">{N.days.map((y,i)=><button aria-pressed={i===0?'true':'false'}><b>Day {y.day}</b><span>{y.what}</span></button>)}</div></div>
+<div class="cc-chat"><div class="cc-who"><b>{N.name}</b><span class="cc-warm"><span id="warm">How ready to buy</span><i><u></u></i></span></div><div class="cc-th" aria-live="polite">{N.days.map((y,i)=><div class:list={['cc-m',y.from,{on:i===0}]} data-w={y.ready}><small>Day {y.day}</small><p>{y.message}</p></div>)}</div></div></div></section>
+
+<section class="cc-g"><div class="wd-back"><Pic src={G.photo}/></div><div class="in"><h2>{G.heading}</h2><p class="lead">{G.text}</p>
+<div class="cc-board"><div class="cc-dots" aria-hidden="true">{Array.from({length:100},()=><i></i>)}</div>
+<div class="cc-calc"><label for="fu">{G.slider}</label><div class="cc-rng"><input id="fu" type="range" min="20" max="100" step="5" value="20"><output for="fu">20</output></div>
+<dl><div class="k1"><dt>Became customers</dt><dd id="g1">10</dd></div><div class="k2"><dt>Got a follow-up, no sale yet</dt><dd id="g2">10</dd></div><div class="k3"><dt>Forgotten</dt><dd id="g3">80</dd></div></dl>
+<div class="cc-cost"><p>What each new customer costs you</p><i><u></u></i><b id="g4" role="status">Your starting point</b></div></div></div>
+<p class="cc-note">{G.note}</p><ul class="cc-gains">{G.gains.map(g=><li><h3>{g.name}</h3><p>{g.text}</p></li>)}</ul></div></section>
+
+<section class="cc-b"><div class="cc-btx"><h2>{B.heading}</h2><p class="lead">{B.text}</p><a class="btn" target="_blank" rel="noopener" href={wa('Hello Sales Capital, I’d like to know how the CRM in your packages works.')}>{B.button}</a></div><Pic src={B.photo} w={[700,1300]} s="(max-width:760px) 100vw, 50vw" alt="Our call centre team working together"/></section>
+
+<section class="wd-end" id="talk"><Pic class="wd-pic" src={S.end.photo}/><div class="in"><h2>{S.end.heading}</h2><nav class="wd-more" aria-label="Our other services">{TEAMS.filter(x=>x.id!=='calls').map((x,i)=><a href={`/services/${x.page}/`} data-svc={x.page+'-page'} data-name={x.role} style={`--c:${x.c};--t:${x.t};--q:${[-1.2,1,-.8,1.2,-1][i]}deg;--x:${[0,14,4,18,6][i]}px`}><b>{x.role}</b><Fragment set:html={arrow}/></a>)}</nav><div class="cta"><a class="btn" target="_blank" rel="noopener" href={wa('Hello Sales Capital, I’d like to talk about your call centre and CRM.')}>Message us on WhatsApp</a><a class="btn alt" href={'tel:'+TEL}>Call {PHONE}</a></div></div></section>
+</main><Foot/>
+<script>import '../../scripts/calls.js';</script></body></html>

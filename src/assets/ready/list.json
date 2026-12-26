@@ -255,6 +255,13 @@
   "clip": "/src/assets/ready/calista-shop-floor-at-1.mp4",
   "poster": "/src/assets/ready/calista-shop-floor-at-1.webp"
  },
+ "/src/assets/videos/call-centre-floor.mp4@0.6+": {
+  "size": 941679,
+  "w": 968,
+  "h": 540,
+  "clip": "/src/assets/ready/call-centre-floor-at-0_6-big.mp4",
+  "poster": "/src/assets/ready/call-centre-floor-at-0_6-big.webp"
+ },
  "/src/assets/videos/fireworks-can-opener.mp4@1.4": {
   "size": 1103833,
   "w": 432,

@@ -1,6 +1,6 @@
 ---
 import {svg} from '../characters/cast.js';
-import {TEAMS} from '../data.js';
+import {TEAMS,svc} from '../data.js';
 import H from '../../content/home.json';import {pic} from '../pictures.js';const V=H.services;
 const logo=[['#F9BC15','Yellow'],['#C9301F','Red'],['#2A3990','Blue'],['#1F7F3A','Green'],['#8E278F','Purple']];
 const crowd=Array.from({length:22},(_,i)=>i);const sk=['#8A5333','#A8693F','#6F4128','#B87A4E'],cl=['#F9BC15','#C9301F','#C3E3F4','#fff','#E3C4E6'];
@@ -8,7 +8,7 @@ const crowd=Array.from({length:22},(_,i)=>i);const sk=['#8A5333','#A8693F','#6F4
 <section class="svc" id="services" aria-label="What we do">
 <div class="svh sx" data-line="intro"><div class="in"><span class="pill" style="--a:-3deg">{V.label}</span><h2 data-up>{V.heading}</h2></div></div>
 {TEAMS.map((t,i)=><article class={`pan sx p-${t.id}${i%2?' alt':''}`} id={t.id} data-line="pan" data-n={i} style={`--bg:${t.bg};--fg:${t.fg};--pl:${t.pill};--pt:${t.pt}`}><div class="in">
-<div class="ptx"><span class="pill">{t.role}</span><h2>{t.h}</h2><p class="lead">{t.p}</p><ul class="lks">{t.s.map(([n,s,d])=><li><a href={`/services/${s}/`} data-svc={s} data-name={n}><b>{n}</b><span>{d}</span><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M2 12H36M26 2L37 12L26 22"/></svg></a></li>)}</ul></div>
+<div class="ptx"><span class="pill">{t.role}</span><h2>{t.h}</h2><p class="lead">{t.p}</p><ul class="lks">{t.s.map(([n,s,d])=><li><a href={svc(s)} data-svc={s} data-name={n}><b>{n}</b><span>{d}</span><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M2 12H36M26 2L37 12L26 22"/></svg></a></li>)}</ul></div>
 <div class="toy">
 {t.id==='web'&&<div class="t-brand" id="tb" style="--k:#C9301F;--kt:#fff"><label>Try it with your brand<input id="b-in" maxlength="16" placeholder="Your brand" autocomplete="organization" enterkeyhint="done"></label>
 <div class="mock" aria-hidden="true"><div class="van"><svg viewBox="0 0 340 170"><path class="k" d="M14 26H214Q226 26 226 38V138H14Q4 138 4 128V36Q4 26 14 26Z"/><path class="k" d="M226 50H274Q286 50 294 62L316 94Q332 98 332 112V138H226Z"/><path d="M240 62H270Q276 62 280 68L296 92H240Z" fill="#C3E3F4"/><path d="M318 108H332V122H318Z" fill="#F9BC15"/><g fill="#1B1F3B"><circle cx="66" cy="140" r="25"/><circle cx="276" cy="140" r="25"/></g><g fill="#fff"><circle cx="66" cy="140" r="10"/><circle cx="276" cy="140" r="10"/></g></svg><b class="bn">Your brand</b></div>
