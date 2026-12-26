@@ -3,7 +3,7 @@
 // In the text, a line that starts with "- " becomes a point in a list, and an empty line starts a new paragraph
 import Early from '../components/Early.astro';import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
 import '../characters/cast.css';import '../styles/home.css';import '../styles/legal.css';
-import {PAGES_READY,PHONE,TEL,ADDRESS} from '../config.js';import Nav from '../components/Nav.astro';import Foot from '../components/Foot.astro';import Reach from '../components/Reach.astro';import L from '../../content/legal.json';
+import {PAGES_READY,PHONE,TEL,ADDRESS,EMAIL} from '../config.js';import Nav from '../components/Nav.astro';import Foot from '../components/Foot.astro';import Reach from '../components/Reach.astro';import L from '../../content/legal.json';
 export const getStaticPaths=()=>L.pages.map(p=>({params:{legal:p.link},props:{p}}));
 const {p}=Astro.props,t=p.name+' | Sales Capital';
 const parts=s=>s.split('\n').reduce((o,l)=>{const li=/^- /.test(l),last=o.at(-1);if(!l.trim())return o;if(li&&last?.li)last.li.push(l.slice(2));else o.push(li?{li:[l.slice(2)]}:{p:l});return o},[]);
@@ -14,6 +14,6 @@ const parts=s=>s.split('\n').reduce((o,l)=>{const li=/^- /.test(l),last=o.at(-1)
 <Nav home="/"/>
 <main id="main"><section class="lg-top" id="top"><div class="in"><h1>{p.name}</h1><p class="lead">{p.intro}</p><small>Last updated {L.updated}</small></div></section>
 <div class="lg-b"><div class="in">{p.sections.map(s=><section><h2>{s.heading}</h2>{parts(s.text).map(x=>x.li?<ul>{x.li.map(l=><li>{l}</li>)}</ul>:<p>{x.p}</p>)}</section>)}
-<section><h2>Contact us</h2><p>Sales Capital (Pvt) Ltd, {ADDRESS}. Phone <a href={'tel:'+TEL}>{PHONE}</a>.</p><Reach/></section></div></div>
+<section><h2>Contact us</h2><p>Sales Capital (Pvt) Ltd, {ADDRESS}. Phone <a href={'tel:'+TEL}>{PHONE}</a>, email <a href={'mailto:'+EMAIL}>{EMAIL}</a>.</p><Reach/></section></div></div>
 </main><Foot/>
 <script>import '../scripts/legal.js';</script></body></html>
