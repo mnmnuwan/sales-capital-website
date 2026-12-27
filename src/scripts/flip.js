@@ -1,17 +1,23 @@
 import {arrive,calm,gsap,$,$$,player,stop} from './arrive.js';
-// THE BIG FLIPBOOK in the header: 24 drawn pages of a ball that bounces, meets a star and sets it off
-const N=24,big=$('#big'),pg=$('#pg'),tn=$('#tn');
-const draw=i=>{const t=i/(N-1),x=62+t*290,hop=Math.abs(Math.sin(t*Math.PI*3)),y=300-hop*(210-t*40),q=hop<.18?1.25:1,near=Math.max(0,1-Math.abs(x-305)/70),s=1+near*.45,burst=t>.8?(t-.8)*5:0;
- const star=Array.from({length:10},(_,k)=>{const a=k*Math.PI/5-Math.PI/2+t*2.6,r=k%2?19:44;return `${(305+Math.cos(a)*r*s).toFixed(1)},${(118+Math.sin(a)*r*s).toFixed(1)}`}).join(' ');
- const trail=Array.from({length:5},(_,k)=>{const u=t-(k+1)*.03;if(u<0)return '';return `<circle cx="${(62+u*290).toFixed(1)}" cy="${(300-Math.abs(Math.sin(u*Math.PI*3))*(210-u*40)).toFixed(1)}" r="${7-k}" fill="#F9BC15" opacity="${.55-k*.09}"/>`}).join('');
- const bits=burst?Array.from({length:9},(_,k)=>{const a=k*.698,d=60+burst*62;return `<circle cx="${(305+Math.cos(a)*d).toFixed(1)}" cy="${(118+Math.sin(a)*d*.8).toFixed(1)}" r="9" fill="${['#C9301F','#2A3990','#1F7F3A'][k%3]}"/>`}).join(''):'';
- return `<svg viewBox="0 0 400 380" aria-hidden="true"><path d="M20 330H380" stroke="#1B1F3B" stroke-width="7" stroke-linecap="round"/><ellipse cx="${x.toFixed(1)}" cy="331" rx="${(34-hop*16).toFixed(1)}" ry="6" fill="#C3E3F4"/>${trail}${bits}<polygon points="${star}" fill="#8E278F" stroke="#8E278F" stroke-width="12" stroke-linejoin="round"/><g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${q} ${1/q})"><circle r="28" fill="#F9BC15"/><path d="M-17 -11Q-8 -22 6 -20" fill="none" stroke="#FFF3CC" stroke-width="7" stroke-linecap="round"/></g><text x="376" y="370" text-anchor="end" font-size="19" font-weight="600" fill="#6A6E8C" font-family="Figtree,Arial,sans-serif">${i+1}</text></svg>`};
-let at=0;pg.innerHTML=draw(0);
-const turn=i=>{i=Math.max(0,Math.min(N-1,i));if(i===at)return;const fwd=i>at;tn.innerHTML=draw(fwd?at:i);if(fwd)pg.innerHTML=draw(i);const a=at;at=i;big.setAttribute('aria-valuenow',i+1);if(calm){pg.innerHTML=draw(i);tn.innerHTML='';return}
- tn.getAnimations().forEach(x=>x.cancel());const f=[{transform:'rotateX(0deg)',opacity:1},{transform:'rotateX(100deg)',opacity:.9}];tn.animate(fwd?f:f.reverse(),{duration:120,easing:fwd?'ease-in':'ease-out'}).onfinish=()=>{tn.innerHTML='';if(!fwd&&at<=a)pg.innerHTML=draw(at)}};
-let auto;const riffle=()=>{if(calm)return;clearInterval(auto);turn(0);let i=0;auto=setInterval(()=>{turn(++i);if(i>=N-1)clearInterval(auto)},75)};
-let down=null;big.addEventListener('pointerdown',e=>{clearInterval(auto);down={x:e.clientX,i:at,m:0};big.setPointerCapture(e.pointerId);big.classList.add('used')});big.addEventListener('pointermove',e=>{if(!down)return;const d=e.clientX-down.x;down.m=Math.max(down.m,Math.abs(d));turn(Math.round(down.i+d/(big.offsetWidth/N)))});['pointerup','pointercancel'].forEach(n=>big.addEventListener(n,e=>{if(down&&down.m<6&&n==='pointerup')riffle();down=null}));
-big.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowUp:1,ArrowLeft:-1,ArrowDown:-1}[e.key];if(d){e.preventDefault();clearInterval(auto);turn(at+d)}else if(e.key==='Enter'||e.key===' '){e.preventDefault();riffle()}});
+// THE BANNER: a pencil draws the peacock in a few long lines, the colour washes in, and he hops off the page to stand on top of it. Plays once; press it to see it again
+const big=$('#big'),pk=$('#pk'),pen=$('#pen'),L=$$('#sk path').map(p=>({p,n:p.getTotalLength()}));
+const FEET={xPercent:-17,yPercent:-118.500,scale:.54};
+const put=(l,t)=>{l.p.style.strokeDashoffset=l.n*(1-t);const q=l.p.getPointAtLength(l.n*t);gsap.set(pen,{x:q.x,y:q.y})};
+L.forEach(l=>{l.p.style.strokeDasharray=l.n+' '+(l.n+9)});
+const ready=()=>{pk.classList.remove('pk-on');big.classList.remove('done');L.forEach(l=>{l.p.style.strokeDashoffset=l.n+4});gsap.set('#sk path:not(.gr)',{opacity:1});gsap.set(pk,{xPercent:0,yPercent:0,scaleX:1,scaleY:1,opacity:1,clipPath:'inset(-20% 100% 0% 0%)'});gsap.set(pen,{x:640,y:200,opacity:0})};
+const make=()=>{const tl=gsap.timeline({paused:true});tl.to(pen,{opacity:1,duration:.2},0);let at=0;
+ L.forEach(l=>{const s=l.p.getPointAtLength(0),hop=l.p.dataset.on?.1:.2,long=Math.max(.11,Math.min(1.35,l.n/1100)),o={t:0};tl.to(pen,{x:s.x,y:s.y,duration:hop,ease:'sine.inOut'},at);at+=hop;tl.to(o,{t:1,duration:long,ease:'sine.inOut',onUpdate:()=>put(l,o.t)},at);at+=long});
+ return tl.to(pen,{x:700,y:120,opacity:0,duration:.5,ease:'power2.in'},at)
+  .to(pk,{clipPath:'inset(-20% 0% 0% 0%)',duration:.8,ease:'sine.inOut'},at+.1).set(pk,{clipPath:'none'},at+.95)
+  .to('#sk path:not(.gr)',{opacity:0,duration:.6},at+.35).to('#sk path:not(.gr)',{opacity:.28,duration:.3},at+1.5)
+  .to(pk,{scaleY:.88,scaleX:1.05,duration:.24,ease:'sine.inOut'},at+1.15)
+  .to(pk,{xPercent:FEET.xPercent,duration:.85,ease:'none'},at+1.4).to(pk,{scaleX:FEET.scale,scaleY:FEET.scale,duration:.85,ease:'sine.inOut'},at+1.4)
+  .to(pk,{yPercent:-130,duration:.52,ease:'sine.out'},at+1.4).to(pk,{yPercent:FEET.yPercent,duration:.33,ease:'sine.in'},at+1.92)
+  .to(pk,{scaleY:FEET.scale*.88,duration:.1,ease:'sine.out'},at+2.25).to(pk,{scaleY:FEET.scale,duration:.25,ease:'sine.out'},at+2.35)
+  .add(()=>{pk.classList.add('pk-on');big.classList.add('done')},at+2.45)};
+let show;
+if(calm){gsap.set(pk,FEET);big.classList.add('done');gsap.set(pen,{opacity:0});gsap.set('#sk path:not(.gr)',{opacity:.28});L.forEach(l=>l.p.style.strokeDasharray='none')}
+else{ready();show=make();big.addEventListener('click',()=>{if(show.isActive()||!big.classList.contains('done'))return;pk.classList.remove('pk-on');gsap.to(pk,{opacity:0,duration:.25,onComplete:()=>{ready();show.restart()}})})}
 // THE BOOKS: 16 small pages each, fetched when the book is about to be seen. The film itself is fetched only when it is tapped
 const A=JSON.parse($('#fb-d').textContent),books=$$('.book'),P=16;
 const page=(b,i)=>{i=Math.max(0,Math.min(P-1,i));if(b.i===i)return;b.i=i;b.classList.add('open');$('.bo-f',b).style.backgroundPosition=`${i/(P-1)*100}% 0`;if(!calm)$('.bo-p',b).animate({transform:['rotateX(9deg)','none']},{duration:110,easing:'ease-out'})};
@@ -27,4 +33,4 @@ const open=(i,b)=>{const a=A[i];clearInterval(b.t);$('h2',view).textContent=a.t;
  if(!calm){const r=b.getBoundingClientRect(),q=p.getBoundingClientRect();p.animate({transform:[`translate(${r.left+r.width/2-q.left-q.width/2}px,${r.top+r.height/2-q.top-q.height/2}px) scale(${r.width/q.width})`,'none']},{duration:380,easing:'cubic-bezier(.2,.9,.3,1)'})}};
 view.addEventListener('close',()=>{stop(box);document.documentElement.style.overflow=''});
 const ks=$$('[data-k]');ks.forEach(k=>k.addEventListener('click',()=>{ks.forEach(x=>x.setAttribute('aria-pressed',x===k));const L=$$('.sf-l li'),was=new Map(L.filter(l=>!l.hidden).map(l=>[l,l.getBoundingClientRect()]));L.forEach(l=>l.hidden=!!k.dataset.k&&l.dataset.kind!==k.dataset.k);if(calm)return;L.forEach(l=>{if(l.hidden)return;const r=l.getBoundingClientRect(),o=was.get(l);l.animate(o?{transform:[`translate(${o.left-r.left}px,${o.top-r.top}px)`,'none']}:{opacity:[0,1],transform:['scale(.8)','none']},{duration:420,easing:'cubic-bezier(.3,.9,.3,1)'})})}));
-arrive(tl=>{tl.from('.fb-st>.ow-fl',{yPercent:110,duration:.45,ease:'power3.out'},.4).from(big,{y:innerHeight,rotation:14,duration:.75,ease:'back.out(1.1)'},.5).from('.fb-her',{x:420,duration:.8,ease:'none',onStart:()=>$('.fb-her').classList.add('walk'),onComplete:()=>$('.fb-her').classList.remove('walk')},.6).fromTo('.ow-tx .cta',{y:40,opacity:0},{y:0,opacity:1,duration:.4,ease:'power3.out',clearProps:'transform,opacity'},.95).add(riffle,1.7)});
+arrive(tl=>{tl.from('.fb-st>.ow-fl',{yPercent:110,duration:.45,ease:'power3.out'},.4).from(big,{y:innerHeight,rotation:6,duration:.7,ease:'power3.out'},.5).from('.fb-her',{x:420,duration:.8,ease:'none',onStart:()=>$('.fb-her').classList.add('walk'),onComplete:()=>$('.fb-her').classList.remove('walk')},.6).fromTo('.ow-tx .cta',{y:40,opacity:0},{y:0,opacity:1,duration:.4,ease:'power3.out',clearProps:'transform,opacity'},.95).add(()=>show.play(),1.35)});

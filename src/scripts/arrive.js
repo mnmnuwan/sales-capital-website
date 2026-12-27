@@ -12,7 +12,7 @@ export function arrive(build){
  const go=()=>{const pill=$('.pill',h),n=name.getBoundingClientRect(),p=pill.getBoundingClientRect(),tl=gsap.timeline();h.classList.add('go');
   tl.to(name,{x:p.left+p.width/2-n.left-n.width/2,y:p.top+p.height/2-n.top-n.height/2,scale:p.width/n.width*.86,rotation:-3,duration:.5,ease:'power3.inOut'},.12).to(pill,{opacity:1,duration:.12},.52).to(name,{opacity:0,duration:.12},.54).add(()=>name.remove(),.7)
    .from($$('h1 span',h),{y:90,opacity:0,duration:.5,stagger:.09,ease:'back.out(1.5)'},.46);build(tl,h);
-  tl.from('.ow-pk',{y:-innerHeight,duration:.7,ease:'bounce.out'},1).add(()=>$('.ow-pk').classList.add('pk-on'),1.65)};
+  if(!$('.fb-big',h))tl.from('.ow-pk',{y:-innerHeight,duration:.7,ease:'bounce.out'},1).add(()=>$('.ow-pk').classList.add('pk-on'),1.65)};
  opening(gsap,go)}
 // a film opens only when it is asked for: nothing is fetched before that
 export const player=c=>{if(c.yt){const f=document.createElement('iframe');f.src=`https://www.youtube-nocookie.com/embed/${c.yt}?autoplay=1&rel=0`;f.allow='autoplay; fullscreen; encrypted-media';f.allowFullscreen=true;f.title=c.t;return f}
