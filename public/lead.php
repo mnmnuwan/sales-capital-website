@@ -69,11 +69,14 @@ if (!empty($set['service_field'])) $person['customFields'] = [['id' => $set['ser
 $id = $made['contact']['id'] ?? '';
 if ($code >= 300 || $id === '') { error_log('Website form: contact not made, answer ' . $code); finish(502, 'crm'); }
 
-// 2. the lead in the pipeline. The same person can only have one, so "already there" is fine
+// 2. the tag that marks a web lead. It goes on first, so automations that start with the new lead can already see it
+[$code] = crm('/contacts/' . rawurlencode($id) . '/tags', ['tags' => ['web lead']], $set['key']);
+if ($code >= 300) error_log('Website form: tag not added, answer ' . $code);
+
+// 3. the lead in the pipeline. The same person can only have one, so "already there" is fine
 [$code, $deal] = crm('/opportunities/', ['locationId' => $set['location'], 'pipelineId' => $set['pipeline'], 'pipelineStageId' => $set['stage'], 'contactId' => $id, 'name' => $name . ' - ' . $label, 'status' => 'open'], $set['key']);
 if ($code >= 300 && ($deal['code'] ?? '') !== 'OPPORTUNITY_NO_DUPLICATE') error_log('Website form: lead not placed in the pipeline, answer ' . $code);
 
-// 3. a tag to find website leads, and a note with exactly what they asked for
-crm('/contacts/' . rawurlencode($id) . '/tags', ['tags' => ['website lead']], $set['key']);
+// 4. a note with exactly what they asked for
 crm('/contacts/' . rawurlencode($id) . '/notes', ['body' => "Filled in the website form.\nService: " . $label . "\nPage: " . $page], $set['key']);
 finish(200);
