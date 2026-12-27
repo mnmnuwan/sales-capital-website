@@ -1,0 +1,11 @@
+---
+// The end of the landing page: the website's one form, WhatsApp and the hotline
+import {bird} from '../../characters/peacock.js';import {svg} from '../../characters/cast.js';import {TEAMS} from '../../data.js';
+import LeadForm from '../../components/LeadForm.astro';import {PHONE,TEL,wa} from '../../config.js';
+import H from '../../../content/home.json';import C from '../../../content/contact.json';
+const [a,b='',own=H.end.heading.includes('your brand')]=H.end.heading.split('your brand');
+---
+<section class="sec win" id="talk"><div class="in"><div><h2>{a}{own&&<span class="bn2">your brand</span>}{b}</h2><p class="lead">{H.end.text}</p>
+<div class="cta rc"><a class="btn rc-w" target="_blank" rel="noopener" href={wa()}>WhatsApp us</a><a class="btn alt" href={'tel:'+TEL}>Call {PHONE}</a></div>
+<div class="all lv" aria-hidden="true">{TEAMS.map(t=><div set:html={svg(t.who)}/>)}</div></div>
+<div class="fm" id="form"><div class="cw lv tail" aria-hidden="true" set:html={bird('',{live:true})}/><h3>{C.form.popup}</h3><LeadForm page/></div></div></section>

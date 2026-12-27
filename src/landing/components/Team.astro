@@ -1,0 +1,10 @@
+---
+import Lead from './Lead.astro';
+import {J,CREWS} from '../scenes/pit-data.js';import {svg} from '../../characters/cast.js';import {TEAMS} from '../../data.js';
+import TP from '../../../content/team.json';import P from '../../../content/landing-page.json';const T=P.team,low=n=>n.startsWith('SEO')?n:n[0].toLowerCase()+n.slice(1);
+---
+<section class="stage" id="team" aria-label="Our team"><div class="tt"><div class="in"><h2>{T.heading}</h2><p><span class="wd">{T.text}</span> {T.tap}</p></div></div>
+<div class="sv"><svg id="ps-s" role="group" aria-label="A pit stop seen from above. A yellow Sales Capital racing car stops, ten people from our six teams each do one job, and the car leaves."></svg></div>
+<div class="ct bar"><div class="in"><div class="cnt"><span id="ps-n">0/10</span><small>jobs done</small></div><p class="say" id="ps-m" aria-live="polite"></p><button class="btn s" id="ps-back" hidden></button></div></div></section>
+<div class="hold"><section class="sec crw inner has-ld"><Lead k="voice" title={TP.teams.heading} text={TP.teams.text} disc="#F9BC15" beans={["#C3E3F4","#F9C9BE","#fff","#E3C4E6"]}/><div class="lst"><div class="in">
+<ul class="rl" data-cards tabindex="0" aria-label="Our six teams">{TEAMS.map(t=><li style={`--c:${t.c}`}><div class="who lv" aria-hidden="true" set:html={svg(t.who)}/><div><h3>{t.role}</h3><p>{TP.teams.does[t.id]}</p><p class="ask">{T.ask}</p><div class="jobs">{CREWS[t.id].map(i=><button data-r={i} aria-label={T.ask+' '+low(J[i].n)}>{J[i].n}</button>)}</div></div></li>)}</ul></div></div></section></div>

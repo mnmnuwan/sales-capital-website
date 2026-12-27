@@ -1,0 +1,37 @@
+{
+  "google": {"title": "Sales Capital | One agency for all of it", "description": "Social media, content, websites, a call centre, activations and paid media from one team. Results in 3 months, or we work free until we get there."},
+  "header": {"label": "Full stack digital agency", "text": "Results in 3 months, or we work free until we get there.", "button": "Talk to us"},
+  "street": {
+    "heading": "Switch on your brand", "text": "Each service lights up one part of the street. They all run from one place.", "ask": "Put your brand on the street", "listHeading": "What’s behind each switch", "listText": "Start with one or two. Each new service makes the others work harder.",
+    "dark": {"title": "The street is dark.", "text": "Your brand is here, but nobody can see it."}, "lit": {"title": "Now the whole street can see your brand.", "text": "Six services, all from Sales Capital."},
+    "services": {
+      "social": {"on": "People are talking about you.", "off": "The phones go dark and people stop talking about you.", "photo": "/src/assets/work/zara-heart.webp", "client": "Zara"},
+      "content": {"on": "Your sign is up and your film is on the big screen.", "off": "The sign and the screen go blank, so nobody knows whose shop this is.", "photo": "/src/assets/work/rancrisp-devilled.webp", "client": "Rancrisp"},
+      "web": {"on": "The doors open, and people searching for you can find you.", "off": "The ads still work, but people arrive at a closed door.", "photo": "/src/assets/web/avatr-home.webp", "client": "AVATR"},
+      "calls": {"on": "Every enquiry gets an answer.", "off": "The phones ring and nobody picks up.", "photo": "/src/assets/calls/win-back.webp", "client": "Our own call centre"},
+      "events": {"on": "People try your product, and the crowd comes to you.", "off": "The tent and the stage close, so nobody gets to try your product.", "photo": "/src/assets/work/bing-where.webp", "client": "Bing Chun"},
+      "ads": {"on": "New customers see you across the city.", "off": "The billboard is blank, so new customers don’t know you’re here.", "photo": "/src/assets/content/monroe-hoarding.webp", "client": "Monroe"}
+    }
+  },
+  "team": {"heading": "Your marketing needs a pit crew", "text": "You drive. Six teams get your campaign ready at the same time.", "tap": "Tap anyone to see what happens when they’re missing.", "ask": "See the pit stop without:"},
+  "guarantee": {"text": "We agree the result with you before we set off. Then we stay on the road until you arrive.", "stepsHeading": "How our promise works"},
+  "back": {
+    "heading": "You get back far more than you bring", "text": "You come to us with one thing. This is what we turn it into.",
+    "rows": [
+      {"give": "One brief", "how": "You explain it once.", "get": "Six teams on it", "text": "Your account manager brings in whoever the job needs."},
+      {"give": "One shoot", "how": "You give us a day.", "get": "Content for every screen", "text": "Reels, posts, ads and website photos."},
+      {"give": "One goal", "how": "You tell us where to go.", "get": "A team that stays until you’re there", "text": "We keep moving the effort to whatever is bringing you customers."}
+    ],
+    "photos": ["/src/assets/work/rancrisp-choice.webp", "/src/assets/work/rancrisp-crunch.webp", "/src/assets/work/rancrisp-pick.webp", "/src/assets/work/rancrisp-chips.webp"]
+  },
+  "score": {
+    "heading": "Here’s the score so far", "text": "Every shot is something our work brought in for a client. The bigger the score, the fuller the stand.", "button": "Put your brand on the board", "sample": true,
+    "numbers": {"reached": 14, "leads": 65000, "orders": 48000, "back": 4.8, "sales": 120}
+  },
+  "clients": {
+    "heading": "Three clients, three scores",
+    "berry": {"name": "Berry Much", "job": "Online shop", "number": "Rs 700,000+", "text": "in online conversion value every month, at more than five rupees back for each rupee of ad spend."},
+    "safety": {"name": "SafetyKleen, Europe", "job": "Google Search ads", "number": "57%+", "text": "more leads and conversions."},
+    "kotte": {"name": "Residencies Kotte, by ICC", "job": "Meta, Google and YouTube", "number": "60%", "text": "of 232 apartments sold in 18 months."}
+  }
+}

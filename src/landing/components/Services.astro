@@ -1,0 +1,11 @@
+---
+import Lead from './Lead.astro';import Pic from '../../components/Pic.astro';
+import {S} from '../scenes/street-art.js';
+import W from '../../../content/services.json';import P from '../../../content/landing-page.json';const T=P.street;
+---
+<section class="stage" id="services" aria-label="Our services"><div class="tt"><div class="in"><h2>{T.heading}</h2><div class="nb"><p>{T.text}</p><label><span>{T.ask}</span><input id="st-b" maxlength="22" autocomplete="organization" placeholder="Type your brand name"></label></div></div></div>
+<div class="sv" id="street"><svg id="st-s" role="img" aria-label="A Colombo street at night. The shop, billboard, big screen, stage, promotion tent, street signs and office light up as each service switches on, and people gather at the shop."></svg></div>
+<div class="ct"><div class="pan"><div class="sw" id="st-w" role="group" aria-label="Services">{S.map(s=><button role="switch" aria-checked="false" data-k={s.k}><i></i><span>{s.n}</span></button>)}</div>
+<div class="row"><b class="nn" id="st-n">0/{S.length}</b><p class="say" id="st-m" aria-live="polite"></p><button class="btn s" id="st-back" hidden></button></div></div></div></section>
+<div class="hold"><section class="sec ls inner has-ld"><Lead k="loud" title={T.listHeading} text={T.listText} disc="#F9C9BE" beans={["#F9BC15","#fff","#C3E3F4","#F9BC15"]}/><div class="lst"><div class="in">
+<ul data-cards tabindex="0" aria-label="Services">{S.map(s=>{const w=W[s.k],t=T.services[s.k];return <li><figure><Pic src={t.photo} w={[480,900]} s="(max-width:899px) 80vw, 420px"/><figcaption>{t.client}</figcaption></figure><div><h3>{w.name}</h3><p>{w.text}</p><button class="lk" data-o={s.k}>See the street without it</button></div></li>})}</ul></div></div></section></div>

@@ -1,0 +1,18 @@
+---
+import Lead from './Lead.astro';
+import H from '../../../content/home.json';import P from '../../../content/landing-page.json';const T=P.score,Q=P.clients;
+import {R,SAMPLE,full} from '../scenes/score-data.js';
+const sold=Math.round(232*.6);
+---
+<section class="stage" id="results" aria-label="Our results"><div class="tt"><div class="in"><h2>{T.heading}</h2><p>{T.text}</p></div></div>
+<div class="sv"><svg id="sc-s" role="img" aria-label="A cricket ground at dusk. A batter in Sales Capital yellow plays five shots. Each one adds a result to the scoreboard and more people to the stands."></svg></div>
+<div class="ct bar"><div class="in"><p class="say" id="sc-m"></p>{SAMPLE&&<span class="smp">Sample numbers, not real results</span>}<a class="btn s" href="#form" data-lead="">{T.button}</a></div></div></section>
+<ul class="vh">{R.map(r=><li>{SAMPLE?'Sample number: ':''}{full(r)} {r.what}</li>)}</ul>
+<div class="hold"><section class="sec card inner has-ld"><Lead k="numbers" title={Q.heading} disc="#E3C4E6" beans={["#F9BC15","#fff","#C3E3F4","#F9BC15"]}/><div class="lst"><div class="in">
+<ul class="sc" data-cards tabindex="0" aria-label="Client results"><li><div><h3>{Q.berry.name}</h3><p>{Q.berry.job}</p></div><div><b>{Q.berry.number}</b><p>{Q.berry.text}</p></div>
+<svg viewBox="0 0 300 96" role="img" aria-label="One rupee of ad spend brings more than five rupees back"><g font-family="Gemunu Libre,Arial Narrow,sans-serif" font-weight="700" font-size="24" text-anchor="middle"><circle cx="30" cy="48" r="26" fill="#fff"/><text x="30" y="56" fill="#1B1F3B">Rs</text><path d="M68 48H96M86 38l11 10-11 10" fill="none" stroke="#fff" stroke-width="5"/>{[0,1,2,3,4].map(i=><g transform={`translate(${134+i*34} 48)`}><circle r="26" fill="#F9BC15" stroke="#2A3990" stroke-width="3"/><text y="8" fill="#1B1F3B">Rs</text></g>)}</g></svg></li>
+<li><div><h3>{Q.safety.name}</h3><p>{Q.safety.job}</p></div><div><b>{Q.safety.number}</b><p>{Q.safety.text}</p></div>
+<svg viewBox="0 0 300 96" role="img" aria-label="Leads and conversions before and after: up by more than 57 percent"><rect y="12" width={(300/1.57).toFixed(0)} height="30" fill="#fff"/><rect y="54" width="300" height="30" fill="#F9BC15"/><g font-family="Figtree,Arial,sans-serif" font-weight="600" font-size="16" fill="#1B1F3B"><text x="12" y="33">Before</text><text x="12" y="75">With our campaign</text></g></svg></li>
+<li><div><h3>{Q.kotte.name}</h3><p>{Q.kotte.job}</p></div><div><b>{Q.kotte.number}</b><p>{Q.kotte.text}</p></div>
+<svg viewBox="0 0 300 96" role="img" aria-label={`232 windows, one for each apartment. ${sold} are lit, one for each apartment sold.`}>{Array.from({length:232},(_,i)=>{const c=Math.floor(i/8),r=7-i%8;return <rect x={(c*10.35).toFixed(1)} y={r*12} width="7.5" height="9" fill={i<sold?'#F9BC15':'#A04CA2'}/>})}</svg></li></ul>
+<div class="qs" data-cards tabindex="0" role="group" aria-label="What clients say">{H.brands.quotes.map(q=><blockquote>“{q.words}”<cite><b>{q.name}</b>{q.job}</cite></blockquote>)}</div></div></div></section></div>

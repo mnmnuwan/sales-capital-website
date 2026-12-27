@@ -10,6 +10,7 @@ const PAGES=[
 {src:'services/call-centre-crm/index.html',file:'Home page/share/site/calls.html',path:'/services/call-centre-crm/',one:'calls.html',site:true},
 {src:'services/activations/index.html',file:'Home page/share/site/events.html',path:'/services/activations/',one:'events.html',site:true},
 {src:'services/paid-media/index.html',file:'Home page/share/site/ads.html',path:'/services/paid-media/',one:'ads.html',site:true},
+{src:'landing-page/index.html',file:'Home page/share/site/landing.html',path:'/landing-page/',one:'landing.html',site:true},
 {src:'talk-to-us/index.html',file:'Home page/share/site/talk.html',path:'/talk-to-us/',one:'talk.html',site:true},
 ...[['privacy-policy','privacy'],['terms-and-conditions','terms'],['cookie-policy','cookies']].map(([d,n])=>({src:`${d}/index.html`,file:'Home page/share/site/'+n+'.html',path:`/${d}/`,one:n+'.html',site:true})),
 {src:'team/index.html',file:'Home page/share/site/team.html',path:'/team/',one:'team.html',site:true},

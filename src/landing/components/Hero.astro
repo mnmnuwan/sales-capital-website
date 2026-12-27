@@ -1,0 +1,27 @@
+---
+import {put} from '../../characters/cast.js';
+import {bird} from '../../characters/peacock.js';
+import {wa} from '../../config.js';import {pic} from '../../pictures.js';import H from '../../../content/home.json';import P from '../../../content/landing-page.json';const T=P.header;
+import {A,B} from '../scenes/street-art.js';
+// the client logos of the home page, the best known first
+const BEST=['Unilever','Nestlé','Fonterra','Maliban','Hemas','Atlas','HSBC','Pizza Hut','Taco Bell','Arpico Supercentre','Asian Paints','Rancrisp'],N=BEST.map(n=>H.brands.logos.find(l=>l.name===n)).filter(Boolean);
+// The five pieces of the logo in their real places, clockwise from the left: angle, colour, text colour, two lines
+const R=[[-94,'#F9BC15','#1B1F3B','Call centre','and CRM'],[-29,'#C9301F','#fff','Social media','and content'],[34,'#2A3990','#fff','Web','development'],[140,'#8E278F','#fff','Paid','media'],[-157,'#1F7F3A','#fff','Activations','and promotions']];
+const at=(r,a)=>`${(r*Math.sin(a*Math.PI/180)).toFixed(1)} ${(-r*Math.cos(a*Math.PI/180)).toFixed(1)}`;
+const arc=(r,a,h,flip)=>flip?`M${at(r,a+h)}A${r} ${r} 0 0 0 ${at(r,a-h)}`:`M${at(r,a-h)}A${r} ${r} 0 0 1 ${at(r,a+h)}`;
+// the crew walks round the ring like a small planet
+const W=[['loud',22,118],['voice',82,116],['eye',142,116],['numbers',202,116],['social',262,116],['guide',322,118]];
+const stars=[[-96,-88],[-62,-122],[-118,-40],[104,-72],[74,-116],[122,-22],[-128,6],[24,-138]];
+---
+<section class="hero" id="top">
+<div class="in tp"><div class="tx"><span class="pill">{T.label}</span><h1><span>One agency</span> <span>for all of it.</span> <span class="l3">Results <i class="strut" aria-hidden="true"><b class="lv" set:html={bird("",{live:true})}/></i>guaranteed.</span></h1><p>{T.text}</p>
+<div class="cta"><a class="btn" href="#form" data-lead="">{T.button}</a><a class="btn rc-w" target="_blank" rel="noopener" href={wa()}>WhatsApp us</a></div></div>
+<div class="rb"><div class="sq" id="ring"><svg viewBox="-300 -300 600 600" role="img" aria-label="The Sales Capital logo ring, made of our six services: social media, content, web development, call centre and CRM, activations and promotions, and paid media. A shop with your brand on the sign is in the middle.">
+<defs><clipPath id="wn"><circle r="151"/></clipPath></defs>
+<circle class="air" r="418" fill="#FFF3CC"/><g class="orb lv" aria-hidden="true">{W.map(([k,a,h])=><g transform={`rotate(${a}) translate(0 -294)`}><g class="wk walk" set:html={put(k,h)}/></g>)}</g><circle class="dsc" r="296" fill="#fff"/><circle r="152" fill="#161A40"/>
+<g class="shp" clip-path="url(#wn)">{stars.map(([x,y])=><circle cx={x} cy={y} r="1.6" fill="#fff"/>)}<path d="M-160 92H160V160H-160z" fill="#4A4F8C"/><g transform="translate(0 94) scale(.6)" set:html={B.shop+A.web.a(q=>q)+A.brand.a(q=>q).replace(/<text[^>]*>.*?<\/text>/g,'')+A.web.l+A.brand.l}/><circle class="off" r="153" fill="#161A40"/><text class="lb" y="-104">Add your brand</text></g>
+{R.map(([a,c,t,l1,l2],i)=>{const fl=Math.abs(a)>100;return <g class="pc" data-a={a}><path d={arc(224,a,16.5,false)} fill="none" stroke={c} stroke-width="104" stroke-linecap="round"/><path id={`t${i}a`} d={arc(fl?218:228,a,40,fl)} fill="none"/><path id={`t${i}b`} d={arc(fl?248:198,a,44,fl)} fill="none"/><text fill={t}><textPath href={`#t${i}a`} startOffset="50%">{l1}</textPath></text><text fill={t}><textPath href={`#t${i}b`} startOffset="50%">{l2}</textPath></text></g>})}
+</svg><div class="sg"><input id="h-b" maxlength="22" autocomplete="organization" aria-label="Your brand name" placeholder="Your brand" enterkeyhint="go"></div></div></div></div>
+<div class="br"><div class="in"><p>{H.brands.label}</p><ul>{N.map(({name,logo})=>{const m=pic(logo);return <li><img src={m.src} width={m.width} height={m.height} alt={name}></li>})}</ul></div></div>
+</section>
+<script is:inline>/* hide the ring until it can assemble; shown anyway after 3s if the script is slow */if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&scrollY<80){document.documentElement.classList.add('pre');setTimeout(function(){document.documentElement.classList.remove('pre')},3000)}</script>

@@ -1,0 +1,14 @@
+---
+import Lead from './Lead.astro';
+import {C,person,UP,FO,SK,TUK} from '../scenes/ride-art.js';
+import {put} from '../../characters/cast.js';import Pic from '../../components/Pic.astro';import {TEAMS} from '../../data.js';
+import H from '../../../content/home.json';import P from '../../../content/landing-page.json';const G=H.guarantee,T=P.guarantee,B=P.back;
+// the drawings beside the first and the last row; the second row shows real work
+const ART=[['0 0 390 126',TEAMS.map((t,i)=>`<g transform="translate(${36+i*64} 124)">${put(t.who,120)}</g>`).join('')],null,
+['-190 -270 760 276',TUK.replace(/id="rd-rf"/,'').replace('Month 1','On the way')+[250,310,370,430,490].map((x,i)=>`<g transform="translate(${x} 0) scale(1.300)">${person({...FO[i+1],sk:SK[i%4],arm:UP})}</g>`).join('')]];
+---
+<section class="stage" id="guarantee" aria-label="Our guarantee"><div class="tt"><div class="in"><h2>{G.heading}</h2><p>{T.text}</p></div></div>
+<div class="sv"><svg id="rd-s" role="img" aria-label="A Sales Capital three-wheeler drives a client along a Sri Lankan road for three months, and more and more customers follow. If it hasn’t arrived after month 3, the meter changes to Free and it keeps driving until it reaches the result."></svg></div>
+<div class="ct bar"><div class="in"><div class="lcd" id="rd-l"><span>Meter</span><b id="rd-m">Month 1</b></div><div><p class="say" id="rd-t"></p><div class="pg"><span>Your result</span><div><i id="rd-p"></i></div></div></div><div class="ch" role="group" aria-label="What happens after 3 months"><span>After 3 months:</span><button id="rd-a">We’ve arrived</button><button id="rd-b">Not there yet</button></div></div></div></section>
+<div class="hold"><div class="inner"><section class="sec how has-ld"><Lead k="guide" title={T.stepsHeading} flip={false} disc="#F9BC15" beans={["#1F7F3A","#fff","#C9301F","#8E278F"]}/><div class="lst"><div class="in"><ol>{G.steps.map(s=><li><h3>{s.title}</h3><p>{s.words}</p></li>)}</ol><p class="nt">{G.note}</p></div></div></section>
+<section class="sec has-ld bk"><Lead k="eye" title={B.heading} text={B.text} disc="#C3E3F4" beans={["#F9BC15","#fff","#F9C9BE","#F9BC15"]}/><div class="lst"><div class="in"><div class="bg" data-cards tabindex="0" role="group" aria-label="What you get back">{B.rows.map((r,i)=><div><div class="a"><h3>{r.give}</h3>{r.how}</div><div><h3>{r.get}</h3><p>{r.text}</p></div>{ART[i]?<svg viewBox={ART[i][0]} aria-hidden="true" set:html={ART[i][1]}/>:<div class="shots">{B.photos.map(p=><Pic src={p} w={[240,480]} s="150px"/>)}</div>}</div>)}</div></div></div></section></div></div>

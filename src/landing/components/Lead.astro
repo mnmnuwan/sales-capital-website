@@ -1,0 +1,9 @@
+---
+// The coloured opening of a section: one brand colour, one character, and pieces of the logo ring behind them.
+import {svg} from '../../characters/cast.js';
+const {k,title,text='',flip=true,disc,beans}=Astro.props;
+const at=(a,r=224)=>`${(r*Math.sin(a*Math.PI/180)).toFixed(1)} ${(-r*Math.cos(a*Math.PI/180)).toFixed(1)}`;
+---
+<div class="ld"><div class="in"><div class="lt-t"><h2>{title}</h2>{text&&<p class="lead">{text}</p>}</div>
+<div class="lc" aria-hidden="true"><svg class="lr" viewBox="-300 -300 600 300"><circle r="158" fill={disc}/><g class="lb-r">{beans.map((c,i)=><path d={`M${at(-73+i*49)}A224 224 0 0 1 ${at(-45+i*49)}`} fill="none" stroke={c} stroke-width="84" stroke-linecap="round"/>)}</g></svg>
+<div class="lw" set:html={svg(k,flip?'c-flip':'')}/></div></div></div>

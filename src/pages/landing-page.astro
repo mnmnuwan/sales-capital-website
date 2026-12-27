@@ -1,0 +1,17 @@
+---
+// THE LANDING PAGE FOR ADS, at /landing-page/. It is hidden on purpose: no page, menu or footer links to it, and it always asks Google
+// not to list it (the robots line below stays, also after launch). Words, photos and numbers: content/landing-page.json. How it works: src/landing/README.md
+import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
+import '../characters/cast.css';import '../landing/land.css';
+import logo from '../assets/logo.png';import {PHONE,TEL,ADDRESS} from '../config.js';
+import P from '../../content/landing-page.json';import L from '../../content/legal.json';
+import Hero from '../landing/components/Hero.astro';import Services from '../landing/components/Services.astro';import Team from '../landing/components/Team.astro';import Guarantee from '../landing/components/Guarantee.astro';import Results from '../landing/components/Results.astro';import Talk from '../landing/components/Talk.astro';
+const {title:t,description:d}=P.google;
+---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{t}</title><meta name="description" content={d}><meta property="og:title" content={t}><meta property="og:description" content={d}><meta name="theme-color" content="#F9BC15"><link rel="icon" href="/favicon.svg" type="image/svg+xml"></head>
+<body><a class="skip" href="#main">Skip to the page</a>
+<header class="hd"><div class="in"><a class="lg" href="#top" aria-label="Sales Capital, back to top"><img src={logo.src} width="440" height="131" alt="Sales Capital"></a><a class="tel" href={'tel:'+TEL}>{PHONE}</a><a class="btn s" href="#form" data-lead="">{P.header.button}</a></div></header>
+<div id="smooth-wrapper"><div id="smooth-content"><main id="main"><Hero/><Services/><Team/><Guarantee/><Results/><Talk/></main>
+<footer class="ft"><div class="in"><span>© {new Date().getFullYear()} Sales Capital</span><span>{ADDRESS}</span><nav aria-label="Legal">{L.pages.map(p=><a target="_blank" href={`/${p.link}/`}>{p.name}</a>)}</nav></div></footer></div></div>
+<script>import '../landing/scripts/main.js';</script></body></html>
