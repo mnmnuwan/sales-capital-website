@@ -21,7 +21,7 @@ fs.rmSync('share/site',{recursive:true,force:true});
 const NAMES=fs.existsSync('share/names.json')?JSON.parse(fs.readFileSync('share/names.json','utf8')):{};process.on('exit',()=>fs.writeFileSync('share/names.json',JSON.stringify(NAMES)));
 const F=JSON.parse(fs.readFileSync('content/home.json','utf8')).intro.film,FN=path.basename(F);// the intro film
 const enc=s=>s.replaceAll(' ','%20');
-for(const p of PAGES){let h=fs.readFileSync('dist/'+p.src,'utf8').replaceAll('data-to="/lead.php"','data-to=""').replace(/,\s*url\([^)]*\.woff\)\s*format\(["']woff["']\)/g,'').replace(/<link rel="preload" href="[^"]+" as="font"[^>]*>/g,'');
+for(const p of PAGES){let h=fs.readFileSync('dist/'+p.src,'utf8').replaceAll('data-to="/lead.php"','data-to=""').replace(/,\s*url\([^)]*\.woff\)\s*format\(["']woff["']\)/g,'').replace(/<link rel="modulepreload"[^>]*>/g,'').replace(/<link rel="preload" href="[^"]+" as="font"[^>]*>/g,'');
  for(const [tag,f] of [...h.matchAll(/<script type="module" src="([^"]+)"><\/script>/g)]){const b=await rolldown({input:'dist'+f});const code=(await b.generate({format:'iife',minify:true})).output[0].code;h=h.replace(tag,'').replace('</body>',()=>'<script>'+code.replace(/<\/script/g,'<\\/script')+'</script></body>')}
  h=h.replace(/<link rel="stylesheet" href="([^"]+)">/g,(m,f)=>'<style>'+fs.readFileSync('dist'+f,'utf8').replace(/,\s*url\([^)]*\.woff\)\s*format\(["']woff["']\)/g,'')+'</style>');
  const pics=/\/(?:_astro\/[\w.@-]+|favicon)\.(?:webp|png|jpe?g|gif|svg|woff2|woff)/g,raw=h;h=h.replace(pics,uri);

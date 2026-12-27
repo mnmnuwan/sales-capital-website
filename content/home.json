@@ -1,7 +1,7 @@
 {
   "google": {
-    "title": "Sales Capital | Full stack digital agency in Colombo",
-    "description": "Social media, content, websites, a call centre, activations and paid media from one team. Results in 3 months, or we work free until we get there."
+    "title": "Digital marketing agency in Sri Lanka | Sales Capital",
+    "description": "Social media, content, web development, a call centre, activations and paid media from one team in Colombo. Results in 3 months, or we work free until we get there."
   },
   "intro": {
     "film": "/intro.mp4",
@@ -314,6 +314,27 @@
         "picture": "/src/assets/work/rancrisp-crunch.webp",
         "client": "Rancrisp",
         "about": "Cashew range"
+      }
+    ]
+  },
+  "answers": {
+    "heading": "A digital marketing agency in Sri Lanka that does it all",
+    "list": [
+      {
+        "question": "What does Sales Capital do?",
+        "answer": "We are a full stack digital marketing agency in Colombo. One team looks after social media, content, web development, a call centre with a CRM, brand activations and paid media."
+      },
+      {
+        "question": "Do I have to take all six services?",
+        "answer": "No. Start with the one you need now and add another when you’re ready. The teams already work together, so nothing has to be explained twice."
+      },
+      {
+        "question": "How soon will I see results?",
+        "answer": "We agree the number with you first, and the 3 months start the day your campaign goes live. If we miss it, our work is free from that day until we get there. You keep covering the ad budget."
+      },
+      {
+        "question": "Which languages do you work in?",
+        "answer": "English, Sinhala and Tamil, in our posts and on our calls."
       }
     ]
   },

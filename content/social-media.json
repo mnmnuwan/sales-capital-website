@@ -1,7 +1,7 @@
 {
   "google": {
-    "title": "Social media management in Sri Lanka | Sales Capital",
-    "description": "We plan it, make it, post it and answer the comments. See everything that goes into looking after a page, and the brands we do it for."
+    "title": "Social media management agency in Sri Lanka | Sales Capital",
+    "description": "A social media agency in Colombo that plans, designs, posts and answers the comments. See everything that goes into looking after a page, and the brands we do it for."
   },
   "header": {
     "line1": "Your page,",
@@ -893,6 +893,27 @@
       }
     ],
     "answer": "It’s all live, paid for and looked after. Here’s how it did."
+  },
+  "answers": {
+    "heading": "Before you pick a social media agency",
+    "list": [
+      {
+        "question": "What does social media management include?",
+        "answer": "A monthly plan, post design, reels, captions, posting, comments and messages, boosting, influencers, contests and a report at the end of the month."
+      },
+      {
+        "question": "Do I see the posts before they go up?",
+        "answer": "Yes. Every post is agreed with you before the month starts."
+      },
+      {
+        "question": "Which languages do you write in?",
+        "answer": "Sinhala, Tamil and English. We pick the one your customers use."
+      },
+      {
+        "question": "Who do I talk to?",
+        "answer": "One account manager who knows your brand. You call one person, and the whole team moves."
+      }
+    ]
   },
   "end": {
     "photo": "/src/assets/photos/end-bus.webp",

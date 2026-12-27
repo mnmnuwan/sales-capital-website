@@ -1,89 +1,244 @@
 {
- "header": {"line1": "Put money", "line2": "where it", "line3": "grows.", "says": "That one sells. More there!"},
- "what": {
-  "photo": "/src/assets/photos/fort.webp",
-  "heading": "What are paid ads?",
-  "text": "You pay Facebook, Google or TikTok to show your brand to people you choose. Without that, a post mostly reaches people who already know you.",
-  "off": "Just a post",
-  "on": "A paid ad",
-  "offLine": "A few of your followers see it.",
-  "onLine": "The people you chose see it, all over town.",
-  "note": "An illustration. Every light is a person.",
-  "values": [
-   {"name": "New people meet you", "text": "Your brand reaches people who would never have found your page by themselves."},
-   {"name": "You choose who", "text": "By place, age, interest, or what they just searched for. You don’t pay to talk to everybody."},
-   {"name": "You see what it did", "text": "Every ad shows its calls, leads and sales. We keep the good ones and stop the rest."}
-  ]
- },
- "meta": {
-  "photo": "/src/assets/photos/zara.webp",
-  "name": "Meta ads",
-  "heading": "Meta ads find people who’ll like you",
-  "text": "Facebook and Instagram learn what people care about. So a new mother and a car owner open the same app and see different ads. Choose a person.",
-  "people": [
-   {"who": "A new mother in Kandy", "why": ["Lives in Kandy", "Follows baby pages"], "brand": "Rebecaa Lee", "picture": "/src/assets/posts/rebecaa-lee-soft-as-a-giggle.webp", "button": "Shop now"},
-   {"who": "A student, up late", "why": ["Aged 18 to 24", "Likes coffee"], "brand": "Zara", "picture": "/src/assets/posts/zara-late-night-study-cup.webp", "button": "Find a shop"},
-   {"who": "A couple looking for a home", "why": ["Lives in Colombo", "Looked at apartments"], "brand": "The Residencies", "picture": "/src/assets/posts/the-residencies-life-from-the-balcony.webp", "button": "Book a visit"},
-   {"who": "A driver in Melbourne", "why": ["Lives in Australia", "Reads about cars"], "brand": "Monroe", "picture": "/src/assets/posts/monroe-tough-roads-tougher-shocks.webp", "button": "Learn more"}
-  ],
-  "note": "The posts are real work we made. The people are examples.",
-  "valueHeading": "What we do for your brand",
-  "values": [
-   {"name": "Find your people", "text": "We start with your best customers, then look for more people like them."},
-   {"name": "Make the ads here", "text": "Photos, reels and words come from our own team, so there’s always a fresh ad ready."},
-   {"name": "Test, then spend", "text": "Several ads start small. The budget moves to the one that sells."},
-   {"name": "Bring them back", "text": "People who looked and left see you again, and every enquiry goes into your CRM."}
-  ]
- },
- "google": {
-  "photo": "/src/assets/photos/harrow.webp",
-  "name": "Google ads",
-  "heading": "Google ads put you first when they search",
-  "text": "These people already want something. They type it in and call one of the first names they see. Put your brand in and look.",
-  "label": "Your brand",
-  "placeholder": "Your brand",
-  "searches": [
-   {"search": "fresh fruit delivery near me", "line": "Order now, eat it tonight", "other": "Fruit shop"},
-   {"search": "sofa shop in colombo", "line": "See it, sit on it, take it home", "other": "Furniture shop"},
-   {"search": "ac repair today", "line": "We can come this afternoon", "other": "Repair service"}
-  ],
-  "off": "Without ads",
-  "on": "With Google ads",
-  "note": "A sample search page. The real place depends on the search and how good the ad is.",
-  "valueHeading": "How we help people find you",
-  "values": [
-   {"name": "The right words", "text": "We choose the words buyers type, and block the ones that waste your money."},
-   {"name": "An ad that answers", "text": "Each kind of search gets its own ad, about the thing they asked for."},
-   {"name": "A page that sells", "text": "The click lands on a page made for it. Our web team builds it."},
-   {"name": "Found without ads too", "text": "Ads bring customers now. Our SEO work helps you climb the free results over time."}
-  ],
-  "placesHeading": "Google is more than search",
-  "tube": {"name": "On YouTube", "text": "Your film plays before the video they came to watch.", "video": "/src/assets/videos/residencies-more-time.mp4", "from": 16.2},
-  "display": {"name": "On other websites", "text": "Your banner sits next to the news, the recipe or the cricket score.", "picture": "/src/assets/content/banner-rectangle.webp"}
- },
- "tiktok": {
-  "name": "TikTok ads",
-  "heading": "TikTok ads get three seconds",
-  "text": "TikTok shows people videos from brands they’ve never heard of. That’s your chance. But if the start is dull, a thumb sends it away.",
-  "ask": "Stay or swipe?",
-  "videos": [
-   {"title": "Make them curious", "brand": "Bing Chun", "text": "A man in the street holds up a sign. You have to know what’s bubbling.", "video": "/src/assets/videos/bingchun-placards.mp4", "from": 7},
-   {"title": "Show it working", "brand": "Fireworks", "text": "No introduction. The can is already opening.", "video": "/src/assets/videos/fireworks-can-opener.mp4", "from": 1.4},
-   {"title": "Put a person in it", "brand": "Calista", "text": "A real face in the shop, talking the way friends talk.", "video": "/src/assets/videos/calista-shop-floor.mp4", "from": 3},
-   {"title": "Teach them something", "brand": "Harrow House", "text": "An iced tea they can make tonight. The brand is in the glass.", "video": "/src/assets/videos/harrow-detox-tea.mp4", "from": 35}
-  ],
-  "note": "Real videos we made, a few silent seconds of each.",
-  "valueHeading": "How we make it work for you",
-  "values": [
-   {"name": "Filmed for TikTok", "text": "Our own crew shoots it upright, with people, so it doesn’t feel like an ad."},
-   {"name": "Creators people trust", "text": "We find local creators who suit you, and run their videos as your ads."},
-   {"name": "Many ways to start", "text": "We try different first seconds, and put the budget behind the one people keep watching."},
-   {"name": "From watching to buying", "text": "One tap opens your form, your WhatsApp or your shop."}
-  ]
- },
- "end": {"photo": "/src/assets/photos/end-sign.webp", "heading": "Need something to advertise?"},
- "seo": {
-  "title": "Meta, Google and TikTok ads in Sri Lanka | Sales Capital",
-  "description": "What paid ads are and how they grow your brand. Our Colombo team plans, makes and runs your Meta, Google and TikTok ads, and moves the budget to what sells."
- }
+  "header": {
+    "line1": "Put money",
+    "line2": "where it",
+    "line3": "grows.",
+    "says": "That one sells. More there!"
+  },
+  "what": {
+    "photo": "/src/assets/photos/fort.webp",
+    "heading": "What are paid ads?",
+    "text": "You pay Facebook, Google or TikTok to show your brand to people you choose. Without that, a post mostly reaches people who already know you.",
+    "off": "Just a post",
+    "on": "A paid ad",
+    "offLine": "A few of your followers see it.",
+    "onLine": "The people you chose see it, all over town.",
+    "note": "An illustration. Every light is a person.",
+    "values": [
+      {
+        "name": "New people meet you",
+        "text": "Your brand reaches people who would never have found your page by themselves."
+      },
+      {
+        "name": "You choose who",
+        "text": "By place, age, interest, or what they just searched for. You don’t pay to talk to everybody."
+      },
+      {
+        "name": "You see what it did",
+        "text": "Every ad shows its calls, leads and sales. We keep the good ones and stop the rest."
+      }
+    ]
+  },
+  "meta": {
+    "photo": "/src/assets/photos/zara.webp",
+    "name": "Meta ads",
+    "heading": "Meta ads find people who’ll like you",
+    "text": "Facebook and Instagram learn what people care about. So a new mother and a car owner open the same app and see different ads. Choose a person.",
+    "people": [
+      {
+        "who": "A new mother in Kandy",
+        "why": [
+          "Lives in Kandy",
+          "Follows baby pages"
+        ],
+        "brand": "Rebecaa Lee",
+        "picture": "/src/assets/posts/rebecaa-lee-soft-as-a-giggle.webp",
+        "button": "Shop now"
+      },
+      {
+        "who": "A student, up late",
+        "why": [
+          "Aged 18 to 24",
+          "Likes coffee"
+        ],
+        "brand": "Zara",
+        "picture": "/src/assets/posts/zara-late-night-study-cup.webp",
+        "button": "Find a shop"
+      },
+      {
+        "who": "A couple looking for a home",
+        "why": [
+          "Lives in Colombo",
+          "Looked at apartments"
+        ],
+        "brand": "The Residencies",
+        "picture": "/src/assets/posts/the-residencies-life-from-the-balcony.webp",
+        "button": "Book a visit"
+      },
+      {
+        "who": "A driver in Melbourne",
+        "why": [
+          "Lives in Australia",
+          "Reads about cars"
+        ],
+        "brand": "Monroe",
+        "picture": "/src/assets/posts/monroe-tough-roads-tougher-shocks.webp",
+        "button": "Learn more"
+      }
+    ],
+    "note": "The posts are real work we made. The people are examples.",
+    "valueHeading": "What we do for your brand",
+    "values": [
+      {
+        "name": "Find your people",
+        "text": "We start with your best customers, then look for more people like them."
+      },
+      {
+        "name": "Make the ads here",
+        "text": "Photos, reels and words come from our own team, so there’s always a fresh ad ready."
+      },
+      {
+        "name": "Test, then spend",
+        "text": "Several ads start small. The budget moves to the one that sells."
+      },
+      {
+        "name": "Bring them back",
+        "text": "People who looked and left see you again, and every enquiry goes into your CRM."
+      }
+    ]
+  },
+  "google": {
+    "photo": "/src/assets/photos/harrow.webp",
+    "name": "Google ads",
+    "heading": "Google ads put you first when they search",
+    "text": "These people already want something. They type it in and call one of the first names they see. Put your brand in and look.",
+    "label": "Your brand",
+    "placeholder": "Your brand",
+    "searches": [
+      {
+        "search": "fresh fruit delivery near me",
+        "line": "Order now, eat it tonight",
+        "other": "Fruit shop"
+      },
+      {
+        "search": "sofa shop in colombo",
+        "line": "See it, sit on it, take it home",
+        "other": "Furniture shop"
+      },
+      {
+        "search": "ac repair today",
+        "line": "We can come this afternoon",
+        "other": "Repair service"
+      }
+    ],
+    "off": "Without ads",
+    "on": "With Google ads",
+    "note": "A sample search page. The real place depends on the search and how good the ad is.",
+    "valueHeading": "How we help people find you",
+    "values": [
+      {
+        "name": "The right words",
+        "text": "We choose the words buyers type, and block the ones that waste your money."
+      },
+      {
+        "name": "An ad that answers",
+        "text": "Each kind of search gets its own ad, about the thing they asked for."
+      },
+      {
+        "name": "A page that sells",
+        "text": "The click lands on a page made for it. Our web team builds it."
+      },
+      {
+        "name": "Found without ads too",
+        "text": "Ads bring customers now. Our SEO work helps you climb the free results over time."
+      }
+    ],
+    "placesHeading": "Google is more than search",
+    "tube": {
+      "name": "On YouTube",
+      "text": "Your film plays before the video they came to watch.",
+      "video": "/src/assets/videos/residencies-more-time.mp4",
+      "from": 16.2
+    },
+    "display": {
+      "name": "On other websites",
+      "text": "Your banner sits next to the news, the recipe or the cricket score.",
+      "picture": "/src/assets/content/banner-rectangle.webp"
+    }
+  },
+  "tiktok": {
+    "name": "TikTok ads",
+    "heading": "TikTok ads get three seconds",
+    "text": "TikTok shows people videos from brands they’ve never heard of. That’s your chance. But if the start is dull, a thumb sends it away.",
+    "ask": "Stay or swipe?",
+    "videos": [
+      {
+        "title": "Make them curious",
+        "brand": "Bing Chun",
+        "text": "A man in the street holds up a sign. You have to know what’s bubbling.",
+        "video": "/src/assets/videos/bingchun-placards.mp4",
+        "from": 7
+      },
+      {
+        "title": "Show it working",
+        "brand": "Fireworks",
+        "text": "No introduction. The can is already opening.",
+        "video": "/src/assets/videos/fireworks-can-opener.mp4",
+        "from": 1.4
+      },
+      {
+        "title": "Put a person in it",
+        "brand": "Calista",
+        "text": "A real face in the shop, talking the way friends talk.",
+        "video": "/src/assets/videos/calista-shop-floor.mp4",
+        "from": 3
+      },
+      {
+        "title": "Teach them something",
+        "brand": "Harrow House",
+        "text": "An iced tea they can make tonight. The brand is in the glass.",
+        "video": "/src/assets/videos/harrow-detox-tea.mp4",
+        "from": 35
+      }
+    ],
+    "note": "Real videos we made, a few silent seconds of each.",
+    "valueHeading": "How we make it work for you",
+    "values": [
+      {
+        "name": "Filmed for TikTok",
+        "text": "Our own crew shoots it upright, with people, so it doesn’t feel like an ad."
+      },
+      {
+        "name": "Creators people trust",
+        "text": "We find local creators who suit you, and run their videos as your ads."
+      },
+      {
+        "name": "Many ways to start",
+        "text": "We try different first seconds, and put the budget behind the one people keep watching."
+      },
+      {
+        "name": "From watching to buying",
+        "text": "One tap opens your form, your WhatsApp or your shop."
+      }
+    ]
+  },
+  "answers": {
+    "heading": "Before you spend on ads",
+    "list": [
+      {
+        "question": "Google, Facebook or TikTok: where do I start?",
+        "answer": "Google finds people who are already looking. Facebook, Instagram and TikTok reach people who don’t know you yet. We look at what you sell, then suggest where to begin."
+      },
+      {
+        "question": "Do you make the ads too?",
+        "answer": "Yes. Photos, reels and words come from our own team, so there’s always a fresh ad ready."
+      },
+      {
+        "question": "Who pays for the ad budget?",
+        "answer": "You do, and it goes to Google, Meta or TikTok. Our work is separate."
+      },
+      {
+        "question": "How will I know it’s working?",
+        "answer": "Every ad shows its calls, leads and sales. We keep the good ones and stop the rest."
+      }
+    ]
+  },
+  "end": {
+    "photo": "/src/assets/photos/end-sign.webp",
+    "heading": "Need something to advertise?"
+  },
+  "seo": {
+    "title": "Google, Meta and TikTok ads agency in Sri Lanka | Sales Capital",
+    "description": "Our Colombo team plans, makes and runs your Facebook, Instagram, Google and TikTok ads, and moves the budget to what sells."
+  }
 }

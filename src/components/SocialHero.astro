@@ -8,7 +8,7 @@ const h=S.header,D=h.days,role=TEAMS[0].role;
 const W=[['Monday','M','#F9BC15','#1B1F3B','#2A3990',svg('guide'),D.monday],['Tuesday','T','#C9301F','#fff','#F9BC15',svg('eye'),D.tuesday],['Wednesday','W','#2A3990','#fff','#C9301F',cup,D.wednesday],['Thursday','T','#1F7F3A','#fff','#F9BC15',svg('voice'),D.thursday],['Friday','F','#8E278F','#fff','#1F7F3A',svg('numbers'),D.friday],['Saturday','S','#1B1F3B','#fff','#8E278F',svg('loud'),D.saturday],['Sunday','S','#FFFDF8','#1B1F3B','#FFF3CC',sun,D.sunday]];
 ---
 <section class="wk-hero lv" id="top"><b class="goname wk-name" aria-hidden="true">{role}</b>
-<div class="in"><div class="wk-tx"><span class="pill">{role}</span><h1><span>{h.line1}</span> <span>{h.line2}</span> <span>{h.line3}</span></h1>
+<div class="in"><div class="wk-tx"><h1><b class="pill">{role}</b><span>{h.line1}</span> <span>{h.line2}</span> <span>{h.line3}</span></h1>
 <div class="wk-days" role="group" aria-label="See what happens each day">{W.map(([d,l,c,t],i)=><button data-w={i} aria-label={d} aria-pressed={i===0?'true':'false'} style={`--c:${c};--t:${t}`}>{l}</button>)}</div>
 <div class="cta"><a class="btn" href="/talk-to-us/" data-svc="talk" data-name="Talk to us">Talk to us</a><a class="btn alt" href="#brands">See our work</a></div></div>
 <div class="wk-stage"><div class="wk-hill"></div>

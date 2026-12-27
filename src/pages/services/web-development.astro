@@ -1,5 +1,5 @@
 ---
-import Reach from '../../components/Reach.astro';
+import Answers from '../../components/Answers.astro';import Head from '../../components/Head.astro';import Reach from '../../components/Reach.astro';
 // WEB DEVELOPMENT. Words and pictures: content/web-development.json (change them on the editing screen)
 import Early from '../../components/Early.astro';import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
 import '../../characters/cast.css';import '../../styles/home.css';import '../../styles/web.css';
@@ -15,7 +15,7 @@ const [o1,o2]=(i=>i<0?[S.fly.line1,'']:[S.fly.line1.slice(0,i),S.fly.line1.slice
 const arrow='<svg viewBox="0 0 40 24" aria-hidden="true"><path d="M3 12H36M26 3L36 12L26 21"/></svg>',tick='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13L10 19L20 6"/></svg>';
 ---
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{t}</title><meta name="description" content={d}><meta property="og:title" content={t}><meta property="og:description" content={d}><meta name="theme-color" content="#FFF3CC"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><Early/></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><Head title={t} description={d} colour="#FFF3CC" kind="service" name={TEAMS.find(x=>x.id==='web').role} qa={[...S.answers.list,...S.seo.answers.list]} share="web-development"/><Early/></head>
 <body data-ready={PAGES_READY.join(' ')}><script is:inline>document.fonts.load('700 100px "Gemunu Libre"')</script><a class="skip" href="#main">Skip to the page</a>
 <Nav home="/"/>
 <main id="main">
@@ -32,6 +32,8 @@ const arrow='<svg viewBox="0 0 40 24" aria-hidden="true"><path d="M3 12H36M26 3L
 
 <section class="wd-needs" id="needs"><img class="wd-pic" src={wood.big} srcset={wood.set} sizes="100vw" width={wood.w} height={wood.h} alt="" loading="lazy"><div class="in"><div class="wd-paper"><h2>{S.needs.heading}</h2><p>{S.needs.text}</p><div class="wd-ticks">{needs.map((n,i)=><button data-n={i} aria-pressed={i===0?'true':'false'}><i set:html={tick}/>{n.n}</button>)}</div></div>
 <div class="wd-side"><div class="wd-proof" aria-live="polite"></div><div class="wd-send"><a class="btn" target="_blank" rel="noopener" href={wa()}>Send us this list</a><span></span></div></div></div></section>
+
+<Answers a={S.answers}/>
 
 <Seo/>
 

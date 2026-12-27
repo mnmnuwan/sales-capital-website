@@ -1,0 +1,12 @@
+---
+// Shown when somebody opens an address that doesn't exist (public/.htaccess sends them here)
+import Early from '../components/Early.astro';import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
+import '../characters/cast.css';import '../styles/home.css';import '../styles/legal.css';
+import {PAGES_READY} from '../config.js';import Nav from '../components/Nav.astro';import Foot from '../components/Foot.astro';
+---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Page not found | Sales Capital</title><meta name="theme-color" content="#F9BC15"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><Early/></head>
+<body data-ready={PAGES_READY.join(' ')} data-at="legal"><a class="skip" href="#main">Skip to the page</a>
+<Nav home="/"/>
+<main id="main"><section class="lg-top" id="top" style="min-height:70vh"><div class="in"><h1>We can’t find that page</h1><p class="lead">It may have moved, or the address has a small mistake in it. Everything we do is one click away.</p><p class="cta" style="margin-top:28px;display:flex;flex-wrap:wrap;gap:12px"><a class="btn" href="/">Go to the home page</a><a class="btn alt" href="/talk-to-us/">Talk to us</a></p></div></section></main><Foot/>
+<script>import '../scripts/legal.js';</script></body></html>

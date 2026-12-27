@@ -12,7 +12,7 @@ const coin=`<g class="ph-coin"><circle r="33" fill="#F9BC15"/><circle r="23" fil
 const hand=`<path d="M22 -900H102V-96H22Z" fill="#fff"/><path d="M22 -900H48V-96H22Z" fill="#DADDEA"/><rect x="14" y="-122" width="96" height="34" rx="10" fill="#F9BC15"/><path d="M30 -90H94V-52Q94 -18 62 -16Q30 -18 30 -52Z" fill="#8A5333"/><path d="M42 -50Q20 -34 14 -6" fill="none" stroke="#8A5333" stroke-width="22" stroke-linecap="round"/><path d="M76 -40Q68 -14 38 2" fill="none" stroke="#A8693F" stroke-width="22" stroke-linecap="round"/>`;
 ---
 <section class="wb-hero ph-hero lv" id="top"><b class="goname wb-name" aria-hidden="true">{role}</b><div class="ph-road" aria-hidden="true"></div>
-<div class="in"><div class="wb-tx"><span class="pill">{role}</span><h1><span>{h.line1}</span> <span>{h.line2}</span> <span>{h.line3}</span></h1>
+<div class="in"><div class="wb-tx"><h1><b class="pill">{role}</b><span>{h.line1}</span> <span>{h.line2}</span> <span>{h.line3}</span></h1>
 <div class="cta"><a class="btn" href="/talk-to-us/" data-svc="talk" data-name="Talk to us">Talk to us</a>{['meta','google','tiktok'].map((k,i)=><a class="btn alt" href={'#'+k}>{N[i]}</a>)}</div></div>
 <div class="ph-stage"><svg class="chr" viewBox="0 0 1080 830" aria-hidden="true"><ellipse cx="530" cy="806" rx="500" ry="16" fill="#D99A00"/><g class="ph-num"><g transform="translate(965 806)" set:html={put('numbers',470,c=>({'#8E278F':'#2A3990'})[c]||c,1)}/></g>
 {X.map((x,i)=><g class="ph-plant" transform={`translate(${x} 672)`} set:html={plant(i)}/>)}<g set:html={X.map((x,i)=>pot(x,N[i])).join('')}/><g class="ph-drop" set:html={coin}/><g class="ph-hand"><Fragment set:html={hand+coin.replace('ph-coin','ph-held')}/></g></svg>

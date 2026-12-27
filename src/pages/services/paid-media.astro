@@ -1,5 +1,5 @@
 ---
-import Reach from '../../components/Reach.astro';
+import Answers from '../../components/Answers.astro';import Head from '../../components/Head.astro';import Reach from '../../components/Reach.astro';
 // PAID MEDIA: what paid ads are, Meta, Google and TikTok. Words, pictures and videos: content/paid-media.json (change them on the editing screen)
 import Early from '../../components/Early.astro';import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
 import '../../characters/cast.css';import '../../styles/home.css';import '../../styles/web.css';import '../../styles/ads.css';
@@ -13,7 +13,7 @@ let sd=5;const rnd=()=>(sd=sd*16807%2147483647)/2147483647;const lights=Array.fr
 const arrow='<svg viewBox="0 0 40 24" aria-hidden="true"><path d="M3 12H36M26 3L36 12L26 21"/></svg>',tick='<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 17L13 25L27 7"/></svg>',lens='<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="13" cy="13" r="9"/><path d="M20 20L29 29"/></svg>';
 ---
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{t}</title><meta name="description" content={d}><meta property="og:title" content={t}><meta property="og:description" content={d}><meta name="theme-color" content="#8E278F"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><Early/></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><Head title={t} description={d} colour="#8E278F" kind="service" name={TEAMS.find(x=>x.id==='ads').role} qa={S.answers.list} share="paid-media"/><Early/></head>
 <body data-ready={PAGES_READY.join(' ')}><script is:inline>document.fonts.load('700 100px "Gemunu Libre"')</script><a class="skip" href="#main">Skip to the page</a>
 <Nav home="/"/>
 <main id="main">
@@ -36,15 +36,17 @@ const arrow='<svg viewBox="0 0 40 24" aria-hidden="true"><path d="M3 12H36M26 3L
 <ol class="pm-res"><li class="o"><b><span class="ot">{G.searches[0].other}</span> one</b><i></i></li><li class="o"><b><span class="ot">{G.searches[0].other}</span> two</b><i></i></li><li class="o"><b><span class="ot">{G.searches[0].other}</span> three</b><i></i></li>
 <li class="me"><small data-off="You, on page two" data-on="Sponsored">You, on page two</small><b class="bn">{G.placeholder}</b><p>{G.searches[0].line}</p></li></ol></div><p class="pm-note">{G.note}</p>
 <div class="pm-gv"><h3 class="pm-vh">{G.valueHeading}</h3><ul>{G.values.map(v=><li><Fragment set:html={tick}/><div><h4>{v.name}</h4><p>{v.text}</p></div></li>)}</ul></div>
-<h3 class="pm-vh">{G.placesHeading}</h3><div class="pm-places"><figure><div class="pm-tube"><video data-src={tube.src} poster={tube.img} width={tube.w} height={tube.h} muted loop playsinline preload="none" aria-label="A few silent seconds of a film we made for The Residencies"></video><span>Skip ad</span></div><figcaption><h4>{G.tube.name}</h4><p>{G.tube.text}</p></figcaption></figure>
+<h3 class="pm-vh">{G.placesHeading}</h3><div class="pm-places"><figure><div class="pm-tube"><video data-src={tube.src} data-poster={tube.img} width={tube.w} height={tube.h} muted loop playsinline preload="none" aria-label="A few silent seconds of a film we made for The Residencies"></video><span>Skip ad</span></div><figcaption><h4>{G.tube.name}</h4><p>{G.tube.text}</p></figcaption></figure>
 <figure><div class="pm-site"><div class="ln2"><i></i><i></i><i></i><i></i><i></i><i></i></div><img src={ban.src} width={ban.width} height={ban.height} alt="A web banner we made" loading="lazy"></div><figcaption><h4>{G.display.name}</h4><p>{G.display.text}</p></figcaption></figure></div></div></section>
 <script type="application/json" id="pm-d" set:html={JSON.stringify(G.searches).replace(/</g,'\\u003c')}></script>
 
 <section class="pm-t" id="tiktok"><div class="pm-blur" aria-hidden="true">{vids.map((v,i)=><img class:list={[{on:i===0}]} src={v.s.img} width={v.s.w} height={v.s.h} alt="" loading="lazy">)}</div><div class="in"><div class="pm-tk"><div class="pm-tt"><span class="pill">{T.name}</span><h2>{T.heading}</h2><p class="lead">{T.text}</p></div>
-<div class="pm-tv"><div class="pm-vs">{vids.map((v,i)=><div class:list={['pm-v',{on:i===0}]}><video data-src={v.s.src} poster={v.s.img} width={v.s.w} height={v.s.h} muted loop playsinline preload="none" aria-label={`${v.brand}: a few silent seconds`}></video><b>{v.brand}</b></div>)}<div class="pm-ring" aria-hidden="true"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="33"/><circle class="r" cx="40" cy="40" r="33" pathLength="1"/></svg><b>3</b></div></div>
+<div class="pm-tv"><div class="pm-vs">{vids.map((v,i)=><div class:list={['pm-v',{on:i===0}]}><video data-src={v.s.src} data-poster={v.s.img} width={v.s.w} height={v.s.h} muted loop playsinline preload="none" aria-label={`${v.brand}: a few silent seconds`}></video><b>{v.brand}</b></div>)}<div class="pm-ring" aria-hidden="true"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="33"/><circle class="r" cx="40" cy="40" r="33" pathLength="1"/></svg><b>3</b></div></div>
 <div class="pm-ask"><p>{T.ask}</p><button class="stay">Stay</button><button class="next">Swipe</button></div></div>
 <div class="pm-hook" aria-live="polite">{vids.map((v,i)=><div class:list={[{on:i===0}]}><h3>{v.title}</h3><p>{v.text}</p></div>)}</div></div>
 <p class="pm-note">{T.note}</p><h3 class="pm-vh">{T.valueHeading}</h3><ul class="pm-tl">{T.values.map(v=><li><h4>{v.name}</h4><p>{v.text}</p></li>)}</ul></div></section>
+
+<Answers a={S.answers}/>
 
 <section class="wd-end" id="talk"><Pic class="wd-pic" src={S.end.photo}/><div class="in"><h2>{S.end.heading}</h2><nav class="wd-more" aria-label="Our other services">{TEAMS.filter(x=>x.id!=='ads').map((x,i)=><a href={`/services/${x.page}/`} data-svc={x.page+'-page'} data-name={x.role} style={`--c:${x.c};--t:${x.t};--q:${[-1.2,1,-.8,1.2,-1][i]}deg;--x:${[0,14,4,18,6][i]}px`}><b>{x.role}</b><Fragment set:html={arrow}/></a>)}</nav><Reach service="ads" msg={wa('Hello Sales Capital, I’d like to talk about paid ads for my brand.')}/></div></section>
 </main><Foot/>

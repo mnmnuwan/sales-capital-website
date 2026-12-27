@@ -1,67 +1,216 @@
 {
- "header": {
-  "line1": "Try it.",
-  "line2": "Win it.",
-  "line3": "Love it.",
-  "button": "Spin",
-  "cup": "A free cup of tea!",
-  "gift": "A present for you!",
-  "umbrella": "A free umbrella!",
-  "shirt": "A free T-shirt!"
- },
- "activations": {
-  "photo": "/src/assets/photos/harrow.webp",
-  "name": "Brand activations",
-  "heading": "Meet your customers in person",
-  "text": "A brand activation takes your product to where people already are, like a mall on a Saturday. They see it, pick it up and try it.",
-  "ask": "Go on, take a cup.",
-  "count": "tried it",
-  "again": "Put out more",
-  "lines": ["Is this free?", "Oh, that’s nice.", "What’s it called?", "One for my sister too.", "Where can I buy it?"],
-  "valueHeading": "What an activation does",
-  "values": [
-   {"name": "People see you off the screen", "text": "A stall in a busy mall is hard to miss, and nobody can scroll past it."},
-   {"name": "They join in", "text": "A game, a taste or a photo gives people a reason to stop and talk to you."},
-   {"name": "They try the product", "text": "One taste answers more questions than an ad can. Trying it is often the last step before buying it."},
-   {"name": "They remember it", "text": "People forget a post. They remember the day they won an umbrella."}
-  ],
-  "placesHeading": "Where we set up",
-  "places": [
-   {"name": "Malls", "text": "Stalls, games and prize wheels for weekend crowds."},
-   {"name": "Supermarkets", "text": "Tasting next to the shelf, so people can buy it right there."},
-   {"name": "Streets and towns", "text": "Road shows that take your brand from town to town."},
-   {"name": "Schools and offices", "text": "Samples and talks for the people who’d use it every day."},
-   {"name": "Events and fairs", "text": "A launch, a carnival or a trade fair, with your brand in the middle."}
-  ]
- },
- "promotions": {
-  "photo": "/src/assets/photos/wood.webp",
-  "name": "Consumer promotions",
-  "heading": "Give people a reason to buy today",
-  "text": "A consumer promotion rewards people for buying your product. They buy a pack, do one small thing, and get a chance to win.",
-  "playHeading": "Play a few",
-  "getHeading": "What your brand gets",
-  "scratch": {"name": "Scratch and win", "text": "Every pack has a card. People know in a second if they’ve won, so they pick up another.", "button": "Scratch it for me", "prize": "You won an umbrella!", "cover": "Scratch here", "gets": ["A pack sold for every card", "A winner in the shop, telling everyone", "More packs bought to try again"]},
-  "whatsapp": {"name": "WhatsApp your picture", "text": "Take a photo with the product and send it to the brand. No forms and no app to download.", "button": "Send the picture", "picture": "/src/assets/photos/bingchun.webp", "message": "Me and my favourite drink!", "reply": "Got it, thank you! You’re in Friday’s draw. What’s your name and town?", "gets": ["A phone number you can message again", "A name and a town", "Real photos of people with your product"]},
-  "flaps": {"name": "Flap tops", "text": "Cut the flap off the pack, collect five and post them in. People stay with your brand until they have the set.", "button": "Cut the next flap", "done": "Five flaps, posted. You’re in the draw!", "gets": ["Five packs sold for one entry", "Weeks of buying only your brand", "A name and address in every envelope"]},
-  "code": {"name": "Code under the lid", "text": "There’s a code inside every pack. People text it in and hear back straight away.", "button": "Peel the lid", "button2": "Text the code", "code": "K7P4M", "reply": "Code K7P4M is in the draw. Good luck!", "gets": ["Proof that the pack was bought", "A phone number for every entry", "Which towns buy the most"]},
-  "draw": {"name": "Lucky draw", "text": "Every entry goes into the bowl. A big prize gets the whole country talking about it.", "button": "Draw a winner", "names": ["Nimali from Matara", "Ruwan from Kurunegala", "Fathima from Kandy", "Suresh from Jaffna", "Dilani from Galle"], "won": "wins!", "gets": ["Entries growing every week", "A winner’s photo worth sharing", "A list of people who buy from you"]},
-  "note": "These are examples, so the prizes and names are made up.",
-  "valueHeading": "Why brands run them",
-  "values": [
-   {"name": "Sales now", "text": "People who were going to buy later have a reason to buy this week."},
-   {"name": "Customers who take part", "text": "They scratch, collect, send and tell their friends. It’s more than seeing an ad."},
-   {"name": "You learn who buys", "text": "Every entry can bring a name, a number and a town, given with permission."},
-   {"name": "They stay with you", "text": "With that list you can say thank you, share news and bring people back for years."}
-  ],
-  "brandHeading": "Brands we’ve done this with",
-  "brands": [
-   {"name": "Anchor", "picture": "/src/assets/brands/anchor.webp", "text": "The Guna Wathkam promotion"},
-   {"name": "Ratthi", "picture": "/src/assets/brands/ratthi.webp", "text": "The Smart Tab promotion"},
-   {"name": "Newdale", "text": "Lucky draws and Facebook contests"},
-   {"name": "Fems", "picture": "/src/assets/brands/fems.webp", "text": "The Care Pack promotion, with speakers and earbuds to win"}
-  ]
- },
- "end": {"photo": "/src/assets/photos/end-taste.webp", "heading": "Need something else?"},
- "google": {"title": "Brand activations and consumer promotions in Sri Lanka | Sales Capital", "description": "Mall activations, sampling and road shows, plus consumer promotions such as scratch and win, WhatsApp your picture and flap top draws, run by one team."}
+  "header": {
+    "line1": "Try it.",
+    "line2": "Win it.",
+    "line3": "Love it.",
+    "button": "Spin",
+    "cup": "A free cup of tea!",
+    "gift": "A present for you!",
+    "umbrella": "A free umbrella!",
+    "shirt": "A free T-shirt!"
+  },
+  "activations": {
+    "photo": "/src/assets/photos/harrow.webp",
+    "name": "Brand activations",
+    "heading": "Meet your customers in person",
+    "text": "A brand activation takes your product to where people already are, like a mall on a Saturday. They see it, pick it up and try it.",
+    "ask": "Go on, take a cup.",
+    "count": "tried it",
+    "again": "Put out more",
+    "lines": [
+      "Is this free?",
+      "Oh, that’s nice.",
+      "What’s it called?",
+      "One for my sister too.",
+      "Where can I buy it?"
+    ],
+    "valueHeading": "What an activation does",
+    "values": [
+      {
+        "name": "People see you off the screen",
+        "text": "A stall in a busy mall is hard to miss, and nobody can scroll past it."
+      },
+      {
+        "name": "They join in",
+        "text": "A game, a taste or a photo gives people a reason to stop and talk to you."
+      },
+      {
+        "name": "They try the product",
+        "text": "One taste answers more questions than an ad can. Trying it is often the last step before buying it."
+      },
+      {
+        "name": "They remember it",
+        "text": "People forget a post. They remember the day they won an umbrella."
+      }
+    ],
+    "placesHeading": "Where we set up",
+    "places": [
+      {
+        "name": "Malls",
+        "text": "Stalls, games and prize wheels for weekend crowds."
+      },
+      {
+        "name": "Supermarkets",
+        "text": "Tasting next to the shelf, so people can buy it right there."
+      },
+      {
+        "name": "Streets and towns",
+        "text": "Road shows that take your brand from town to town."
+      },
+      {
+        "name": "Schools and offices",
+        "text": "Samples and talks for the people who’d use it every day."
+      },
+      {
+        "name": "Events and fairs",
+        "text": "A launch, a carnival or a trade fair, with your brand in the middle."
+      }
+    ]
+  },
+  "promotions": {
+    "photo": "/src/assets/photos/wood.webp",
+    "name": "Consumer promotions",
+    "heading": "Give people a reason to buy today",
+    "text": "A consumer promotion rewards people for buying your product. They buy a pack, do one small thing, and get a chance to win.",
+    "playHeading": "Play a few",
+    "getHeading": "What your brand gets",
+    "scratch": {
+      "name": "Scratch and win",
+      "text": "Every pack has a card. People know in a second if they’ve won, so they pick up another.",
+      "button": "Scratch it for me",
+      "prize": "You won an umbrella!",
+      "cover": "Scratch here",
+      "gets": [
+        "A pack sold for every card",
+        "A winner in the shop, telling everyone",
+        "More packs bought to try again"
+      ]
+    },
+    "whatsapp": {
+      "name": "WhatsApp your picture",
+      "text": "Take a photo with the product and send it to the brand. No forms and no app to download.",
+      "button": "Send the picture",
+      "picture": "/src/assets/photos/bingchun.webp",
+      "message": "Me and my favourite drink!",
+      "reply": "Got it, thank you! You’re in Friday’s draw. What’s your name and town?",
+      "gets": [
+        "A phone number you can message again",
+        "A name and a town",
+        "Real photos of people with your product"
+      ]
+    },
+    "flaps": {
+      "name": "Flap tops",
+      "text": "Cut the flap off the pack, collect five and post them in. People stay with your brand until they have the set.",
+      "button": "Cut the next flap",
+      "done": "Five flaps, posted. You’re in the draw!",
+      "gets": [
+        "Five packs sold for one entry",
+        "Weeks of buying only your brand",
+        "A name and address in every envelope"
+      ]
+    },
+    "code": {
+      "name": "Code under the lid",
+      "text": "There’s a code inside every pack. People text it in and hear back straight away.",
+      "button": "Peel the lid",
+      "button2": "Text the code",
+      "code": "K7P4M",
+      "reply": "Code K7P4M is in the draw. Good luck!",
+      "gets": [
+        "Proof that the pack was bought",
+        "A phone number for every entry",
+        "Which towns buy the most"
+      ]
+    },
+    "draw": {
+      "name": "Lucky draw",
+      "text": "Every entry goes into the bowl. A big prize gets the whole country talking about it.",
+      "button": "Draw a winner",
+      "names": [
+        "Nimali from Matara",
+        "Ruwan from Kurunegala",
+        "Fathima from Kandy",
+        "Suresh from Jaffna",
+        "Dilani from Galle"
+      ],
+      "won": "wins!",
+      "gets": [
+        "Entries growing every week",
+        "A winner’s photo worth sharing",
+        "A list of people who buy from you"
+      ]
+    },
+    "note": "These are examples, so the prizes and names are made up.",
+    "valueHeading": "Why brands run them",
+    "values": [
+      {
+        "name": "Sales now",
+        "text": "People who were going to buy later have a reason to buy this week."
+      },
+      {
+        "name": "Customers who take part",
+        "text": "They scratch, collect, send and tell their friends. It’s more than seeing an ad."
+      },
+      {
+        "name": "You learn who buys",
+        "text": "Every entry can bring a name, a number and a town, given with permission."
+      },
+      {
+        "name": "They stay with you",
+        "text": "With that list you can say thank you, share news and bring people back for years."
+      }
+    ],
+    "brandHeading": "Brands we’ve done this with",
+    "brands": [
+      {
+        "name": "Anchor",
+        "picture": "/src/assets/brands/anchor.webp",
+        "text": "The Guna Wathkam promotion"
+      },
+      {
+        "name": "Ratthi",
+        "picture": "/src/assets/brands/ratthi.webp",
+        "text": "The Smart Tab promotion"
+      },
+      {
+        "name": "Newdale",
+        "text": "Lucky draws and Facebook contests"
+      },
+      {
+        "name": "Fems",
+        "picture": "/src/assets/brands/fems.webp",
+        "text": "The Care Pack promotion, with speakers and earbuds to win"
+      }
+    ]
+  },
+  "answers": {
+    "heading": "Before you book the stall",
+    "list": [
+      {
+        "question": "What is a brand activation?",
+        "answer": "It takes your product to where people already are, like a mall on a Saturday, so they can see it, pick it up and try it."
+      },
+      {
+        "question": "How is a consumer promotion different?",
+        "answer": "A promotion rewards people for buying. They buy a pack, do one small thing, and get a chance to win."
+      },
+      {
+        "question": "Can you run the entries as well?",
+        "answer": "Yes. Entries can come in by WhatsApp, SMS, post or a scratch card, and we handle the rules, the draw and the prizes."
+      },
+      {
+        "question": "Can we use the names we collect?",
+        "answer": "Yes, when people give their permission as they enter. You can then thank them and share news with them."
+      }
+    ]
+  },
+  "end": {
+    "photo": "/src/assets/photos/end-taste.webp",
+    "heading": "Need something else?"
+  },
+  "google": {
+    "title": "Brand activations and promotions in Sri Lanka | Sales Capital",
+    "description": "A brand activation agency in Colombo for mall activations, sampling, road shows and events, plus consumer promotions such as scratch and win and flap top draws."
+  }
 }

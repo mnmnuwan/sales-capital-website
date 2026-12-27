@@ -1,5 +1,5 @@
 ---
-import Reach from '../components/Reach.astro';
+import Head from '../components/Head.astro';import Reach from '../components/Reach.astro';
 // OUR TEAM. Words, people and videos: content/team.json (change them on the editing screen)
 import Early from '../components/Early.astro';import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
 import '../characters/cast.css';import '../styles/home.css';import '../styles/web.css';import '../styles/team.css';
@@ -10,7 +10,7 @@ const needs=[{name:W.all.name,says:W.all.says,w:ids},...W.needs.map(n=>({...n,w:
 const arrow='<svg viewBox="0 0 40 24" aria-hidden="true"><path d="M3 12H36M26 3L36 12L26 21"/></svg>';
 ---
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{t}</title><meta name="description" content={d}><meta property="og:title" content={t}><meta property="og:description" content={d}><meta name="theme-color" content="#F9BC15"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><Early/></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><Head title={t} description={d} colour="#F9BC15" name={S.name} share="team"/><Early/></head>
 <body data-ready={PAGES_READY.join(' ')} data-at="team"><script is:inline>document.fonts.load('700 100px "Gemunu Libre"')</script><a class="skip" href="#main">Skip to the page</a>
 <Nav home="/"/>
 <main id="main"><TeamHero/>

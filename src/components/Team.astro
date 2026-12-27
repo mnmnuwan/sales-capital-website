@@ -7,5 +7,5 @@ const back=T.list.map((p,i)=>{const c=p.look.colour,n=N.map((_,k)=>N[(i+k)%6]).f
 ---
 <section class="tp-people" id="people"><Pic class="tp-bg" src={T.photo}/><div class="in"><h2>{T.heading}</h2><p class="lead">{T.text}</p></div>
 <ul class="tm-l lv">{T.list.map((p,i)=>{const v=p.video?sample(p):null;return <li><div class="tm"><div class="tm-i"><div class="tm-f" style={`--c:${back[i]}`} set:html={person(p.look)}/>
-<div class="tm-b">{v?<video data-src={v.src} poster={v.img} muted loop playsinline preload="none" aria-hidden="true"></video>:<div class="tm-v" aria-hidden="true"><Fragment set:html={person(p.look)}/><i></i><b>Real video goes here</b></div>}<p id={`tm-${i}`}>{p.words}</p></div></div>
+<div class="tm-b">{v?<video data-src={v.src} data-poster={v.img} muted loop playsinline preload="none" aria-hidden="true"></video>:<div class="tm-v" aria-hidden="true"><Fragment set:html={person(p.look)}/><i></i><b>Real video goes here</b></div>}<p id={`tm-${i}`}>{p.words}</p></div></div>
 <button aria-label={`Meet ${p.name}`} aria-expanded="false" aria-controls={`tm-${i}`}></button></div><h3>{p.name}</h3><p>{p.job}</p></li>})}</ul></section>

@@ -1,0 +1,5 @@
+---
+// Short answers to what buyers ask, folded so the page stays short. Google reads them too. Words: "answers" in content/<page>.json
+import '../styles/answers.css';const {heading,list}=Astro.props.a;
+---
+<section class="qa" id="answers"><div class="in"><h2>{heading}</h2><div>{list.map(q=><details><summary>{q.question}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4V20M4 12H20"/></svg></summary><p>{q.answer}</p></details>)}</div></div></section>

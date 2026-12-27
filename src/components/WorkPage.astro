@@ -1,5 +1,5 @@
 ---
-import Reach from './Reach.astro';
+import Head from './Head.astro';import Reach from './Reach.astro';
 // The frame round the three Our work pages: head, menu, ending and foot. The pages are in src/pages/work, their words in content/work-*.json
 import Early from './Early.astro';import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
 import '../characters/cast.css';import '../styles/home.css';import '../styles/work.css';
@@ -10,7 +10,7 @@ const go=[...WORKS.filter(w=>w!==me).map(([n,s,,c,x])=>({n,u:`/work/${s}/`,k:'wo
 const msg=wa(`Hello Sales Capital, I saw your work (${me[0].toLowerCase()}) and I’d like to talk.`);
 ---
 <!doctype html>
-<html lang="en" style={`--bg0:${me[3]}`}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{t}</title><meta name="description" content={d}><meta property="og:title" content={t}><meta property="og:description" content={d}><meta name="theme-color" content={me[3]}><link rel="icon" href="/favicon.svg" type="image/svg+xml"><Early/></head>
+<html lang="en" style={`--bg0:${me[3]}`}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><Head title={t} description={d} colour={me[3]} kind="work" name={me[0]} share="work"/><Early/></head>
 <body data-ready={PAGES_READY.join(' ')} data-at="work"><script is:inline>document.fonts.load('700 100px "Gemunu Libre"')</script><a class="skip" href="#main">Skip to the page</a>
 <Nav home="/"/>
 <main id="main"><slot/>

@@ -1,419 +1,440 @@
 {
- "header": {
-  "line1": "Make them",
-  "line2": "stop and",
-  "line3": "watch",
-  "tabs": {
-   "video": {
-    "name": "Video",
-    "says": "Wait, play that again."
-   },
-   "podcast": {
-    "name": "Podcast",
-    "says": "Shh, I’m listening."
-   },
-   "post": {
-    "name": "Post",
-    "says": "Sending this to Amma."
-   },
-   "hoarding": {
-    "name": "Hoarding",
-    "says": "I saw it from the bus!"
-   },
-   "pack": {
-    "name": "Pack",
-    "says": "I want that one."
-   }
-  }
- },
- "videos": {
-  "photo": "/src/assets/photos/monitor.webp",
-  "heading": "Pick a kind of video",
-  "text": "A few seconds from films we made. Press one on the timeline.",
-  "kinds": [
-   {
-    "name": "Short form",
-    "text": "Reels, Shorts and TikToks that earn the next three seconds.",
-    "videos": [
-     {
-      "title": "Dress Dad Better",
-      "brand": "Calista",
-      "video": "/src/assets/videos/calista-dress-dad.mp4",
-      "from": 1
-     },
-     {
-      "title": "The placard walk",
-      "brand": "Bing Chun",
-      "video": "/src/assets/videos/bingchun-placards.mp4",
-      "from": 7
-     },
-     {
-      "title": "From tea estate to cup",
-      "brand": "Zara",
-      "video": "/src/assets/videos/zara-journey.mp4",
-      "from": 3
-     }
-    ]
-   },
-   {
-    "name": "Animation",
-    "text": "Mascots, packs and words that move, made without a shoot.",
-    "videos": [
-     {
-      "title": "We set the standards",
-      "brand": "Macbertan",
-      "video": "/src/assets/videos/anim-macbertan.mp4",
-      "from": 0.5
-     },
-     {
-      "title": "The firecracker",
-      "brand": "Zara",
-      "video": "/src/assets/videos/anim-zara-firecracker.mp4",
-      "from": 0.6
-     },
-     {
-      "title": "Bath time lotion",
-      "brand": "Rebecaa Lee",
-      "video": "/src/assets/videos/anim-rebecaa-lotion.mp4",
-      "from": 0.5
-     }
-    ]
-   },
-   {
-    "name": "Interviews",
-    "text": "Your people and your customers, in their own words.",
-    "videos": [
-     {
-      "title": "On site in Kohuwala",
-      "brand": "ICC",
-      "video": "/src/assets/videos/icc-site-interview.mp4",
-      "from": 2
-     },
-     {
-      "title": "Inside the shop",
-      "brand": "Calista",
-      "video": "/src/assets/videos/calista-shop-floor.mp4",
-      "from": 1
-     }
-    ]
-   },
-   {
-    "name": "Podcasts",
-    "text": "We film the full talk, then cut it into reels with captions.",
-    "videos": [
-     {
-      "title": "The host",
-      "brand": "ICC",
-      "video": "/src/assets/videos/icc-podcast-marina.mp4",
-      "from": 2.2
-     },
-     {
-      "title": "The guest",
-      "brand": "ICC",
-      "video": "/src/assets/videos/icc-podcast-guest.mp4",
-      "from": 1
-     },
-     {
-      "title": "The trailer",
-      "brand": "ICC",
-      "video": "/src/assets/videos/icc-podcast-trailer.mp4",
-      "from": 8
-     }
-    ]
-   },
-   {
-    "name": "Commercials",
-    "text": "Scripted, cast, filmed and finished.",
-    "videos": [
-     {
-      "title": "More Time Together",
-      "brand": "The Residencies",
-      "video": "/src/assets/videos/residencies-more-time.mp4",
-      "from": 11.5
-     },
-     {
-      "title": "The smooth shave",
-      "brand": "Black Knight",
-      "video": "/src/assets/videos/black-knight-shave.mp4",
-      "from": 14.5
-     }
-    ]
-   },
-   {
-    "name": "Product films",
-    "text": "Close enough to make people hungry.",
-    "videos": [
-     {
-      "title": "Strawberry splash",
-      "brand": "Berry Much",
-      "video": "/src/assets/videos/berry-strawberry-splash.mp4",
-      "from": 2.5
-     },
-     {
-      "title": "The can opener",
-      "brand": "Fireworks",
-      "video": "/src/assets/videos/fireworks-can-opener.mp4",
-      "from": 1.4
-     },
-     {
-      "title": "Blackberries up close",
-      "brand": "Berry Much",
-      "video": "/src/assets/videos/berry-blackberry.mp4",
-      "from": 7
-     }
-    ]
-   },
-   {
-    "name": "Recipes",
-    "text": "Your product at work in a real kitchen.",
-    "videos": [
-     {
-      "title": "Detox tea",
-      "brand": "Harrow House",
-      "video": "/src/assets/videos/harrow-detox-tea.mp4",
-      "from": 35
-     },
-     {
-      "title": "Breakfast bowl",
-      "brand": "Harrow House",
-      "video": "/src/assets/videos/harrow-breakfast-bowl.mp4",
-      "from": 47
-     },
-     {
-      "title": "Peanut milkshake",
-      "brand": "Harrow House",
-      "video": "/src/assets/videos/harrow-peanut-milkshake.mp4",
-      "from": 37.5
-     }
-    ]
-   },
-   {
-    "name": "Property",
-    "text": "Buildings from the air, and rooms people can picture living in.",
-    "videos": [
-     {
-      "title": "Colombo from above",
-      "brand": "Oceanfront",
-      "video": "/src/assets/videos/oceanfront-coast.mp4",
-      "from": 0.4
-     },
-     {
-      "title": "The lounge",
-      "brand": "The Residencies",
-      "video": "/src/assets/videos/residencies-lounge.mp4",
-      "from": 5
-     }
-    ]
-   }
-  ]
- },
- "film": {
-  "heading": "Drawn first. Then filmed.",
-  "text": "We draw every scene before the camera comes out, so you see the film before you approve it. Drag the line.",
-  "credit": "More Time Together, a film for The Residencies Kohuwala",
-  "scenes": [
-   {
-    "name": "Waking up",
-    "drawing": "/src/assets/content/draw-wake.webp",
-    "video": "/src/assets/videos/residencies-more-time.mp4",
-    "from": 3.2
-   },
-   {
-    "name": "Out the door",
-    "drawing": "/src/assets/content/draw-door.webp",
-    "video": "/src/assets/videos/residencies-more-time.mp4",
-    "from": 16.2
-   },
-   {
-    "name": "Cooking",
-    "drawing": "/src/assets/content/draw-cook.webp",
-    "video": "/src/assets/videos/residencies-more-time.mp4",
-    "from": 31
-   },
-   {
-    "name": "Sunset",
-    "drawing": "/src/assets/content/draw-sunset.webp",
-    "video": "/src/assets/videos/residencies-more-time.mp4",
-    "from": 48.5
-   }
-  ]
- },
- "graphics": {
-  "photo": "/src/assets/photos/wall.webp",
-  "heading": "Pictures that don’t need play",
-  "posts": {
-   "heading": "Posts",
-   "text": "One idea per post, drawn for the way your customers talk.",
-   "list": [
-    "/src/assets/posts/zara-hot-air-balloon-cup.webp",
-    "/src/assets/posts/harrow-house-the-cup-in-the-hills.webp",
-    "/src/assets/posts/rebecaa-lee-the-milk-splash.webp",
-    "/src/assets/posts/monroe-get-a-grip-on-safety.webp",
-    "/src/assets/posts/bing-chun-something-cool-is-bubbling.webp",
-    "/src/assets/posts/zara-the-avurudu-table.webp",
-    "/src/assets/posts/macbertan-the-wrecking-ball-test.webp",
-    "/src/assets/posts/oceanfront-a-dip-with-a-view.webp"
-   ]
-  },
-  "banners": {
-   "heading": "Web banners",
-   "text": "One design, cut again for every space a website sells.",
-   "list": [
-    {
-     "name": "Wide",
-     "picture": "/src/assets/content/banner-leaderboard.webp"
-    },
-    {
-     "name": "Box",
-     "picture": "/src/assets/content/banner-rectangle.webp"
-    },
-    {
-     "name": "Tall",
-     "picture": "/src/assets/content/banner-half-page.webp"
-    },
-    {
-     "name": "Phone",
-     "picture": "/src/assets/content/banner-mobile.webp"
-    },
-    {
-     "name": "Square",
-     "picture": "/src/assets/content/banner-square.webp"
+  "header": {
+    "line1": "Make them",
+    "line2": "stop and",
+    "line3": "watch",
+    "tabs": {
+      "video": {
+        "name": "Video",
+        "says": "Wait, play that again."
+      },
+      "podcast": {
+        "name": "Podcast",
+        "says": "Shh, I’m listening."
+      },
+      "post": {
+        "name": "Post",
+        "says": "Sending this to Amma."
+      },
+      "hoarding": {
+        "name": "Hoarding",
+        "says": "I saw it from the bus!"
+      },
+      "pack": {
+        "name": "Pack",
+        "says": "I want that one."
+      }
     }
-   ]
   },
-  "stories": {
-   "heading": "Stories",
-   "text": "Full screen, one tap at a time.",
-   "list": [
-    "/src/assets/content/story-outbound.webp",
-    "/src/assets/content/story-cap.webp",
-    "/src/assets/content/story-galle.webp",
-    "/src/assets/content/story-backline.webp",
-    "/src/assets/content/story-rewards.webp"
-   ]
+  "videos": {
+    "photo": "/src/assets/photos/monitor.webp",
+    "heading": "Pick a kind of video",
+    "text": "A few seconds from films we made. Press one on the timeline.",
+    "kinds": [
+      {
+        "name": "Short form",
+        "text": "Reels, Shorts and TikToks that earn the next three seconds.",
+        "videos": [
+          {
+            "title": "Dress Dad Better",
+            "brand": "Calista",
+            "video": "/src/assets/videos/calista-dress-dad.mp4",
+            "from": 1
+          },
+          {
+            "title": "The placard walk",
+            "brand": "Bing Chun",
+            "video": "/src/assets/videos/bingchun-placards.mp4",
+            "from": 7
+          },
+          {
+            "title": "From tea estate to cup",
+            "brand": "Zara",
+            "video": "/src/assets/videos/zara-journey.mp4",
+            "from": 3
+          }
+        ]
+      },
+      {
+        "name": "Animation",
+        "text": "Mascots, packs and words that move, made without a shoot.",
+        "videos": [
+          {
+            "title": "We set the standards",
+            "brand": "Macbertan",
+            "video": "/src/assets/videos/anim-macbertan.mp4",
+            "from": 0.5
+          },
+          {
+            "title": "The firecracker",
+            "brand": "Zara",
+            "video": "/src/assets/videos/anim-zara-firecracker.mp4",
+            "from": 0.6
+          },
+          {
+            "title": "Bath time lotion",
+            "brand": "Rebecaa Lee",
+            "video": "/src/assets/videos/anim-rebecaa-lotion.mp4",
+            "from": 0.5
+          }
+        ]
+      },
+      {
+        "name": "Interviews",
+        "text": "Your people and your customers, in their own words.",
+        "videos": [
+          {
+            "title": "On site in Kohuwala",
+            "brand": "ICC",
+            "video": "/src/assets/videos/icc-site-interview.mp4",
+            "from": 2
+          },
+          {
+            "title": "Inside the shop",
+            "brand": "Calista",
+            "video": "/src/assets/videos/calista-shop-floor.mp4",
+            "from": 1
+          }
+        ]
+      },
+      {
+        "name": "Podcasts",
+        "text": "We film the full talk, then cut it into reels with captions.",
+        "videos": [
+          {
+            "title": "The host",
+            "brand": "ICC",
+            "video": "/src/assets/videos/icc-podcast-marina.mp4",
+            "from": 2.2
+          },
+          {
+            "title": "The guest",
+            "brand": "ICC",
+            "video": "/src/assets/videos/icc-podcast-guest.mp4",
+            "from": 1
+          },
+          {
+            "title": "The trailer",
+            "brand": "ICC",
+            "video": "/src/assets/videos/icc-podcast-trailer.mp4",
+            "from": 8
+          }
+        ]
+      },
+      {
+        "name": "Commercials",
+        "text": "Scripted, cast, filmed and finished.",
+        "videos": [
+          {
+            "title": "More Time Together",
+            "brand": "The Residencies",
+            "video": "/src/assets/videos/residencies-more-time.mp4",
+            "from": 11.5
+          },
+          {
+            "title": "The smooth shave",
+            "brand": "Black Knight",
+            "video": "/src/assets/videos/black-knight-shave.mp4",
+            "from": 14.5
+          }
+        ]
+      },
+      {
+        "name": "Product films",
+        "text": "Close enough to make people hungry.",
+        "videos": [
+          {
+            "title": "Strawberry splash",
+            "brand": "Berry Much",
+            "video": "/src/assets/videos/berry-strawberry-splash.mp4",
+            "from": 2.5
+          },
+          {
+            "title": "The can opener",
+            "brand": "Fireworks",
+            "video": "/src/assets/videos/fireworks-can-opener.mp4",
+            "from": 1.4
+          },
+          {
+            "title": "Blackberries up close",
+            "brand": "Berry Much",
+            "video": "/src/assets/videos/berry-blackberry.mp4",
+            "from": 7
+          }
+        ]
+      },
+      {
+        "name": "Recipes",
+        "text": "Your product at work in a real kitchen.",
+        "videos": [
+          {
+            "title": "Detox tea",
+            "brand": "Harrow House",
+            "video": "/src/assets/videos/harrow-detox-tea.mp4",
+            "from": 35
+          },
+          {
+            "title": "Breakfast bowl",
+            "brand": "Harrow House",
+            "video": "/src/assets/videos/harrow-breakfast-bowl.mp4",
+            "from": 47
+          },
+          {
+            "title": "Peanut milkshake",
+            "brand": "Harrow House",
+            "video": "/src/assets/videos/harrow-peanut-milkshake.mp4",
+            "from": 37.5
+          }
+        ]
+      },
+      {
+        "name": "Property",
+        "text": "Buildings from the air, and rooms people can picture living in.",
+        "videos": [
+          {
+            "title": "Colombo from above",
+            "brand": "Oceanfront",
+            "video": "/src/assets/videos/oceanfront-coast.mp4",
+            "from": 0.4
+          },
+          {
+            "title": "The lounge",
+            "brand": "The Residencies",
+            "video": "/src/assets/videos/residencies-lounge.mp4",
+            "from": 5
+          }
+        ]
+      }
+    ]
   },
-  "moving": {
-   "heading": "Moving posts",
-   "text": "A few seconds of motion, on a loop.",
-   "videos": [
-    {
-     "title": "Hot chocolate",
-     "brand": "Zara",
-     "video": "/src/assets/videos/anim-zara-chocolate.mp4",
-     "from": 1.5
+  "film": {
+    "heading": "Drawn first. Then filmed.",
+    "text": "We draw every scene before the camera comes out, so you see the film before you approve it. Drag the line.",
+    "credit": "More Time Together, a film for The Residencies Kohuwala",
+    "scenes": [
+      {
+        "name": "Waking up",
+        "drawing": "/src/assets/content/draw-wake.webp",
+        "video": "/src/assets/videos/residencies-more-time.mp4",
+        "from": 3.2
+      },
+      {
+        "name": "Out the door",
+        "drawing": "/src/assets/content/draw-door.webp",
+        "video": "/src/assets/videos/residencies-more-time.mp4",
+        "from": 16.2
+      },
+      {
+        "name": "Cooking",
+        "drawing": "/src/assets/content/draw-cook.webp",
+        "video": "/src/assets/videos/residencies-more-time.mp4",
+        "from": 31
+      },
+      {
+        "name": "Sunset",
+        "drawing": "/src/assets/content/draw-sunset.webp",
+        "video": "/src/assets/videos/residencies-more-time.mp4",
+        "from": 48.5
+      }
+    ]
+  },
+  "graphics": {
+    "photo": "/src/assets/photos/wall.webp",
+    "heading": "Pictures that don’t need play",
+    "posts": {
+      "heading": "Posts",
+      "text": "One idea per post, drawn for the way your customers talk.",
+      "list": [
+        "/src/assets/posts/zara-hot-air-balloon-cup.webp",
+        "/src/assets/posts/harrow-house-the-cup-in-the-hills.webp",
+        "/src/assets/posts/rebecaa-lee-the-milk-splash.webp",
+        "/src/assets/posts/monroe-get-a-grip-on-safety.webp",
+        "/src/assets/posts/bing-chun-something-cool-is-bubbling.webp",
+        "/src/assets/posts/zara-the-avurudu-table.webp",
+        "/src/assets/posts/macbertan-the-wrecking-ball-test.webp",
+        "/src/assets/posts/oceanfront-a-dip-with-a-view.webp"
+      ]
     },
-    {
-     "title": "Break the glass",
-     "brand": "Berry Much",
-     "video": "/src/assets/videos/anim-berry-emergency.mp4",
-     "from": 0.6
+    "banners": {
+      "heading": "Web banners",
+      "text": "One design, cut again for every space a website sells.",
+      "list": [
+        {
+          "name": "Wide",
+          "picture": "/src/assets/content/banner-leaderboard.webp"
+        },
+        {
+          "name": "Box",
+          "picture": "/src/assets/content/banner-rectangle.webp"
+        },
+        {
+          "name": "Tall",
+          "picture": "/src/assets/content/banner-half-page.webp"
+        },
+        {
+          "name": "Phone",
+          "picture": "/src/assets/content/banner-mobile.webp"
+        },
+        {
+          "name": "Square",
+          "picture": "/src/assets/content/banner-square.webp"
+        }
+      ]
+    },
+    "stories": {
+      "heading": "Stories",
+      "text": "Full screen, one tap at a time.",
+      "list": [
+        "/src/assets/content/story-outbound.webp",
+        "/src/assets/content/story-cap.webp",
+        "/src/assets/content/story-galle.webp",
+        "/src/assets/content/story-backline.webp",
+        "/src/assets/content/story-rewards.webp"
+      ]
+    },
+    "moving": {
+      "heading": "Moving posts",
+      "text": "A few seconds of motion, on a loop.",
+      "videos": [
+        {
+          "title": "Hot chocolate",
+          "brand": "Zara",
+          "video": "/src/assets/videos/anim-zara-chocolate.mp4",
+          "from": 1.5
+        },
+        {
+          "title": "Break the glass",
+          "brand": "Berry Much",
+          "video": "/src/assets/videos/anim-berry-emergency.mp4",
+          "from": 0.6
+        }
+      ]
+    },
+    "languages": {
+      "heading": "Three languages",
+      "text": "The same product, written for each reader.",
+      "sinhala": "/src/assets/content/macbertan-sinhala.webp",
+      "tamil": "/src/assets/content/macbertan-tamil.webp",
+      "english": "/src/assets/content/macbertan-english.webp"
     }
-   ]
   },
-  "languages": {
-   "heading": "Three languages",
-   "text": "The same product, written for each reader.",
-   "sinhala": "/src/assets/content/macbertan-sinhala.webp",
-   "tamil": "/src/assets/content/macbertan-tamil.webp",
-   "english": "/src/assets/content/macbertan-english.webp"
+  "branding": {
+    "photo": "/src/assets/photos/colombo.webp",
+    "heading": "Now make it big",
+    "text": "Pick a design and put it up over Colombo.",
+    "note": "A mock-up. Our designs, placed on a drawn hoarding.",
+    "hoardings": [
+      {
+        "name": "Monroe",
+        "picture": "/src/assets/content/monroe-hoarding.webp"
+      },
+      {
+        "name": "Bing Chun",
+        "picture": "/src/assets/posts/bing-chun-but-where.webp"
+      },
+      {
+        "name": "Zara",
+        "picture": "/src/assets/posts/zara-your-turn-on-the-bus.webp"
+      },
+      {
+        "name": "Macbertan",
+        "picture": "/src/assets/posts/macbertan-trusted-by-experts.webp"
+      },
+      {
+        "name": "The Residencies",
+        "picture": "/src/assets/posts/the-residencies-above-the-skyline.webp"
+      }
+    ]
+  },
+  "table": {
+    "photo": "/src/assets/photos/wood.webp",
+    "heading": "And everything they can hold",
+    "card": {
+      "heading": "Loyalty cards",
+      "text": "Press it to turn it over.",
+      "front": "/src/assets/content/bing-card-front.webp",
+      "back": "/src/assets/content/bing-card-back.webp"
+    },
+    "shirts": {
+      "heading": "T-shirts",
+      "text": "Slogans people pay to wear.",
+      "list": [
+        "/src/assets/content/tee-doubt.webp",
+        "/src/assets/content/tee-problem.webp",
+        "/src/assets/content/tee-wife.webp",
+        "/src/assets/content/tee-retired.webp"
+      ]
+    },
+    "packs": {
+      "heading": "Packaging",
+      "text": "Three directions for one bottle, so you can choose.",
+      "list": [
+        "/src/assets/content/pack-white.webp",
+        "/src/assets/content/pack-orange.webp",
+        "/src/assets/content/pack-dark.webp"
+      ]
+    },
+    "banner": {
+      "heading": "Shop banners",
+      "text": "For the door, the counter and the event.",
+      "picture": "/src/assets/content/calista-standee.webp"
+    },
+    "vouchers": {
+      "heading": "Vouchers",
+      "text": "A reason to come back.",
+      "picture": "/src/assets/content/bing-vouchers.webp"
+    }
+  },
+  "order": {
+    "heading": "Tell us what to make",
+    "things": [
+      "short videos",
+      "an animation",
+      "an interview",
+      "a podcast",
+      "a commercial",
+      "posts for social media",
+      "web banners",
+      "a hoarding",
+      "packaging",
+      "a full set of everything"
+    ],
+    "reasons": [
+      "a new product",
+      "a shop opening",
+      "an event",
+      "a festival season",
+      "our social media pages",
+      "a whole new brand"
+    ]
+  },
+  "answers": {
+    "heading": "Before we start filming",
+    "list": [
+      {
+        "question": "What kind of content do you make?",
+        "answer": "Short videos, animation, interviews, podcasts, commercials, product films, recipes and property films. We also design posts, web banners, hoardings, logos and packaging."
+      },
+      {
+        "question": "Will I see the film before it’s shot?",
+        "answer": "Yes. We draw every scene before the camera comes out, so you see the film before you approve it."
+      },
+      {
+        "question": "Can one shoot be used in more than one place?",
+        "answer": "Yes. The same shoot can be cut into a reel, a post, a TV commercial and a hoarding."
+      },
+      {
+        "question": "Can you post it for us too?",
+        "answer": "Yes. Our social media team can plan it, post it and answer the comments."
+      }
+    ]
+  },
+  "end": {
+    "photo": "/src/assets/photos/end-kitchen.webp",
+    "heading": "Good content needs somewhere to go"
+  },
+  "google": {
+    "title": "Content creation and video production in Sri Lanka | Sales Capital",
+    "description": "Reels, animation, interviews, podcasts, commercials, social media posts, web banners, hoardings and packaging, all made by one team in Colombo."
   }
- },
- "branding": {
-  "photo": "/src/assets/photos/colombo.webp",
-  "heading": "Now make it big",
-  "text": "Pick a design and put it up over Colombo.",
-  "note": "A mock-up. Our designs, placed on a drawn hoarding.",
-  "hoardings": [
-   {
-    "name": "Monroe",
-    "picture": "/src/assets/content/monroe-hoarding.webp"
-   },
-   {
-    "name": "Bing Chun",
-    "picture": "/src/assets/posts/bing-chun-but-where.webp"
-   },
-   {
-    "name": "Zara",
-    "picture": "/src/assets/posts/zara-your-turn-on-the-bus.webp"
-   },
-   {
-    "name": "Macbertan",
-    "picture": "/src/assets/posts/macbertan-trusted-by-experts.webp"
-   },
-   {
-    "name": "The Residencies",
-    "picture": "/src/assets/posts/the-residencies-above-the-skyline.webp"
-   }
-  ]
- },
- "table": {
-  "photo": "/src/assets/photos/wood.webp",
-  "heading": "And everything they can hold",
-  "card": {
-   "heading": "Loyalty cards",
-   "text": "Press it to turn it over.",
-   "front": "/src/assets/content/bing-card-front.webp",
-   "back": "/src/assets/content/bing-card-back.webp"
-  },
-  "shirts": {
-   "heading": "T-shirts",
-   "text": "Slogans people pay to wear.",
-   "list": [
-    "/src/assets/content/tee-doubt.webp",
-    "/src/assets/content/tee-problem.webp",
-    "/src/assets/content/tee-wife.webp",
-    "/src/assets/content/tee-retired.webp"
-   ]
-  },
-  "packs": {
-   "heading": "Packaging",
-   "text": "Three directions for one bottle, so you can choose.",
-   "list": [
-    "/src/assets/content/pack-white.webp",
-    "/src/assets/content/pack-orange.webp",
-    "/src/assets/content/pack-dark.webp"
-   ]
-  },
-  "banner": {
-   "heading": "Shop banners",
-   "text": "For the door, the counter and the event.",
-   "picture": "/src/assets/content/calista-standee.webp"
-  },
-  "vouchers": {
-   "heading": "Vouchers",
-   "text": "A reason to come back.",
-   "picture": "/src/assets/content/bing-vouchers.webp"
-  }
- },
- "order": {
-  "heading": "Tell us what to make",
-  "things": [
-   "short videos",
-   "an animation",
-   "an interview",
-   "a podcast",
-   "a commercial",
-   "posts for social media",
-   "web banners",
-   "a hoarding",
-   "packaging",
-   "a full set of everything"
-  ],
-  "reasons": [
-   "a new product",
-   "a shop opening",
-   "an event",
-   "a festival season",
-   "our social media pages",
-   "a whole new brand"
-  ]
- },
- "end": {
-  "photo": "/src/assets/photos/end-kitchen.webp",
-  "heading": "Good content needs somewhere to go"
- },
- "google": {
-  "title": "Content development in Sri Lanka | Sales Capital",
-  "description": "Short form videos, animation, interviews, podcasts, commercials, posts, web banners, hoardings and packaging, all made by one team in Colombo."
- }
 }

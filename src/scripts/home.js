@@ -6,12 +6,12 @@ import {headline} from './headline.js';
 import {rail} from './rail.js';
 import {nav} from './nav.js';
 import {soon} from './soon.js';
-import {leave} from './leave.js';
+import {leave} from './leave.js';import {seen} from './ahead.js';
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 // add ?calm to the address to see the version for people who have animation turned off
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches||location.search==='?calm';if(calm)document.documentElement.classList.add('calm');
 // the opening waits for the headline font, but never longer than 0.8 seconds
-Promise.race([document.fonts.load('700 100px "Gemunu Libre"','grow'),new Promise(r=>setTimeout(r,800))]).catch(()=>{}).then(()=>{tower(gsap,calm,headline(gsap,calm));$('.hero').classList.add('go')});
+Promise.race([document.fonts.load('700 100px "Gemunu Libre"','grow'),new Promise(r=>setTimeout(r,800))]).catch(()=>{}).then(seen).then(()=>{tower(gsap,calm,headline(gsap,calm));$('.hero').classList.add('go')});
 nav(gsap,calm);toys(gsap,calm);rail(gsap,calm);
 const draw=line(calm);
 // characters move only while they are on screen

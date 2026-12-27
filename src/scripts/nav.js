@@ -1,5 +1,7 @@
 // The peacock walks to the word you point at. On Services and Our work it jumps down, opens its tail and the menu fans out. Move away and it all folds back.
+import {late as stills} from './late.js';import {ahead} from './ahead.js';
 export function nav(gsap,calm){
+ stills();ahead();
  const $=s=>document.querySelector(s),hd=$('#hd'),sheet=$('#menu'),mb=$('#mb'),wk=$('#wk'),box=wk.firstElementChild,big=$('#big-pk').firstElementChild,links=[...hd.querySelectorAll('.navbar nav>a')],menus=links.filter(a=>a.dataset.menu),small=()=>innerWidth<900;
  let open=null,late,tail,step,home=links.find(a=>[a.dataset.menu,a.dataset.sec].includes(document.body.dataset.at||'-'))||links[0],y0=0;
  // the small peacock on the bar

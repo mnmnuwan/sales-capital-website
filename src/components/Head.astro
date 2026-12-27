@@ -1,0 +1,14 @@
+---
+// What Google, WhatsApp and Facebook read about a page: title, description, its one true address, the picture shown when a link is shared, and facts about the company.
+// kind: home, service, work or page. name = the short name of the page. qa = the questions on the page, if it has any
+import {TEL,EMAIL,ADDRESS,MAP,SOCIAL} from '../config.js';
+const {title,description,colour,kind='page',name,qa=[],share='home'}=Astro.props,base=Astro.site.origin,path=Astro.url.pathname.replace(/index\.html$|\.html$/,'').replace(/\/?$/,'/'),url=base+path,img=`${base}/share/${share}.jpg`;
+const [street,city]=ADDRESS.split(/,\s*/),id=base+'/#business',graph=[
+ {'@type':'ProfessionalService','@id':id,name:'Sales Capital',legalName:'Sales Capital (Pvt) Ltd',description:'Digital marketing agency in Colombo, Sri Lanka: social media management, content, web development, call centre and CRM, activations and paid media.',url:base+'/',logo:base+'/share/logo.png',image:base+'/share/home.jpg',telephone:TEL,email:EMAIL,address:{'@type':'PostalAddress',streetAddress:street,addressLocality:city,postalCode:'00500',addressCountry:'LK'},hasMap:MAP,areaServed:{'@type':'Country',name:'Sri Lanka'},sameAs:SOCIAL.map(s=>s[1])},
+ {'@type':'WebSite','@id':base+'/#website',name:'Sales Capital',url:base+'/',inLanguage:'en',publisher:{'@id':id}},
+ {'@type':'WebPage','@id':url,url,name:title,description,isPartOf:{'@id':base+'/#website'},about:{'@id':id},inLanguage:'en'}];
+if(kind==='service')graph.push({'@type':'Service',name,serviceType:name,description,url,provider:{'@id':id},areaServed:{'@type':'Country',name:'Sri Lanka'}});
+if(kind!=='home')graph.push({'@type':'BreadcrumbList',itemListElement:[['Home',base+'/'],[name||title,url]].map(([n,item],i)=>({'@type':'ListItem',position:i+1,name:n,item}))});
+if(qa.length)graph.push({'@type':'FAQPage','@id':url+'#answers',mainEntity:qa.map(q=>({'@type':'Question',name:q.question,acceptedAnswer:{'@type':'Answer',text:q.answer}}))});
+---
+<title>{title}</title><meta name="description" content={description}><link rel="canonical" href={url}><meta property="og:type" content="website"><meta property="og:site_name" content="Sales Capital"><meta property="og:locale" content="en_GB"><meta property="og:url" content={url}><meta property="og:title" content={title}><meta property="og:description" content={description}><meta property="og:image" content={img}><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content={colour}><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.png" type="image/png" sizes="96x96"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><script type="application/ld+json" is:inline set:html={JSON.stringify({'@context':'https://schema.org','@graph':graph}).replace(/</g,'\\u003c')}></script>

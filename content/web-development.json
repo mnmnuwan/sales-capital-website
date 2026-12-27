@@ -1,7 +1,7 @@
 {
   "google": {
-    "title": "Website development and SEO in Sri Lanka | Sales Capital",
-    "description": "Fly through seven websites we built, tick what yours should do, and see the six steps we take to help people find it on Google."
+    "title": "Web development agency in Sri Lanka | Sales Capital",
+    "description": "We design and build company websites, online shops and web apps in Colombo, with SEO so people can find them. Fly through seven websites we built."
   },
   "header": {
     "line1": "Websites",
@@ -374,6 +374,27 @@
       ]
     },
     "button": "Ask us about SEO"
+  },
+  "answers": {
+    "heading": "Before you build a website",
+    "list": [
+      {
+        "question": "What kind of websites do you build?",
+        "answer": "Company websites, online shops, booking pages, property websites and web apps."
+      },
+      {
+        "question": "Will it work on a phone?",
+        "answer": "Yes. We build for the phone and the computer together, because many of your visitors will come on a phone."
+      },
+      {
+        "question": "Can you write the words and take the pictures?",
+        "answer": "Yes. Our own content team does both, so the website isn’t waiting for them."
+      },
+      {
+        "question": "Will people find it on Google?",
+        "answer": "We build it so Google can read it. SEO is a service of its own, and it helps you climb the results month by month."
+      }
+    ]
   },
   "end": {
     "photo": "/src/assets/photos/end.webp",

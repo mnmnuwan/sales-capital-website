@@ -1,5 +1,5 @@
 ---
-// TALK TO US. Words and photos: content/contact.json. Number, WhatsApp, address and map link: content/settings.json
+import Head from '../components/Head.astro';// TALK TO US. Words and photos: content/contact.json. Number, WhatsApp, address and map link: content/settings.json
 import Early from '../components/Early.astro';import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
 import '../characters/cast.css';import '../styles/home.css';import '../styles/web.css';import '../styles/talk.css';
 import {PAGES_READY,PHONE,TEL,ADDRESS,MAP,wa} from '../config.js';
@@ -7,7 +7,7 @@ import Nav from '../components/Nav.astro';import DoorHero from '../components/Do
 import S from '../../content/contact.json';const {title:t,description:d}=S.google,cut=ADDRESS.indexOf(','),street=cut<0?ADDRESS:ADDRESS.slice(0,cut),town=cut<0?'':ADDRESS.slice(cut+1).trim();
 ---
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{t}</title><meta name="description" content={d}><meta property="og:title" content={t}><meta property="og:description" content={d}><meta name="theme-color" content="#161A40"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><Early/></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><Head title={t} description={d} colour="#161A40" name="Talk to us"/><Early/></head>
 <body data-ready={PAGES_READY.join(' ')} data-at="talk"><script is:inline>document.fonts.load('700 100px "Gemunu Libre"')</script><a class="skip" href="#main">Skip to the page</a>
 <Nav home="/"/>
 <main id="main"><DoorHero/>

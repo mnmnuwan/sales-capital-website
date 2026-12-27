@@ -12,4 +12,4 @@ export function leave(gsap,calm){
    l.animate({clipPath:[from,to],visibility:['visible','visible']},{duration:520,delay:i*75,easing:'cubic-bezier(.6,0,.2,1)',fill:'forwards'})});
   const n=document.createElement('b');n.className='goname';n.textContent=T.role;n.style.color=T.t;box.append(n);hd.append(box);const b=n.getBoundingClientRect(),dx=r.left+r.width/2-b.left-b.width/2,dy=r.top+r.height/2-b.top-b.height/2;
   n.animate({transform:[`translate(${dx}px,${dy}px) scale(${Math.min(.4,r.width/b.width)})`,'none']},{duration:540,delay:200,easing:'cubic-bezier(.5,0,.2,1)',fill:'both'});
-  setTimeout(()=>{location.href=a.href;setTimeout(clean,4000)},800)})}
+  setTimeout(()=>{location.href=a.href;setTimeout(clean,4000)},750)})}
