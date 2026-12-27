@@ -1,0 +1,1 @@
+import{r}from"./services.Bkgu7LmS.js";import{n,r as e,t}from"./leave.DhK_yose.js";var i=matchMedia(`(prefers-reduced-motion:reduce)`).matches||location.search===`?calm`;i&&document.documentElement.classList.add(`calm`),e(r,i),n(),t(r,i);

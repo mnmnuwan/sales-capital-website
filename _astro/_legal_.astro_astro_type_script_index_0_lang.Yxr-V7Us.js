@@ -1,1 +1,0 @@
-import{i,n,r,t}from"./leave.DCjh-3w1.js";var e=matchMedia(`(prefers-reduced-motion:reduce)`).matches||location.search===`?calm`;e&&document.documentElement.classList.add(`calm`),r(i,e),n(),t(i,e);
