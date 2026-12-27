@@ -1,0 +1,1 @@
+import"./legal.B5KyXpGL.js";
