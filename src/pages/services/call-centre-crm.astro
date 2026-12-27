@@ -32,7 +32,7 @@ const arrow='<svg viewBox="0 0 40 24" aria-hidden="true"><path d="M3 12H36M26 3L
 <div class="cc-scr" aria-live="polite">{keys.map((k,i)=><figure class:list={['cc-k',{on:i===0}]}><div><img src={i===0?k.s.big:undefined} data-src={k.s.big} data-set={k.s.set} width={k.s.w} height={k.s.h} alt="" loading="lazy" decoding="async"><b>“{k.caller}”</b></div><figcaption><h3>{k.name}</h3><p>{k.text}</p></figcaption></figure>)}<p class="cc-more">{U.more}</p></div></div></section>
 
 <section class="cc-f"><Pic class="cc-bg" src={F.photo}/><div class="in"><div class="cc-two"><div class="cc-film"><video data-src={film.src} data-poster={film.img} width={film.w} height={film.h} muted loop playsinline preload="none" aria-label="Our agents at work, a few silent seconds"></video><button class="cc-stop" aria-label="Pause the video"><svg viewBox="0 0 40 40" aria-hidden="true"><path class="pa" d="M11 8H17V32H11ZM23 8H29V32H23Z"/><path class="pl" d="M12 7L33 20L12 33Z"/></svg></button></div>
-<div><h2>{F.heading}</h2><ul class="cc-facts">{F.facts.map(f=><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 17L13 25L27 7"/></svg>{f}</li>)}</ul></div></div>
+<div><h2>{F.heading}</h2><ul class="cc-facts">{F.facts.map(f=><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 17L13 25L27 7"/></svg>{f}</li>)}</ul><p class="cc-main">{F.main.text} <a href={F.main.address} target="_blank" rel="noopener">{F.main.link}</a></p></div></div>
 <ol class="cc-steps">{F.steps.map((s,i)=><li><b>{i+1}</b><span>{s}</span></li>)}</ol>
 <div class="cc-quotes">{F.quotes.map(q=><blockquote><p>{q.text}</p><cite>{q.name}</cite></blockquote>)}</div></div></section>
 

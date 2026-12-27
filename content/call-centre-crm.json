@@ -167,7 +167,12 @@
         "text": "The team has been responsive and consistent in handling customer calls.",
         "name": "Dinesh Perera"
       }
-    ]
+    ],
+    "main": {
+      "text": "Need a full call centre for your company?",
+      "link": "Visit our call centre website",
+      "address": "https://www.salescapital.net/"
+    }
   },
   "crack": {
     "heading": "Leads fall through the cracks",
@@ -307,7 +312,7 @@
     "heading": "Need more leads to call?"
   },
   "google": {
-    "title": "Call centre and CRM services in Sri Lanka | Sales Capital",
-    "description": "Our agents in Colombo qualify your leads and answer your customers in English, Sinhala and Tamil. A CRM is built into our packages, so every lead gets a follow-up."
+    "title": "CRM and lead follow-up for marketing in Sri Lanka | Sales Capital",
+    "description": "We call the leads your marketing brings in, find the ones ready to buy, and keep every one in a CRM with a follow-up. In English, Sinhala and Tamil."
   }
 }
