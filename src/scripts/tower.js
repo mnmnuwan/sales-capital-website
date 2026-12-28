@@ -6,7 +6,10 @@ export function tower(gsap,calm,head){
  const bh=()=>P[0].offsetHeight/.96;
  const talk=i=>{pb.classList.remove('hint');pk.classList.remove('talk');C.forEach((c,j)=>c.classList.toggle('talk',i===j));clearTimeout(tk);say.textContent=P[i].dataset.say;const who=C[i];who.classList.add('talk');tk=setTimeout(()=>who.classList.remove('talk'),2800);if(!calm)gsap.fromTo(C[i].children[1],{y:0},{y:-26,duration:.2,yoyo:true,repeat:3,ease:'power2.out',overwrite:true})};
  const show=v=>pk.classList.toggle('pk-on',v);
- if(calm)show(true);else{const h=innerHeight;tl=gsap.timeline({onComplete:()=>show(true)});order.forEach((i,n)=>tl.from(P[i],{y:-h,rotation:n%2?14:-14,duration:.62,ease:'bounce.out'},.15+n*.13));tl.from(pk,{y:-h,duration:.7,ease:'bounce.out'},1.35);tl.from([...document.querySelectorAll('#crew>div')],{y:220,duration:.5,stagger:.07,ease:'back.out(1.5)'},.35)}
+ if(calm)show(true);else{const h=innerHeight;tl=gsap.timeline({onComplete:()=>show(true)});
+  // the opening: the words, buttons and characters come in together, once; the services are set down one by one, then the peacock
+  tl.from(['.hero .tx','#crew'],{y:28,opacity:0,duration:.7,ease:'power2.out',clearProps:'transform,opacity'},0);
+  order.forEach((i,n)=>tl.from(P[i],{y:-h,duration:.85,ease:'power3.out'},.4+n*.3));tl.from(pk,{y:-h,duration:.9,ease:'power3.out'},.4+N*.3)}
  const pull=i=>{if(tl)tl.progress(1);t.classList.add('used');talk(i);const n=order.indexOf(i);if(calm){order.splice(n,1);order.push(i);put();return}
   const b=bh(),p=P[i],up=order.slice(n+1);show(false);p.style.zIndex=2;head.sag();
   tl=gsap.timeline({onComplete:()=>{p.style.zIndex='';show(true)}});
