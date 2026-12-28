@@ -2,7 +2,8 @@
   "google": {"title": "Sales Capital | One agency for all of it", "description": "Social media, content, websites, a call centre, activations and paid media from one team. Results in 3 months, or we work free until we get there."},
   "header": {"label": "Full stack digital agency", "button": "Talk to us"},
   "street": {
-    "heading": "Switch on your brand", "text": "Each service lights up one part of the street. They all run from one place.", "ask": "Put your brand on the street", "listHeading": "What’s behind each switch", "listText": "Start with one or two. Each new service makes the others work harder.",
+    "heading": "Switch on your brand", "text": "Each service lights up one part of the street. They all run from one place.", "ask": "Put your brand on the street", "listHeading": "Every service has its own people", "listText": "Start with one or two. Your account manager learns your business once, then brings in the right people.",
+    "people": "Who looks after it",
     "dark": {"title": "The street is dark.", "text": "Your brand is here, but nobody can see it."}, "lit": {"title": "Now the whole street can see your brand.", "text": "Six services, all from Sales Capital."},
     "services": {
       "social": {"on": "People are talking about you.", "off": "The phones go dark and people stop talking about you.", "photo": "/src/assets/work/zara-heart.webp", "client": "Zara"},
@@ -13,7 +14,7 @@
       "ads": {"on": "New customers see you across the city.", "off": "The billboard is blank, so new customers don’t know you’re here.", "photo": "/src/assets/content/monroe-hoarding.webp", "client": "Monroe"}
     }
   },
-  "team": {"heading": "Your marketing needs a pit crew", "text": "You drive. Six teams get your campaign ready at the same time.", "tap": "Tap anyone to see what happens when they’re missing.", "ask": "See the pit stop without:"},
+  "team": {"heading": "Your marketing needs a pit crew", "text": "You drive. Six teams get your campaign ready at the same time.", "tap": "Tap anyone to see what happens when they’re missing."},
   "guarantee": {"text": "We agree the result with you before we set off. Then we stay on the road until you arrive.", "stepsHeading": "How our promise works"},
   "back": {
     "heading": "You get back far more than you bring", "text": "You come to us with one thing. This is what we turn it into.",

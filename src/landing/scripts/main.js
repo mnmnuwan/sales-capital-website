@@ -15,7 +15,9 @@ gsap.registerPlugin(ScrollTrigger,ScrollSmoother);
 ScrollTrigger.config({ignoreMobileResize:true});
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 // far = how far you scroll through each scene on a computer, in screens. secs = how long it plays on a phone
-const scenes=[{m:street,el:$('#services'),next:$('.ls'),door:'zt-st',far:2,secs:3.4},{m:pit,el:$('#team'),next:$('.crw'),door:'ps-dc',far:2,secs:3.8},{m:ride,el:$('#guarantee'),next:$('.how').parentNode,door:'zt-rd',far:2.3,secs:4.6},{m:score,el:$('#results'),next:$('.card'),door:'zt-sc',far:2.6,secs:4.4}];
+// next = the part it zooms into, door = the opening it zooms through. A scene without them simply scrolls on
+const flat={draw(){},clear(){},redrawn(){}};
+const scenes=[{m:street,el:$('#services'),next:$('.ls'),door:'zt-st',far:2,secs:3.4},{m:pit,el:$('#team'),far:2,secs:3.8},{m:ride,el:$('#guarantee'),next:$('.how').parentNode,door:'zt-rd',far:2.3,secs:4.6},{m:score,el:$('#results'),next:$('.card'),door:'zt-sc',far:2.6,secs:4.4}];
 scenes.forEach(s=>s.m.init());cards();hero.name();hero.assemble();crew(gsap);
 let smoother=null,pinned=false;
 const settle=s=>{for(let i=0;i<60;i++)s.m.tick(.2)};
@@ -27,9 +29,9 @@ mm.add({ok:'(prefers-reduced-motion:no-preference) and (min-height:540px)',wide:
  if(ok&&wide)smoother=ScrollSmoother.create({smooth:1.1,effects:false});
  if(ok)hero.dive(wide);
  if(ok)document.documentElement.classList.add('zoom');
- if(ok)scenes.forEach(s=>{const far=s.far,ZL=1.35,DW=.12;s.part=far/(far+ZL);s.z=makeZoom(s,wide);s.phone=!wide;if(!wide)phone.add(s);else{
+ if(ok)scenes.forEach(s=>{const far=s.far,ZL=s.next?1.35:.25,DW=.12;s.part=far/(far+ZL);s.z=s.next?makeZoom(s,wide):flat;s.phone=!wide;if(!wide)phone.add(s);else{
   // scroll = the scene, a short pause, then the zoom
-  s.zp=p=>(p*(far+ZL)-far-DW)/(ZL-DW);const run=x=>s.m.setP(Math.min(1,x.progress/s.part));s.st=ScrollTrigger.create({trigger:s.el,start:'top top',end:()=>'+='+innerHeight*(far+ZL),pin:true,anticipatePin:1,onUpdate:run,onRefresh:run})}
+  s.zp=p=>s.next?(p*(far+ZL)-far-DW)/(ZL-DW):0;const run=x=>s.m.setP(Math.min(1,x.progress/s.part));s.st=ScrollTrigger.create({trigger:s.el,start:'top top',end:()=>'+='+innerHeight*(far+ZL),pin:true,anticipatePin:1,onUpdate:run,onRefresh:run})}
   // phones show a strip below the scene when the address bar hides, so colour it to match
   const sp=s.el.parentNode;if(sp.classList.contains('pin-spacer'))sp.style.background=s.m===street?'#262B5C':'#1B1F3B'});
  return()=>{document.documentElement.classList.remove('dive','zoom');smoother=null;scenes.forEach(s=>{s.z?.clear();phone.remove(s);s.z=s.st=null})}});
@@ -43,8 +45,6 @@ const go=(y,fast,done)=>{stop();phone.pass();if(smoother&&!fast)trip=gsap.to(smo
 const topOf=el=>{const s=scenes.find(s=>s.el===el);if(s?.st)return s.st.start+1;const y=el.getBoundingClientRect().top+(smoother?smoother.scrollTop():scrollY);return Math.max(0,y-(el.matches('.hero,.stage')?0:$('.hd').offsetHeight-1))};
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a){const el=$(a.getAttribute('href'));if(!el)return;e.preventDefault();el.setAttribute('tabindex','-1');go(topOf(el),false,()=>el.focus({preventScroll:true}));history.replaceState(null,'',a.getAttribute('href'))}
  const o=e.target.closest('[data-o]');if(o){const s=scenes[0];if(s.st&&s.phone)phone.finish(s);go(s.st?s.phone?phone.restY(s):s.st.start+(s.st.end-s.st.start)*s.part-4:topOf(s.el),true);street.setP(1);if(street.state().off.length)$('#st-back').click();street.flip(o.dataset.o);if(!pinned)settle(s)}});
-// "See the pit stop without them"
-document.addEventListener('click',e=>{const r=e.target.closest('[data-r]');if(!r)return;const s=scenes[1];if(s.st&&s.phone)phone.finish(s);go(s.st?s.phone?phone.restY(s):s.st.start+(s.st.end-s.st.start)*s.part*.82:topOf(s.el),true);if(pit.state().gone.length)$('#ps-back').click();pit.away(+r.dataset.r);if(!pinned)settle(s)});
 document.fonts.ready.then(()=>ScrollTrigger.refresh());
 // the one form of the website is on this page. Its buttons scroll with the page's own smooth scroll, so this answers before lead.js does
 const box=$('#talk'),toForm=$('#form');
