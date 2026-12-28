@@ -15,6 +15,6 @@ bell.addEventListener('click',ring);$('.dr-ring').addEventListener('click',ring)
 if(calm){h.classList.add('go');name.remove();show();gsap.set(door,{rotationY:74});h.style.setProperty('--lit',1)}
 else{h.classList.add('run');gsap.set(say,{autoAlpha:0,scale:0});
  opening(gsap,()=>{const pill=$('.pill'),b=name.getBoundingClientRect(),p=pill.getBoundingClientRect(),a=gsap.timeline();h.classList.add('go');
-  a.to(name,{x:p.left+p.width/2-b.left-b.width/2,y:p.top+p.height/2-b.top-b.height/2,scale:p.width/b.width*.86,rotation:-3,duration:.5,ease:'power3.inOut'},.12).to(pill,{opacity:1,duration:.12},.52).to(name,{opacity:0,duration:.12},.54).add(()=>name.remove(),.7)
+  a.to(name,{x:p.left+p.width/2-b.left-b.width/2,y:p.top+p.height/2-b.top-b.height/2,scale:p.width/b.width*.86,duration:.5,ease:'power3.inOut'},.12).to(pill,{opacity:1,duration:.12},.52).to(name,{opacity:0,duration:.12},.54).add(()=>name.remove(),.7)
    .from('.dr-floor',{yPercent:100,duration:.45,ease:'power3.out'},.2).from('.dr-way',{y:()=>innerHeight,duration:.6,ease:'power3.out'},.3).from('.dr-a',{x:-90,opacity:0,duration:.5,ease:'back.out(1.5)'},.7).from('.dr-b',{x:90,opacity:0,duration:.5,ease:'back.out(1.5)'},.78).from('.dr-bt',{y:40,opacity:0,duration:.4,ease:'power3.out'},.9);
   open(a,1.25)})}

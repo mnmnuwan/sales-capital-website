@@ -3,7 +3,7 @@ import {GROUPS} from '../data.js';
 import H from '../../content/home.json';import {pic} from '../pictures.js';const B=H.brands;
 ---
 <section class="brands sx" id="brands" data-line="shelf"><div class="in">
-<span class="pill" style="--a:2deg">{B.label}</span><h2 data-up>{B.heading}</h2>
+<span class="pill">{B.label}</span><h2 data-up>{B.heading}</h2>
 <div class="flt" role="group" aria-label="Show brands by type">{GROUPS.map(([g,n],i)=><button data-g={g} aria-pressed={i?'false':'true'}>{n}</button>)}</div>
 <ul id="shelf">{B.logos.map(({name:n,logo,group:g})=>{const m=pic(logo),z=Math.sqrt(m.width/m.height);return <li data-g={g}><img src={m.src} width={m.width} height={m.height} alt={n} style={`--z:${Math.min(1.35,Math.max(.78,z)).toFixed(2)}`} loading="lazy"></li>})}</ul>
 <div class="qs">{B.quotes.map(({words:q,name:n,job:j},i)=><figure class={i?'q2':'q1'}><blockquote>“{q}”</blockquote><figcaption><b>{n}</b>{j}</figcaption></figure>)}</div></div></section>

@@ -1,6 +1,6 @@
 {
   "google": {"title": "Sales Capital | One agency for all of it", "description": "Social media, content, websites, a call centre, activations and paid media from one team. Results in 3 months, or we work free until we get there."},
-  "header": {"label": "Full stack digital agency", "text": "Results in 3 months, or we work free until we get there.", "button": "Talk to us"},
+  "header": {"label": "Full stack digital agency", "button": "Talk to us"},
   "street": {
     "heading": "Switch on your brand", "text": "Each service lights up one part of the street. They all run from one place.", "ask": "Put your brand on the street", "listHeading": "What’s behind each switch", "listText": "Start with one or two. Each new service makes the others work harder.",
     "dark": {"title": "The street is dark.", "text": "Your brand is here, but nobody can see it."}, "lit": {"title": "Now the whole street can see your brand.", "text": "Six services, all from Sales Capital."},

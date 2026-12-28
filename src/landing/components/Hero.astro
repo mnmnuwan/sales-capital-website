@@ -1,6 +1,5 @@
 ---
 import {put} from '../../characters/cast.js';
-import {bird} from '../../characters/peacock.js';
 import {wa} from '../../config.js';import {pic} from '../../pictures.js';import H from '../../../content/home.json';import P from '../../../content/landing-page.json';const T=P.header;
 import {A,B} from '../scenes/street-art.js';
 // the client logos of the home page, the best known first
@@ -14,8 +13,8 @@ const W=[['loud',22,118],['voice',82,116],['eye',142,116],['numbers',202,116],['
 const stars=[[-96,-88],[-62,-122],[-118,-40],[104,-72],[74,-116],[122,-22],[-128,6],[24,-138]];
 ---
 <section class="hero" id="top">
-<div class="in tp"><div class="tx"><span class="pill">{T.label}</span><h1><span>One agency</span> <span>for all of it.</span> <span class="l3">Results <i class="strut" aria-hidden="true"><b class="lv" set:html={bird("",{live:true})}/></i>guaranteed.</span></h1><p>{T.text}</p>
-<div class="cta"><a class="btn" href="#form" data-lead="">{T.button}</a><a class="btn rc-w" target="_blank" rel="noopener" href={wa()}>WhatsApp us</a></div></div>
+<div class="in tp"><div class="tx"><span class="pill">{T.label}</span><h1><span>One agency</span> <span>for all of it.</span> <span class="l3">Results guaranteed.</span></h1>
+<div class="cta"><a class="btn see" href="#form" data-lead="">{T.button}</a><a class="btn see" target="_blank" rel="noopener" href={wa()}>WhatsApp us</a></div></div>
 <div class="rb"><div class="sq" id="ring"><svg viewBox="-300 -300 600 600" role="img" aria-label="The Sales Capital logo ring, made of our six services: social media, content, web development, call centre and CRM, activations and promotions, and paid media. A shop with your brand on the sign is in the middle.">
 <defs><clipPath id="wn"><circle r="151"/></clipPath></defs>
 <circle class="air" r="418" fill="#FFF3CC"/><g class="orb lv" aria-hidden="true">{W.map(([k,a,h])=><g transform={`rotate(${a}) translate(0 -294)`}><g class="wk walk" set:html={put(k,h)}/></g>)}</g><circle class="dsc" r="296" fill="#fff"/><circle r="152" fill="#161A40"/>

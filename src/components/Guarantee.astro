@@ -3,7 +3,7 @@ import H from '../../content/home.json';const G=H.guarantee;
 import {bird} from '../characters/peacock.js';
 import {svg} from '../characters/cast.js';
 ---
-<section class="prom sx" id="guarantee" data-line="right"><div class="in"><div><span class="pill" style="--a:-2deg">{G.label}</span><h2 data-up>{G.heading}</h2>
+<section class="prom sx" id="guarantee" data-line="right"><div class="in"><div><span class="pill">{G.label}</span><h2 data-up>{G.heading}</h2>
 <ol class="how">{G.steps.map((s,i)=><li><b>{i+1}</b><div><h3>{s.title}</h3><p>{s.words}</p></div></li>)}</ol>
 <p class="nt">{G.note}</p></div>
 <div class="flip" id="flip"><p class="q">It’s month 3. Did we hit the number?</p><div class="tg" role="group" aria-label="Did we hit the number?"><button data-v="yes" aria-pressed="false">Yes</button><button data-v="no" aria-pressed="false">Not yet</button></div><div class="stg lv"><div class="s-p" aria-hidden="true" set:html={bird('',{live:true})}/><div class="s-g" aria-hidden="true" set:html={svg('guide')}/><div class="s-l" aria-hidden="true" set:html={svg('numbers')}/></div><p class="an" id="ans" role="status">Go on, pick one.</p></div>

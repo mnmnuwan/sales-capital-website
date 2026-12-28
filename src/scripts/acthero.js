@@ -15,7 +15,7 @@ export function acthero(gsap,calm){
  btn.addEventListener('click',()=>spin());
  const wake=()=>{h.classList.toggle('hush',!seen);if(seen&&!document.hidden)tl?.resume();else tl?.pause()};new IntersectionObserver(e=>{seen=e.at(-1).isIntersecting;wake()}).observe(h);document.addEventListener('visibilitychange',wake);
  const go=()=>{const pill=$('.pill'),n=name.getBoundingClientRect(),p=pill.getBoundingClientRect();h.classList.add('go');const t=gsap.timeline();
-  t.to(name,{x:p.left+p.width/2-n.left-n.width/2,y:p.top+p.height/2-n.top-n.height/2,scale:p.width/n.width*.86,rotation:-3,duration:.5,ease:'power3.inOut'},.12).to(pill,{opacity:1,duration:.12},.52).to(name,{opacity:0,duration:.12},.54).add(()=>name.remove(),.7);
+  t.to(name,{x:p.left+p.width/2-n.left-n.width/2,y:p.top+p.height/2-n.top-n.height/2,scale:p.width/n.width*.86,duration:.5,ease:'power3.inOut'},.12).to(pill,{opacity:1,duration:.12},.52).to(name,{opacity:0,duration:.12},.54).add(()=>name.remove(),.7);
   t.from($$('h1 span'),{y:90,opacity:0,duration:.5,stagger:.09,ease:'back.out(1.5)'},.46).from('.wb-tx .cta',{y:40,opacity:0,duration:.4,ease:'power3.out'},.95);
   t.from('.ah-floor',{yPercent:100,duration:.45,ease:'power3.out'},.35).from('.ah-stage',{y:()=>innerHeight*.95,duration:.7,ease:'back.out(1)'},.45).add(()=>spin(true),1.1)};
  opening(gsap,go)}

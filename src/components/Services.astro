@@ -6,7 +6,7 @@ const logo=[['#F9BC15','Yellow'],['#C9301F','Red'],['#2A3990','Blue'],['#1F7F3A'
 const crowd=Array.from({length:22},(_,i)=>i);const sk=['#8A5333','#A8693F','#6F4128','#B87A4E'],cl=['#F9BC15','#C9301F','#C3E3F4','#fff','#E3C4E6'];
 ---
 <section class="svc" id="services" aria-label="What we do">
-<div class="svh sx" data-line="intro"><div class="in"><span class="pill" style="--a:-3deg">{V.label}</span><h2 data-up>{V.heading}</h2></div></div>
+<div class="svh sx" data-line="intro"><div class="in"><span class="pill">{V.label}</span><h2 data-up>{V.heading}</h2></div></div>
 {TEAMS.map((t,i)=><article class={`pan sx p-${t.id}${i%2?' alt':''}`} id={t.id} data-line="pan" data-n={i} style={`--bg:${t.bg};--fg:${t.fg};--pl:${t.pill};--pt:${t.pt}`}><div class="in">
 <div class="ptx"><span class="pill">{t.role}</span><h2>{t.h}</h2><p class="lead">{t.p}</p><ul class="lks">{t.s.map(([n,s,d])=><li><a href={svc(s)} data-svc={s} data-name={n}><b>{n}</b><span>{d}</span><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M2 12H36M26 2L37 12L26 22"/></svg></a></li>)}</ul></div>
 <div class="toy">
