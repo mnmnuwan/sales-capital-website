@@ -1,0 +1,3 @@
+.pf{position:relative;background:#C3E3F4;color:#1B1F3B;padding:clamp(44px,5vw,72px) 0}.pf .in{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px clamp(28px,4vw,64px);align-items:center}
+.pf strong{font:700 clamp(72px,9vw,140px)/.86 "Gemunu Libre","Arial Narrow",sans-serif;color:#C9301F;white-space:nowrap}.pf p{font-size:clamp(20px,1.7vw,25px);line-height:1.4;font-weight:600;max-width:34ch;margin:0}
+@media(max-width:899px){.pf .in{grid-template-columns:minmax(0,1fr);justify-items:start}.pf strong{font-size:clamp(60px,18vw,120px)}}

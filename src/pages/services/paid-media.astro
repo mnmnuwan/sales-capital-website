@@ -1,5 +1,5 @@
 ---
-import Answers from '../../components/Answers.astro';import Head from '../../components/Head.astro';import Reach from '../../components/Reach.astro';
+import Answers from '../../components/Answers.astro';import Proof from '../../components/Proof.astro';import Head from '../../components/Head.astro';import Reach from '../../components/Reach.astro';
 // PAID MEDIA: what paid ads are, Meta, Google and TikTok. Words, pictures and videos: content/paid-media.json (change them on the editing screen)
 import Early from '../../components/Early.astro';import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
 import '../../characters/cast.css';import '../../styles/home.css';import '../../styles/web.css';import '../../styles/ads.css';
@@ -46,6 +46,7 @@ const arrow='<svg viewBox="0 0 40 24" aria-hidden="true"><path d="M3 12H36M26 3L
 <div class="pm-hook" aria-live="polite">{vids.map((v,i)=><div class:list={[{on:i===0}]}><h3>{v.title}</h3><p>{v.text}</p></div>)}</div></div>
 <p class="pm-note">{T.note}</p><h3 class="pm-vh">{T.valueHeading}</h3><ul class="pm-tl">{T.values.map(v=><li><h4>{v.name}</h4><p>{v.text}</p></li>)}</ul></div></section>
 
+<Proof page="paid-media"/>
 <Answers a={S.answers}/>
 
 <section class="wd-end" id="talk"><Pic class="wd-pic" src={S.end.photo}/><div class="in"><h2>{S.end.heading}</h2><nav class="wd-more" aria-label="Our other services">{TEAMS.filter(x=>x.id!=='ads').map((x,i)=><a href={`/services/${x.page}/`} data-svc={x.page+'-page'} data-name={x.role} style={`--c:${x.c};--t:${x.t};--q:${[-1.2,1,-.8,1.2,-1][i]}deg;--x:${[0,14,4,18,6][i]}px`}><b>{x.role}</b><Fragment set:html={arrow}/></a>)}</nav><Reach service="ads" msg={wa('Hello Sales Capital, I’d like to talk about paid ads for my brand.')}/></div></section>

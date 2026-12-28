@@ -1,0 +1,98 @@
+{
+  "header": {
+    "line1": "Real clients.",
+    "line2": "Real numbers.",
+    "text": "Every window is an apartment at The Residencies Kotte. The lit ones were sold within 18 months.",
+    "button": "See how we did it"
+  },
+  "stepsHeading": "What we did",
+  "cases": [
+    {
+      "id": "kotte",
+      "client": "The Residencies Kotte, by ICC",
+      "number": "60%",
+      "numberText": "of 232 apartments sold within 18 months",
+      "story": "When we took over, only the foundation was laid. Buyers had to choose a home, from about Rs 45 million, before they could walk through it. More than 10,000 leads came in, on a small budget that went mostly into ads.",
+      "steps": [
+        { "name": "Showed the home first", "text": "A website that let people see their apartment before it was built." },
+        { "name": "Found the buyers", "text": "Meta ads in three steps: get known, get people interested, get enquiries." },
+        { "name": "Stayed in sight", "text": "Google search, video and banner ads, shown again to people who had already looked." },
+        { "name": "Followed up", "text": "Every enquiry went into a CRM, and ready buyers went to ICC’s sales team." }
+      ],
+      "picture": "/src/assets/work/kotte.webp",
+      "photos": [],
+      "quote": { "text": "", "name": "", "job": "" }
+    },
+    {
+      "id": "safetykleen",
+      "client": "SafetyKleen, Europe",
+      "number": "57%+",
+      "numberText": "more leads and conversions in one year",
+      "story": "SafetyKleen rents and sells machine cleaning equipment. Its new customers come from search, in a small market with many competitors. We ran its Google ads in six of the countries it works in.",
+      "steps": [
+        { "name": "Chose every keyword", "text": "In a small market each one counts, so we bid with care and blocked searches that never buy." },
+        { "name": "Ran three kinds of ad", "text": "Google Search, Performance Max and Discovery." },
+        { "name": "Matched the page", "text": "Each group of searches led to a landing page that answered it." },
+        { "name": "Tracked the lead", "text": "A CRM showed which searches brought real customers." }
+      ],
+      "picture": "/src/assets/brands/safetykleen.webp",
+      "photos": [],
+      "quote": { "text": "", "name": "", "job": "" },
+      "search": "parts washer hire",
+      "searchLine": "Machine cleaning equipment for your workshop",
+      "searchNote": "An example search",
+      "countries": ["UK", "Germany", "France", "Italy", "Spain", "Portugal"]
+    },
+    {
+      "id": "berry-much",
+      "client": "Berry Much",
+      "number": "Rs 1 million",
+      "numberText": "in online sales in an average month",
+      "story": "Berry Much was a new brand, on the supermarket shelf next to one everybody knew. The budget had to make it known and sell online too. On average, every rupee spent on ads brings five back.",
+      "steps": [
+        { "name": "Made it known", "text": "Posts and campaigns that got people talking about berries." },
+        { "name": "Let people meet it", "text": "Small activations that put the brand in front of shoppers." },
+        { "name": "Opened the shop", "text": "An online store on Shopify that is easy to order from." },
+        { "name": "Filled the shop", "text": "Part of the budget brought people to the store and turned visits into orders." }
+      ],
+      "picture": "/src/assets/ready/berry-strawberry-splash.webp",
+      "photos": [],
+      "quote": { "text": "", "name": "", "job": "" }
+    },
+    {
+      "id": "monroe",
+      "client": "Monroe Australia",
+      "number": "6 million",
+      "numberText": "Australians reached, and about 3,000 people a day on the website",
+      "story": "Monroe makes shock absorbers. Repair shops, distributors and parts shops have to know it, and its website does the important job: find the right part for a vehicle, and where to order it.",
+      "steps": [
+        { "name": "Look after the website", "text": "It is where a visitor finds the part, so it has to work every day." },
+        { "name": "Run the social media", "text": "Posts for the trade that lead back to the website." },
+        { "name": "Reach the trade", "text": "Ads for repair shops, distributors and parts shops." },
+        { "name": "Reach the driver", "text": "Now car owners too, so they ask for Monroe by name." }
+      ],
+      "picture": "/src/assets/web/monroe-home.webp",
+      "photos": [],
+      "quote": { "text": "", "name": "", "job": "" },
+      "link": "https://monroe.com.au"
+    }
+  ],
+  "note": "Past results from our own campaigns. Yours will depend on your market, product and ad budget.",
+  "proofButton": "Read the story",
+  "proofs": [
+    { "page": "social-media", "case": "monroe", "number": "6 million", "text": "Australians reached for Monroe. We run its social media and bring people from it to the website." },
+    { "page": "content", "case": "kotte", "number": "60%", "text": "of 232 apartments sold within 18 months at The Residencies Kotte. Our videos and pictures showed the homes before they were built." },
+    { "page": "web-development", "case": "berry-much", "number": "Rs 1 million", "text": "in sales in an average month, from the online shop we built for Berry Much." },
+    { "page": "call-centre-crm", "case": "kotte", "number": "10,000+", "text": "leads for The Residencies Kotte. A CRM followed up every enquiry until the buyer was ready for the sales team." },
+    { "page": "activations", "case": "berry-much", "number": "Rs 1 million", "text": "in online sales in an average month for Berry Much. Small activations helped make a new brand known." },
+    { "page": "paid-media", "case": "safetykleen", "number": "57%+", "text": "more leads and conversions in one year for SafetyKleen, from Google ads we ran in six European countries." }
+  ],
+  "end": {
+    "photo": "/src/assets/photos/end.webp",
+    "heading": "What number should we put next to your name?"
+  },
+  "google": {
+    "title": "Case studies: results for real clients | Sales Capital",
+    "description": "How Sales Capital helped sell 60% of 232 apartments, raise SafetyKleen’s leads by 57%, and grow Berry Much and Monroe Australia online."
+  }
+}

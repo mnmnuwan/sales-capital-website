@@ -1,12 +1,12 @@
 ---
 import Head from './Head.astro';import Reach from './Reach.astro';
-// The frame round the three Our work pages: head, menu, ending and foot. The pages are in src/pages/work, their words in content/work-*.json
+// The frame round the Our work pages: head, menu, ending and foot. The pages are in src/pages/work, their words in content/work-*.json
 import Early from './Early.astro';import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
 import '../characters/cast.css';import '../styles/home.css';import '../styles/work.css';
 import {PAGES_READY,PHONE,TEL,wa} from '../config.js';import {WORKS,TEAMS} from '../data.js';import {sizes} from '../pictures.js';
 import Nav from './Nav.astro';import Foot from './Foot.astro';
 const {page,C}=Astro.props,me=WORKS.find(w=>w[1]===page),end=await sizes(C.end.photo,[900,2000]),{title:t,description:d}=C.google;
-const go=[...WORKS.filter(w=>w!==me).map(([n,s,,c,x])=>({n,u:`/work/${s}/`,k:'work-'+s,c,x})),...TEAMS.slice(0,3).map(x=>({n:x.role,u:`/services/${x.page}/`,k:x.page+'-page',c:x.c==='#FFFFFF'?'#F9BC15':x.c,x:x.t}))].filter((g,i,a)=>a.findIndex(q=>q.n===g.n)===i);
+const go=[...WORKS.filter(w=>w!==me).map(([n,s,,c,x])=>({n,u:`/work/${s}/`,k:'work-'+s,c,x})),...TEAMS.slice(0,3).map(x=>({n:x.role,u:`/services/${x.page}/`,k:x.page+'-page',c:x.c==='#FFFFFF'?'#F9BC15':x.c,x:x.t}))].filter((g,i,a)=>a.findIndex(q=>q.n===g.n)===i).slice(0,5);
 const msg=wa(`Hello Sales Capital, I saw your work (${me[0].toLowerCase()}) and I’d like to talk.`);
 ---
 <!doctype html>

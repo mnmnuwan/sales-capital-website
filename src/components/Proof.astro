@@ -1,0 +1,6 @@
+---
+// One client result on each service page, with a link to the full story. Words: "proofs" in content/work-cases.json
+import '../styles/proof.css';import C from '../../content/work-cases.json';
+const p=C.proofs.find(x=>x.page===Astro.props.page);
+---
+{p&&<section class="pf" aria-label="A client result"><div class="in"><strong>{p.number}</strong><p>{p.text}</p><a class="btn" href={`/work/case-studies/#${p.case}`}>{C.proofButton}</a></div></section>}

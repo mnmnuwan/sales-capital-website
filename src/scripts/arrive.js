@@ -7,7 +7,10 @@ export {gsap};
 export function arrive(build){
  nav(gsap,calm);soon();leave(gsap,calm);$$('.tail').forEach(e=>e.classList.remove('hush'));$$('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d)d.close()}));
  const h=$('.ow-hero'),name=$('.goname',h);new IntersectionObserver(e=>h.classList.toggle('hush',!e.at(-1).isIntersecting)).observe(h);
- if(calm){h.classList.add('go');name.remove();$$('.ow-pk',h).forEach(p=>p.classList.add('pk-on'));return}
+ // someone who comes straight to a part further down (like #kotte) sees it at once, without the big name over it
+ const part=location.hash.length>1&&document.getElementById(location.hash.slice(1));
+ if(part&&part!==h){const to=()=>part.scrollIntoView({behavior:'instant',block:'start'});to();addEventListener('load',to,{once:true})}
+ if(calm||part&&part!==h){h.classList.add('go');name.remove();$$('.ow-pk',h).forEach(p=>p.classList.add('pk-on'));return}
  h.classList.add('run');
  const go=()=>{const pill=$('.pill',h),n=name.getBoundingClientRect(),p=pill.getBoundingClientRect(),tl=gsap.timeline();h.classList.add('go');
   tl.to(name,{x:p.left+p.width/2-n.left-n.width/2,y:p.top+p.height/2-n.top-n.height/2,scale:p.width/n.width*.86,duration:.5,ease:'power3.inOut'},.12).to(pill,{opacity:1,duration:.12},.52).to(name,{opacity:0,duration:.12},.54).add(()=>name.remove(),.7)

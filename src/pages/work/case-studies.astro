@@ -1,0 +1,23 @@
+---
+// OUR WORK, CASE STUDIES: a building with one window for each apartment, then four client stories. Words: content/work-cases.json (change them on the editing screen)
+import WorkPage from '../../components/WorkPage.astro';import C from '../../../content/work-cases.json';import '../../styles/cases.css';
+import {bird} from '../../characters/peacock.js';import {sizes} from '../../pictures.js';
+// two towers, 116 windows each: 232 apartments, 139 sold. The lit ones are mixed up the same way every time
+const W=[0,1].flatMap(t=>Array.from({length:116},(_,i)=>i<4?{x:t*290+69+i*26,y:44}:{x:t*290+17+(i-4)%8*26,y:100+Math.floor((i-4)/8)*34}));
+let sd=7;const rnd=()=>(sd=sd*16807%2147483647)/2147483647;const sold=Math.round(W.length*.6),lit=new Set(W.map((_,i)=>[rnd(),i]).sort((a,b)=>a[0]-b[0]).slice(0,sold).map(x=>x[1]));
+const L=await Promise.all(C.cases.map(async c=>({...c,p:await sizes(c.picture,[480,960]),more:await Promise.all((c.photos||[]).filter(Boolean).map(x=>sizes(x.picture||x,[480,960,1400])))}))),arrow='<svg viewBox="0 0 40 24" aria-hidden="true"><path d="M3 12H36M26 3L36 12L26 21"/></svg>';
+---
+<WorkPage page="case-studies" C={C}>
+<section class="ow-hero cs-hero" id="top"><b class="goname" aria-hidden="true" style="color:#fff">Case studies</b><div class="in"><div class="ow-tx"><span class="pill">Case studies</span><h1><span>{C.header.line1}</span> <span>{C.header.line2}</span></h1><p class="lead">{C.header.text}</p><div class="cta"><a class="btn" href="#kotte">{C.header.button}</a></div></div>
+<div class="cs-st"><div class="ow-fl"></div><div class="cs-bd"><div class="ow-pk" set:html={bird('',{live:true})}/><svg viewBox="0 0 520 600" role="img" aria-label={`Two towers with ${W.length} windows, one for each apartment. ${sold} are lit, one for each apartment sold.`}><g id="rise">{[0,290].map(x=><g><rect x={x+55} y="28" width="120" height="60" fill="#161A40"/><rect x={x} y="82" width="230" height="518" fill="#161A40"/></g>)}{W.map(w=><rect x={w.x} y={w.y} width="15" height="21" fill="#4353BD"/>)}{W.map((w,i)=>lit.has(i)&&<rect class="lit" x={w.x} y={w.y} width="15" height="21" fill="#F9BC15"/>)}</g></svg></div></div></div></section>
+
+{L.map((c,i)=><section class={`cs cs-${i}`} id={c.id}><div class="in"><div class="cs-t"><div><h2>{c.client}</h2><strong>{c.number}</strong><p class="cs-w">{c.numberText}</p><p class="cs-s">{c.story}</p></div>
+{c.search?<div class="cs-g"><p class="cs-q">{c.search}<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="13" cy="13" r="9"/><path d="M20 20L29 29"/></svg></p><div class="cs-r"><img src={c.p.big} width={c.p.w} height={c.p.h} alt="" loading="lazy"><div><b>SafetyKleen</b><span>{c.searchLine}</span></div></div><i></i><i></i><p class="cs-n">{c.searchNote}</p><ul aria-label="Countries we handled">{c.countries.map(x=><li>{x}</li>)}</ul></div>
+:c.link?<a class="cs-p" href={c.link} target="_blank" rel="noopener"><img src={c.p.big} srcset={c.p.set} sizes="(max-width:899px) 100vw,600px" width={c.p.w} height={c.p.h} alt={`The ${c.client} website`} loading="lazy"><span>Visit the website</span></a>
+:<div class="cs-p"><img src={c.p.big} srcset={c.p.set} sizes="(max-width:899px) 100vw,520px" width={c.p.w} height={c.p.h} alt={c.client} loading="lazy"></div>}</div>
+<h3 class="cs-h">{C.stepsHeading}</h3><ol>{c.steps.map(s=><li><h4>{s.name}</h4><p>{s.text}</p></li>)}</ol>
+{/* extra pictures and the client's own words. Each shows once it is filled in on the editing screen */}
+{c.more.length>0&&<div class={`cs-m cs-m${c.more.length}`}>{c.more.map(x=><img src={x.big} srcset={x.set} sizes={c.more.length>1?'(max-width:899px) 100vw,560px':'100vw'} width={x.w} height={x.h} alt={`Our work for ${c.client}`} loading="lazy">)}</div>}
+{c.quote?.text&&<blockquote class="cs-b"><p>{c.quote.text}</p><footer><b>{c.quote.name}</b> {c.quote.job}</footer></blockquote>}{i===L.length-1&&<p class="cs-note">{C.note}</p>}</div></section>)}
+<script>import '../../scripts/cases.js';</script>
+</WorkPage>

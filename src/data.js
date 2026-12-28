@@ -13,7 +13,7 @@ export const TEAMS=[
 // the address of a service page. A # goes to a part of the page
 export const svc=s=>{const [p,h]=s.split('#');return `/services/${p}/${h?'#'+h:''}`};
 // OUR WORK in the menu: name, address (/work/<page>/), one line, colours, character ('' = the animation picture)
-export const WORKS=[['Social media content','social-media','Posts and stories people stop for','#C3E3F4','#1B1F3B','social'],['Video content','video','Reels, commercials and product films','#C9301F','#fff','eye'],['Animation','animation','Ideas that move','#8E278F','#fff','']];
+export const WORKS=[['Social media content','social-media','Posts and stories people stop for','#C3E3F4','#1B1F3B','social'],['Video content','video','Reels, commercials and product films','#C9301F','#fff','eye'],['Animation','animation','Ideas that move','#8E278F','#fff',''],['Case studies','case-studies','What it did for real clients','#2A3990','#fff','numbers']];
 // OUR TEAM page: the colour and name that fill the screen on the way in
 import TP from '../content/team.json';
 export const TEAMPAGE={role:TP.name,c:'#F9BC15',t:'#1B1F3B'};

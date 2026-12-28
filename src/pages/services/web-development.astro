@@ -1,5 +1,5 @@
 ---
-import Answers from '../../components/Answers.astro';import Head from '../../components/Head.astro';import Reach from '../../components/Reach.astro';
+import Answers from '../../components/Answers.astro';import Proof from '../../components/Proof.astro';import Head from '../../components/Head.astro';import Reach from '../../components/Reach.astro';
 // WEB DEVELOPMENT. Words and pictures: content/web-development.json (change them on the editing screen)
 import Early from '../../components/Early.astro';import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
 import '../../characters/cast.css';import '../../styles/home.css';import '../../styles/web.css';
@@ -33,6 +33,7 @@ const arrow='<svg viewBox="0 0 40 24" aria-hidden="true"><path d="M3 12H36M26 3L
 <section class="wd-needs" id="needs"><img class="wd-pic" src={wood.big} srcset={wood.set} sizes="100vw" width={wood.w} height={wood.h} alt="" loading="lazy"><div class="in"><div class="wd-paper"><h2>{S.needs.heading}</h2><p>{S.needs.text}</p><div class="wd-ticks">{needs.map((n,i)=><button data-n={i} aria-pressed={i===0?'true':'false'}><i set:html={tick}/>{n.n}</button>)}</div></div>
 <div class="wd-side"><div class="wd-proof" aria-live="polite"></div><div class="wd-send"><a class="btn" target="_blank" rel="noopener" href={wa()}>Send us this list</a><span></span></div></div></div></section>
 
+<Proof page="web-development"/>
 <Answers a={S.answers}/>
 
 <Seo/>

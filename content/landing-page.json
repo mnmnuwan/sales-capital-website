@@ -30,9 +30,10 @@
     "numbers": {"reached": 14, "leads": 65000, "orders": 48000, "back": 4.8, "sales": 120}
   },
   "clients": {
-    "heading": "Three clients, three scores",
-    "berry": {"name": "Berry Much", "job": "Online shop", "number": "Rs 700,000+", "text": "in online conversion value every month, at more than five rupees back for each rupee of ad spend."},
-    "safety": {"name": "SafetyKleen, Europe", "job": "Google Search ads", "number": "57%+", "text": "more leads and conversions."},
-    "kotte": {"name": "Residencies Kotte, by ICC", "job": "Meta, Google and YouTube", "number": "60%", "text": "of 232 apartments sold in 18 months."}
+    "heading": "Four clients, four scores",
+    "berry": {"name": "Berry Much", "job": "Online shop", "number": "Rs 1 million", "text": "in online sales in an average month, at five rupees back for each rupee of ad spend."},
+    "safety": {"name": "SafetyKleen, Europe", "job": "Google Search ads", "number": "57%+", "text": "more leads and conversions in one year."},
+    "kotte": {"name": "Residencies Kotte, by ICC", "job": "Meta, Google and YouTube", "number": "60%", "text": "of 232 apartments sold in 18 months."},
+    "monroe": {"name": "Monroe Australia", "job": "Social media and website", "number": "6 million", "text": "Australians reached, and about 3,000 people a day on the website."}
   }
 }

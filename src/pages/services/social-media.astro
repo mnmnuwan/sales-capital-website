@@ -1,5 +1,5 @@
 ---
-import Answers from '../../components/Answers.astro';import Head from '../../components/Head.astro';import Reach from '../../components/Reach.astro';
+import Answers from '../../components/Answers.astro';import Proof from '../../components/Proof.astro';import Head from '../../components/Head.astro';import Reach from '../../components/Reach.astro';
 // SOCIAL MEDIA MANAGEMENT. Words, pictures and videos: content/social-media.json (change them on the editing screen)
 import Early from '../../components/Early.astro';import '@fontsource/figtree/latin-400.css';import '@fontsource/figtree/latin-600.css';import '@fontsource/gemunu-libre/latin-700.css';
 import '../../characters/cast.css';import '../../styles/home.css';import '../../styles/social.css';import '../../styles/week.css';
@@ -36,6 +36,7 @@ const [wall,end]=await Promise.all([S.calendar.photo,S.end.photo].map(p=>sizes(p
 
 <Creators/>
 
+<Proof page="social-media"/>
 <Answers a={S.answers}/>
 
 <section class="sm-end" id="talk"><img class="sm-pic" src={end.big} srcset={end.set} sizes="100vw" width={end.w} height={end.h} alt="" loading="lazy"><div class="in"><div><h2>{S.end.heading}</h2><nav class="sm-more" aria-label="Our other services">{TEAMS.filter(x=>x.page!=='social-media').map((x,i)=><a href={`/services/${x.page}/`} data-svc={x.page+'-page'} data-name={x.role} style={`--c:${x.c};--t:${x.t};--q:${[-1.2,1,-.8,1.2,-1][i]}deg;--x:${[0,14,4,18,6][i]}px`}><b>{x.role}</b><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M3 12H36M26 3L36 12L26 21"/></svg></a>)}</nav><Reach service="social" msg={msg}/></div></div></section>
