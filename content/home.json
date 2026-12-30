@@ -17,7 +17,12 @@
       "/src/assets/work/harrow-fruit.webp",
       "/src/assets/work/berry-easter.webp"
     ],
-    "shoot": "/src/assets/work/rancrisp-crunch.webp",
+    "screens": {
+      "reel": "/src/assets/work/rancrisp-crunch.webp",
+      "post": "/src/assets/work/rancrisp-crunch.webp",
+      "tv": "/src/assets/work/rancrisp-crunch.webp",
+      "board": "/src/assets/work/rancrisp-crunch.webp"
+    },
     "call": {
       "customer": "Hello, do you have this in Nugegoda?",
       "us": "We do. Shall I ask the shop to keep one for you?",
