@@ -1,8 +1,4 @@
 {
-  "google": {
-    "title": "Digital marketing agency in Sri Lanka | Sales Capital",
-    "description": "Social media, content, web development, a call centre, activations and paid media from one team in Colombo. Results in 3 months, or we work free until we get there."
-  },
   "intro": {
     "film": "/intro.mp4",
     "standin": true
@@ -18,7 +14,7 @@
       "/src/assets/work/berry-easter.webp"
     ],
     "screens": {
-      "reel": "/src/assets/work/rancrisp-crunch.webp",
+      "reel": "/src/assets/work/rancrisp-world-nutrition-week-poster.webp",
       "post": "/src/assets/work/rancrisp-crunch.webp",
       "tv": "/src/assets/work/rancrisp-crunch.webp",
       "board": "/src/assets/work/rancrisp-crunch.webp"
@@ -346,5 +342,9 @@
   "end": {
     "heading": "Where do you want your brand to be in 3 months?",
     "text": "Tell us the number. We’ll tell you honestly if we can get you there."
+  },
+  "google": {
+    "title": "Digital marketing agency in Sri Lanka | Sales Capital",
+    "description": "Social media, content, web development, a call centre, activations and paid media from one team in Colombo. Results in 3 months, or we work free until we get there."
   }
 }
