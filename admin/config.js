@@ -43,7 +43,7 @@ CMS.init({config:{
   long('story','The passage after the header',260),
   group('services','What we do',[words('label','Small label',30),words('heading','Heading',40),
    {name:'phone',label:'Pictures on the phone',label_singular:'picture',widget:'list',min:2,max:6,field:picture('picture','Picture','work',1400)},
-   picture('shoot','Picture that changes shape (reel, post, TV, billboard)','work',1400,{hint:'A square picture works best.'}),
+   group('screens','Content development: the four screens',[picture('reel','Reel picture','work',1920,{hint:'1080 x 1920 pixels, upright (9:16).'}),picture('post','Post picture','work',1920,{hint:'1080 x 1080 pixels, square (1:1).'}),picture('tv','TV picture','work',1920,{hint:'1920 x 1080 pixels, wide (16:9).'}),picture('board','Billboard picture','work',2400,{hint:'2400 x 800 pixels, extra wide (3:1).'})]),
    group('call','The phone call',[words('customer','Customer asks',60),words('us','We answer',70),words('reply','Customer replies',40),words('saved','What we save',50)])]),
   group('brands','Brands and what clients say',[words('label','Small label',30),words('heading','Heading',60),
    list('logos','Client logos','logo',[words('name','Client',30),picture('logo','Logo','brands',600,{hint:'A PNG with a clear background works best.'}),{name:'group',label:'Type of business',widget:'select',options:[{label:'Food and drink',value:'f'},{label:'Shops and fun',value:'r'},{label:'Home and health',value:'h'},{label:'Business',value:'b'}]}],{summary:'{{name}}',thumbnail:'logo'}),
