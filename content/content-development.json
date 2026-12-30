@@ -1,8 +1,8 @@
 {
   "header": {
-    "line1": "Make them",
-    "line2": "stop and",
-    "line3": "watch",
+    "line1": "TURN IDEAS",
+    "line2": "INTO",
+    "line3": "IMPACT",
     "tabs": {
       "video": {
         "name": "Video",
@@ -349,11 +349,21 @@
   "table": {
     "photo": "/src/assets/photos/wood.webp",
     "heading": "And everything they can hold",
+    "banner": {
+      "heading": "Shop banners",
+      "text": "For the door, the counter and the event.",
+      "picture": "/src/assets/content/calista-standee.webp"
+    },
     "card": {
       "heading": "Loyalty cards",
       "text": "Press it to turn it over.",
       "front": "/src/assets/content/bing-card-front.webp",
       "back": "/src/assets/content/bing-card-back.webp"
+    },
+    "vouchers": {
+      "heading": "Vouchers",
+      "text": "A reason to come back.",
+      "picture": "/src/assets/content/bing-vouchers.webp"
     },
     "shirts": {
       "heading": "T-shirts",
@@ -373,16 +383,6 @@
         "/src/assets/content/pack-orange.webp",
         "/src/assets/content/pack-dark.webp"
       ]
-    },
-    "banner": {
-      "heading": "Shop banners",
-      "text": "For the door, the counter and the event.",
-      "picture": "/src/assets/content/calista-standee.webp"
-    },
-    "vouchers": {
-      "heading": "Vouchers",
-      "text": "A reason to come back.",
-      "picture": "/src/assets/content/bing-vouchers.webp"
     }
   },
   "order": {
