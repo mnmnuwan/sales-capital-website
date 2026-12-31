@@ -870,7 +870,7 @@
   ],
   "influencers": {
     "photo": "/src/assets/photos/bluewall.webp",
-    "heading": "Influencers, without the running around",
+    "heading": "Influencer Marketing, Without the",
     "text": "Tell us what you want to say. We find the right people and run it from start to finish, as part of the same plan as the rest of your page.",
     "button": "Ask about influencers",
     "ask": "We have a new flavour coming out. Can we get influencers to talk about it?",
@@ -878,30 +878,30 @@
     "jobs": [
       {
         "name": "Find the right people",
-        "line": "The ones your customers follow"
+        "line": "Find the Right Influencers"
       },
       {
-        "name": "Plan the content",
-        "line": "What they say, show and when"
+        "name": "The ones your customers",
+        "line": "The people your customers trust and"
       },
       {
         "name": "Fit it to your strategy",
-        "line": "Same message as your page and ads"
+        "line": "Align It With Your Strategy"
+      },
+      {
+        "name": "Same message as your page",
+        "line": "Consistent messaging across your s"
       },
       {
         "name": "Agree and pay",
-        "line": "Agreements and payments handled"
+        "line": "Handle Agreements & Payments"
       },
       {
-        "name": "Check every post",
-        "line": "Right message, right day"
-      },
-      {
-        "name": "Look after the engagement",
-        "line": "Comments and questions answered"
+        "name": "Agreements and pa",
+        "line": "Contracts and payments managed for you"
       }
     ],
-    "answer": "It’s all live, paid for and looked after. Here’s how it did."
+    "answer": "Live"
   },
   "answers": {
     "heading": "Before you pick a social media agency",
