@@ -729,22 +729,22 @@
       "photo": "/src/assets/photos/oceanfront.webp",
       "colour": "#1D2944",
       "words": "light",
-      "profile": "/src/assets/faces/oceanfront.webp",
+      "profile": "/src/assets/faces/oceanfront-1.webp",
       "fill": true,
       "posts": [
         {
           "title": "The pool",
           "idea": "You are standing at the edge of the water at sunset.",
-          "picture": "/src/assets/work/ocean-pool.webp",
+          "picture": "/src/assets/work/oceanfront-1.webp",
           "video": "",
           "pins": [
             {
-              "words": "The water starts at your feet, so you are in the picture.",
+              "words": "Lifestyle Promotion: Showcases spacious living and dining areas designed for comfort.",
               "across": 73,
               "down": 68
             },
             {
-              "words": "Six words, and then you go back to looking.",
+              "words": "Property Highlight: Shows interiors and ocean views to attract buyers and residents.",
               "across": 49,
               "down": 84
             }
@@ -754,16 +754,16 @@
         {
           "title": "City and sea",
           "idea": "One line for both sides of the building.",
-          "picture": "/src/assets/work/ocean-city.webp",
+          "picture": "/src/assets/work/oceanfront-2.webp",
           "video": "",
           "pins": [
             {
-              "words": "The tower stands between the two, just like the words say.",
+              "words": "Lifestyle Promotion: Highlights the dining experience with scenic ocean views.",
               "across": 66,
               "down": 53
             },
             {
-              "words": "City and sea are handwritten, so you catch them first.",
+              "words": "Amenities Showcase: Promotes the restaurant as a perk for residents and guests.",
               "across": 28,
               "down": 36
             }
@@ -773,16 +773,16 @@
         {
           "title": "The bedroom",
           "idea": "You wake up, and the sea is right there.",
-          "picture": "/src/assets/work/ocean-window.webp",
+          "picture": "/src/assets/work/oceanfront-3.webp",
           "video": "",
           "pins": [
             {
-              "words": "The window is the brightest thing in the room.",
+              "words": "Interior Showcase: Highlights the modern washroom design and premium fittings.",
               "across": 47,
               "down": 40
             },
             {
-              "words": "The words say the one thing the picture cannot: it is home.",
+              "words": "Lifestyle Promotion: Reinforces the comfort and quality of Oceanfront apartment living.",
               "across": 50,
               "down": 81
             }
@@ -792,16 +792,16 @@
         {
           "title": "The living room",
           "idea": "The same home, in the evening.",
-          "picture": "/src/assets/work/ocean-lounge.webp",
+          "picture": "/src/assets/work/oceanfront-4.webp",
           "video": "",
           "pins": [
             {
-              "words": "Warm lamps and cushions, so it feels lived in.",
+              "words": "Location Highlight: Showcases Oceanfront's coastal location and panoramic ocean views.",
               "across": 36,
               "down": 58
             },
             {
-              "words": "The sea is still there, at the side.",
+              "words": "Brand Awareness: Builds interest by linking city living with scenic ocean views.",
               "across": 91,
               "down": 48
             }
@@ -811,16 +811,16 @@
         {
           "title": "The gym",
           "idea": "Even the treadmill gets a view.",
-          "picture": "/src/assets/work/ocean-gym.webp",
+          "picture": "/src/assets/work/oceanfront-5.webp",
           "video": "",
           "pins": [
             {
-              "words": "The machines face out over the city.",
+              "words": "Location Highlight: Promotes easy access to beaches, restaurants, cinemas and malls.",
               "across": 77,
               "down": 73
             },
             {
-              "words": "Live and train sit together in one line.",
+              "words": "Brand Awareness: Positions Oceanfront as a convenient choice for coastal city living.",
               "across": 61,
               "down": 25
             }
@@ -831,20 +831,18 @@
           "title": "The building",
           "idea": "The full tower, once you already want to live in it.",
           "picture": "/src/assets/work/ocean-front.webp",
-          "video": "",
-          "pins": [
+          "video": "/src/assets/reels/oceanfront-6.mp4",
+          "pins": [],
+          "moments": [
             {
-              "words": "Lit by the evening sun, floor by floor.",
-              "across": 49,
-              "down": 53
+              "words": "Property Showcase: Highlights the building, apartment interiors and available facilities.",
+              "second": 5
             },
             {
-              "words": "The sea is the front yard, as the line says.",
-              "across": 50,
-              "down": 84
+              "words": "Lead Generation: Promotes the LKR 85 million starting price to encourage buyer enquiries.",
+              "second": 10
             }
-          ],
-          "moments": []
+          ]
         }
       ]
     }
