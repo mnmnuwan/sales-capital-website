@@ -1,8 +1,4 @@
 {
-  "google": {
-    "title": "Social media management agency in Sri Lanka | Sales Capital",
-    "description": "A social media agency in Colombo that plans, designs, posts and answers the comments. See everything that goes into looking after a page, and the brands we do it for."
-  },
   "header": {
     "line1": "Your page,",
     "line2": "looked after",
@@ -133,19 +129,20 @@
   },
   "brands": [
     {
-      "name": "Rancrisp",
-      "sells": "Cashew nuts and chips",
-      "story": "Snacks are bought with the eyes first. So every post puts the nuts up front and lets you almost taste them.",
-      "profile": "/src/assets/brands/rancrisp.webp",
-      "fill": false,
+      "name": "MONROE",
+      "sells": "SHOCK ABSORBERS",
+      "story": "A globally recognised automotive brand specialising in shock absorbers and suspension solutions.",
       "photo": "/src/assets/photos/rancrisp.webp",
       "colour": "#25130C",
       "words": "light",
+      "profile": "/src/assets/brands/rancrisp.webp",
+      "fill": false,
       "posts": [
         {
           "title": "Devilled cashew",
           "idea": "The chillies fly at you, so you feel the heat before you read a word.",
           "picture": "/src/assets/work/rancrisp-devilled.webp",
+          "video": "",
           "pins": [
             {
               "words": "The jar is the biggest thing here. You know what to buy.",
@@ -186,6 +183,7 @@
           "title": "Story: the smile",
           "idea": "One cashew, turned the right way up, is a smile.",
           "picture": "/src/assets/work/rancrisp-smile.webp",
+          "video": "",
           "pins": [
             {
               "words": "The product is the joke, so nobody forgets it.",
@@ -204,6 +202,7 @@
           "title": "Potato chips",
           "idea": "Four flavours in one post, each with its own ingredients around it.",
           "picture": "/src/assets/work/rancrisp-chips.webp",
+          "video": "",
           "pins": [
             {
               "words": "Every flavour gets its own arrow.",
@@ -222,6 +221,7 @@
           "title": "Story: spice or raw?",
           "idea": "A question anyone can answer, so people do.",
           "picture": "/src/assets/work/rancrisp-choice.webp",
+          "video": "",
           "pins": [
             {
               "words": "The see-saw is level. We are not picking for you.",
@@ -240,6 +240,7 @@
           "title": "Cashew range",
           "idea": "The whole range lined up like a family photo.",
           "picture": "/src/assets/work/rancrisp-crunch.webp",
+          "video": "",
           "pins": [
             {
               "words": "Small to large, so there is one for everybody.",
@@ -260,16 +261,17 @@
       "name": "Zara",
       "sells": "Coffee and milk tea",
       "story": "A tea and coffee brand can post the same cup all year. So we put the cup where life is happening, in Sinhala, Tamil and English.",
-      "profile": "/src/assets/faces/zara.webp",
-      "fill": true,
       "photo": "/src/assets/photos/zara.webp",
       "colour": "#2A1B12",
       "words": "light",
+      "profile": "/src/assets/faces/zara.webp",
+      "fill": true,
       "posts": [
         {
           "title": "The bus turn",
           "idea": "Everyone here knows the rush for the next bus. Zara is the calm part of it.",
           "picture": "/src/assets/work/zara-bus.webp",
+          "video": "",
           "pins": [
             {
               "words": "The hand holds up a sachet the way you hold up a bus fare.",
@@ -305,6 +307,7 @@
           "title": "Christmas",
           "idea": "A Christmas tree made of what goes in the cup.",
           "picture": "/src/assets/work/zara-tree.webp",
+          "video": "",
           "pins": [
             {
               "words": "Chocolate at the top.",
@@ -328,6 +331,7 @@
           "title": "Valentine’s Day",
           "idea": "The splash of coffee turns into a heart.",
           "picture": "/src/assets/work/zara-heart.webp",
+          "video": "",
           "pins": [
             {
               "words": "The heart is the coffee itself.",
@@ -346,6 +350,7 @@
           "title": "The road trip",
           "idea": "Tea that comes along, wherever you stop.",
           "picture": "/src/assets/work/zara-car.webp",
+          "video": "",
           "pins": [
             {
               "words": "He is resting, not posing. That is the feeling we are selling.",
@@ -364,6 +369,7 @@
           "title": "Avurudu",
           "idea": "The New Year table, with Zara already on it.",
           "picture": "/src/assets/work/zara-avurudu.webp",
+          "video": "",
           "pins": [
             {
               "words": "The oil lamp says Avurudu before the words do.",
@@ -384,16 +390,17 @@
       "name": "Bing Chun",
       "sells": "Bubble tea",
       "story": "A new shop was opening in Panadura. Instead of just announcing it, we made the town guess, one post at a time.",
-      "profile": "/src/assets/faces/bingchun.webp",
-      "fill": true,
       "photo": "/src/assets/photos/bingchun.webp",
       "colour": "#9FBBC5",
       "words": "dark",
+      "profile": "/src/assets/faces/bingchun.webp",
+      "fill": true,
       "posts": [
         {
           "title": "The first hint",
           "idea": "Something is coming. We say the town, and nothing more.",
           "picture": "/src/assets/work/bing-cool.webp",
+          "video": "",
           "pins": [
             {
               "words": "The map pin is made of bubble tea pearls.",
@@ -412,6 +419,7 @@
           "title": "Guess the town",
           "idea": "A landmark is a clue only local people will get.",
           "picture": "/src/assets/work/bing-town.webp",
+          "video": "",
           "pins": [
             {
               "words": "The clock tower. If you live there, you know.",
@@ -447,6 +455,7 @@
           "title": "But where?",
           "idea": "Now there is a prize for finding the exact spot.",
           "picture": "/src/assets/work/bing-where.webp",
+          "video": "",
           "pins": [
             {
               "words": "25 vouchers, so there is a reason to comment.",
@@ -465,6 +474,7 @@
           "title": "One day to go",
           "idea": "The shop is right there, still under its cover.",
           "picture": "/src/assets/work/bing-oneday.webp",
+          "video": "",
           "pins": [
             {
               "words": "A covered shop makes you want to look under it.",
@@ -483,6 +493,7 @@
           "title": "Grand opening",
           "idea": "The bubble bursts, and the doors are open.",
           "picture": "/src/assets/work/bing-open.webp",
+          "video": "",
           "pins": [
             {
               "words": "He breaks out of the bubble from the very first post.",
@@ -503,16 +514,17 @@
       "name": "Harrow House",
       "sells": "Tea, drinks and pantry food",
       "story": "One shop, many products, from tea to cinnamon. So each one gets its own little scene.",
-      "profile": "/src/assets/brands/harrow-house.webp",
-      "fill": false,
       "photo": "/src/assets/photos/harrow.webp",
       "colour": "#121A15",
       "words": "light",
+      "profile": "/src/assets/brands/harrow-house.webp",
+      "fill": false,
       "posts": [
         {
           "title": "The tea cup",
           "idea": "The estate grows right out of the cup.",
           "picture": "/src/assets/work/harrow-cup.webp",
+          "video": "",
           "pins": [
             {
               "words": "You meet the person who picks the tea.",
@@ -548,6 +560,7 @@
           "title": "Cinnamon",
           "idea": "We show what you will bake, not only what you will buy.",
           "picture": "/src/assets/work/harrow-rolls.webp",
+          "video": "",
           "pins": [
             {
               "words": "You want the rolls first.",
@@ -566,6 +579,7 @@
           "title": "The teaser",
           "idea": "A bottle built out of fruit, before anyone had seen the real one.",
           "picture": "/src/assets/work/harrow-fruit.webp",
+          "video": "",
           "pins": [
             {
               "words": "You see a bottle, but there is no bottle.",
@@ -584,6 +598,7 @@
           "title": "The launch",
           "idea": "Now the real bottles, with the fruit still flying.",
           "picture": "/src/assets/work/harrow-juice.webp",
+          "video": "",
           "pins": [
             {
               "words": "Same fruit as the teaser, so people connect the two.",
@@ -602,6 +617,7 @@
           "title": "Easter",
           "idea": "The egg opens, and the whole shop is inside.",
           "picture": "/src/assets/work/harrow-easter.webp",
+          "video": "",
           "pins": [
             {
               "words": "Many products in one post, and it still looks tidy.",
@@ -622,16 +638,17 @@
       "name": "Rebecaa Lee",
       "sells": "Baby care",
       "story": "Baby brands mostly talk about products. We talk about the small moments at home, and dads get a turn too.",
-      "profile": "/src/assets/faces/rebecaa.webp",
-      "fill": true,
       "photo": "/src/assets/photos/rebecaa.webp",
       "colour": "#C9D2D0",
       "words": "dark",
+      "profile": "/src/assets/faces/rebecaa.webp",
+      "fill": true,
       "posts": [
         {
           "title": "Bath time",
           "idea": "Dad does the bath, and it is the best part of the day.",
           "picture": "/src/assets/work/baby-bath.webp",
+          "video": "",
           "pins": [
             {
               "words": "A dad, where most baby posts would show a mum.",
@@ -650,6 +667,7 @@
           "title": "Super dad",
           "idea": "A to-do list every new father knows.",
           "picture": "/src/assets/work/baby-dad.webp",
+          "video": "",
           "pins": [
             {
               "words": "The photo is quiet, black and white, with no product in it.",
@@ -668,6 +686,7 @@
           "title": "Floral cologne",
           "idea": "You can almost smell it from the picture.",
           "picture": "/src/assets/work/baby-cologne.webp",
+          "video": "",
           "pins": [
             {
               "words": "The laugh does the selling.",
@@ -686,6 +705,7 @@
           "title": "Avurudu",
           "idea": "A new year, and a new member of the family.",
           "picture": "/src/assets/work/baby-avurudu.webp",
+          "video": "",
           "pins": [
             {
               "words": "The family sits inside the shape of the logo.",
@@ -704,6 +724,7 @@
           "title": "Herbal cream",
           "idea": "One happy baby, up close.",
           "picture": "/src/assets/work/baby-cream.webp",
+          "video": "",
           "pins": [
             {
               "words": "Eyes this big stop anyone who is scrolling.",
@@ -722,6 +743,7 @@
           "title": "Herbal range",
           "idea": "The full range, standing together.",
           "picture": "/src/assets/work/baby-herbal.webp",
+          "video": "",
           "pins": [
             {
               "words": "Green packs on the brand’s blue, so they stand out.",
@@ -742,16 +764,17 @@
       "name": "Oceanfront",
       "sells": "Apartments",
       "story": "People buy the life before they buy the apartment. So every post starts with how it feels to live there.",
-      "profile": "/src/assets/faces/oceanfront.webp",
-      "fill": true,
       "photo": "/src/assets/photos/oceanfront.webp",
       "colour": "#1D2944",
       "words": "light",
+      "profile": "/src/assets/faces/oceanfront.webp",
+      "fill": true,
       "posts": [
         {
           "title": "The pool",
           "idea": "You are standing at the edge of the water at sunset.",
           "picture": "/src/assets/work/ocean-pool.webp",
+          "video": "",
           "pins": [
             {
               "words": "The water starts at your feet, so you are in the picture.",
@@ -770,6 +793,7 @@
           "title": "City and sea",
           "idea": "One line for both sides of the building.",
           "picture": "/src/assets/work/ocean-city.webp",
+          "video": "",
           "pins": [
             {
               "words": "The tower stands between the two, just like the words say.",
@@ -788,6 +812,7 @@
           "title": "The bedroom",
           "idea": "You wake up, and the sea is right there.",
           "picture": "/src/assets/work/ocean-window.webp",
+          "video": "",
           "pins": [
             {
               "words": "The window is the brightest thing in the room.",
@@ -806,6 +831,7 @@
           "title": "The living room",
           "idea": "The same home, in the evening.",
           "picture": "/src/assets/work/ocean-lounge.webp",
+          "video": "",
           "pins": [
             {
               "words": "Warm lamps and cushions, so it feels lived in.",
@@ -824,6 +850,7 @@
           "title": "The gym",
           "idea": "Even the treadmill gets a view.",
           "picture": "/src/assets/work/ocean-gym.webp",
+          "video": "",
           "pins": [
             {
               "words": "The machines face out over the city.",
@@ -842,6 +869,7 @@
           "title": "The building",
           "idea": "The full tower, once you already want to live in it.",
           "picture": "/src/assets/work/ocean-front.webp",
+          "video": "",
           "pins": [
             {
               "words": "Lit by the evening sun, floor by floor.",
@@ -918,5 +946,9 @@
   "end": {
     "photo": "/src/assets/photos/end-bus.webp",
     "heading": "Add another piece to your stack"
+  },
+  "google": {
+    "title": "Social media management agency in Sri Lanka | Sales Capital",
+    "description": "A social media agency in Colombo that plans, designs, posts and answers the comments. See everything that goes into looking after a page, and the brands we do it for."
   }
 }
