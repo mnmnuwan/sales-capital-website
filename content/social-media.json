@@ -473,23 +473,21 @@
           "moments": []
         },
         {
-          "title": "Built for the Long Haul",
-          "idea": "Showcases Monroe's towing performance, advanced technology and comfort across Australia's toughest roads.",
+          "title": "Built to Last a Lifetime",
+          "idea": "Highlights Monroe's Limited Lifetime Warranty and long-lasting shock absorber performance.",
           "picture": "/src/assets/work/bing-oneday.webp",
-          "video": "/src/assets/reels/bingchun-cup.mp4",
-          "pins": [
+          "video": "/src/assets/reels/monre-5.mp4",
+          "pins": [],
+          "moments": [
             {
-              "words": "A covered shop makes you want to look under it.",
-              "across": 49,
-              "down": 53
+              "words": "Focuses on product quality and reliability.",
+              "second": 47
             },
             {
-              "words": "A countdown gives people a reason to come back tomorrow.",
-              "across": 50,
-              "down": 18
+              "words": "Reinforces customer confidence through warranty coverage.",
+              "second": 318
             }
-          ],
-          "moments": []
+          ]
         }
       ]
     },
