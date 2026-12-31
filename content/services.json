@@ -16,7 +16,7 @@
   "content": {
     "name": "Content development",
     "heading": "Make them stop and watch",
-    "text": "One shoot gives you content for every screen.",
+    "text": "One creative vision gives you content for every screen.",
     "says": "Hey, I was filming that!",
     "first": {
       "name": "Video",
@@ -42,9 +42,9 @@
     }
   },
   "calls": {
-    "name": "Call centre and CRM",
+    "name": "Call centre",
     "heading": "Now somebody has to pick up",
-    "text": "Marketing makes the phone ring. Our own call centre answers it.",
+    "text": "Marketing makes the phone ring. Our own call centre converts it.",
     "says": "Hold the line, I need that back!",
     "first": {
       "name": "Call centre",
