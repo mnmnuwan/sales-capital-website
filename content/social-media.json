@@ -429,7 +429,7 @@
             {
               "words": "Product Awareness: Highlights the importance of regular shock absorber maintenance.",
               "across": 53,
-              "down": 53
+              "down": 100
             }
           ],
           "moments": []
@@ -443,7 +443,7 @@
             {
               "words": "Brand Credibility: Highlights Monroe's 100+ years of experience and reliability.",
               "across": 24,
-              "down": 37
+              "down": 50
             },
             {
               "words": "Target Audience: Targets truck owners and fleet operators seeking durable performance.",
@@ -481,11 +481,11 @@
           "moments": [
             {
               "words": "Focuses on product quality and reliability.",
-              "second": 47
+              "second": 2
             },
             {
               "words": "Reinforces customer confidence through warranty coverage.",
-              "second": 318
+              "second": 5
             }
           ]
         }
