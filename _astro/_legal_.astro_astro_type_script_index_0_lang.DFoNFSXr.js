@@ -1,1 +1,0 @@
-import"./legal.B1NjSfkq.js";
