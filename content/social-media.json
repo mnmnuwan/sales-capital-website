@@ -616,28 +616,28 @@
       ]
     },
     {
-      "name": "Rebecaa Lee",
-      "sells": "Baby care",
-      "story": "Baby brands mostly talk about products. We talk about the small moments at home, and dads get a turn too.",
-      "photo": "/src/assets/photos/rebecaa.webp",
+      "name": "ACORN GROUP",
+      "sells": "Diversified Business Group",
+      "story": "Acorn Group connects businesses and opportunities, with expertise in aviation, travel, freight and logistics, hospitality, insurance and education.",
+      "photo": "/src/assets/photos/acorn-group-background.webp",
       "colour": "#C9D2D0",
-      "words": "dark",
-      "profile": "/src/assets/faces/rebecaa.webp",
+      "words": "light",
+      "profile": "/src/assets/faces/acorn-group-png.webp",
       "fill": true,
       "posts": [
         {
           "title": "Bath time",
           "idea": "Dad does the bath, and it is the best part of the day.",
-          "picture": "/src/assets/work/baby-bath.webp",
+          "picture": "/src/assets/work/acorn-1.webp",
           "video": "",
           "pins": [
             {
-              "words": "A dad, where most baby posts would show a mum.",
+              "words": "Brand Awareness: Highlights Acorn's aviation, travel and leisure businesses.",
               "across": 48,
               "down": 43
             },
             {
-              "words": "The soap is at the edge of the bath, where it would really be.",
+              "words": "Group Positioning: Unifies the group's identity while showcasing its diversity.",
               "across": 29,
               "down": 76
             }
@@ -716,25 +716,6 @@
               "words": "Aloe next to the bottle shows what is inside.",
               "across": 89,
               "down": 81
-            }
-          ],
-          "moments": []
-        },
-        {
-          "title": "Herbal range",
-          "idea": "The full range, standing together.",
-          "picture": "/src/assets/work/baby-herbal.webp",
-          "video": "",
-          "pins": [
-            {
-              "words": "Green packs on the brand’s blue, so they stand out.",
-              "across": 48,
-              "down": 60
-            },
-            {
-              "words": "The herbs are in front, where you can see them.",
-              "across": 44,
-              "down": 79
             }
           ],
           "moments": []
