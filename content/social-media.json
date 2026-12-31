@@ -390,7 +390,7 @@
       "name": "Monroe",
       "sells": "SHOCK ABSORBERS",
       "story": "A globally recognised automotive brand specialising in shock absorbers and suspension solutions.",
-      "photo": "/src/assets/photos/bingchun.webp",
+      "photo": "/src/assets/photos/monroe-background.webp",
       "colour": "#ffdd22",
       "words": "dark",
       "profile": "/src/assets/faces/monro-logo.webp",
@@ -404,8 +404,8 @@
           "pins": [
             {
               "words": "Product Awareness: Showcases Monroe shock absorbers for reliable towing.",
-              "across": 50,
-              "down": 53
+              "across": 40,
+              "down": 80
             },
             {
               "words": "Engagement: Encourages followers to share their towing setups.",
