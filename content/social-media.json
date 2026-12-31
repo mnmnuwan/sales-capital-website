@@ -387,28 +387,28 @@
       ]
     },
     {
-      "name": "Bing Chun",
-      "sells": "Bubble tea",
-      "story": "A new shop was opening in Panadura. Instead of just announcing it, we made the town guess, one post at a time.",
+      "name": "MONROE",
+      "sells": "SHOCK ABSORBERS",
+      "story": "A globally recognised automotive brand specialising in shock absorbers and suspension solutions.",
       "photo": "/src/assets/photos/bingchun.webp",
-      "colour": "#9FBBC5",
+      "colour": "#ffdd22",
       "words": "dark",
-      "profile": "/src/assets/faces/bingchun.webp",
+      "profile": "/src/assets/faces/monro-logo.webp",
       "fill": true,
       "posts": [
         {
           "title": "The first hint",
           "idea": "Something is coming. We say the town, and nothing more.",
-          "picture": "/src/assets/work/bing-cool.webp",
+          "picture": "/src/assets/work/monre-1.webp",
           "video": "",
           "pins": [
             {
-              "words": "The map pin is made of bubble tea pearls.",
+              "words": "Product Awareness: Showcases Monroe shock absorbers for reliable towing.",
               "across": 50,
               "down": 53
             },
             {
-              "words": "The mascot is in every post, so people start to know him.",
+              "words": "Engagement: Encourages followers to share their towing setups.",
               "across": 76,
               "down": 55
             }
