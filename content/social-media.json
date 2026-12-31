@@ -397,8 +397,8 @@
       "fill": true,
       "posts": [
         {
-          "title": "The first hin",
-          "idea": "Something is coming. We say the town, and nothing more.",
+          "title": "Summer Towing Ready",
+          "idea": "Highlights Monroe's durability, stability and control for confident towing.",
           "picture": "/src/assets/work/monre-1.webp",
           "video": "",
           "pins": [
@@ -409,25 +409,25 @@
             },
             {
               "words": "Engagement: Encourages followers to share their towing setups.",
-              "across": 76,
+              "across": 60,
               "down": 55
             }
           ],
           "moments": []
         },
         {
-          "title": "Guess the town",
-          "idea": "A landmark is a clue only local people will get.",
-          "picture": "/src/assets/work/bing-town.webp",
+          "title": "Hidden Shock Wear",
+          "idea": "Highlights how degraded shock oil can reduce damping performance, even without visible signs of wear.",
+          "picture": "/src/assets/work/monre-2.webp",
           "video": "",
           "pins": [
             {
-              "words": "The clock tower. If you live there, you know.",
+              "words": "Customer Education: Explains how worn shock oil affects performance.",
               "across": 20,
               "down": 40
             },
             {
-              "words": "He is running, so it feels like it is happening now.",
+              "words": "Product Awareness: Highlights the importance of regular shock absorber maintenance.",
               "across": 53,
               "down": 53
             }
@@ -435,35 +435,35 @@
           "moments": []
         },
         {
-          "title": "Reel: one cup, many places",
-          "idea": "The cup stays still while the world behind it changes.",
-          "picture": "/src/assets/work/bingchun-cup.webp",
-          "video": "/src/assets/reels/bingchun-cup.mp4",
+          "title": "Built for the Long Haul",
+          "idea": "Highlights Monroe Magnum's durability, reliability and trusted performance for heavy-duty trucks.",
+          "picture": "/src/assets/work/monre-3.webp",
+          "video": "",
           "pins": [],
           "moments": [
             {
-              "words": "An office, a garden, a living room. There is a place for everyone.",
+              "words": "Brand Credibility: Highlights Monroe's 100+ years of experience and reliability.",
               "second": 0
             },
             {
-              "words": "The mascot tells you where it is coming.",
+              "words": "Target Audience: Targets truck owners and fleet operators seeking durable performance.",
               "second": 9
             }
           ]
         },
         {
-          "title": "But where?",
-          "idea": "Now there is a prize for finding the exact spot.",
-          "picture": "/src/assets/work/bing-where.webp",
+          "title": "Tow with Confidence",
+          "idea": "Highlights Gas-Magnum TDT's towing performance, Australian Made quality and lifetime warranty.",
+          "picture": "/src/assets/work/monre-4.webp",
           "video": "",
           "pins": [
             {
-              "words": "25 vouchers, so there is a reason to comment.",
+              "words": "Product Awareness: Showcases Monroe Gas-Magnum TDT for 4WD towing performance.",
               "across": 44,
               "down": 63
             },
             {
-              "words": "The clock tower is back as a clue.",
+              "words": "Brand Trust: Highlights Australian Made quality and the Limited Lifetime Warranty.",
               "across": 87,
               "down": 47
             }
@@ -471,8 +471,8 @@
           "moments": []
         },
         {
-          "title": "One day to go",
-          "idea": "The shop is right there, still under its cover.",
+          "title": "Built for the Long Haul",
+          "idea": "Showcases Monroe's towing performance, advanced technology and comfort across Australia's toughest roads.",
           "picture": "/src/assets/work/bing-oneday.webp",
           "video": "",
           "pins": [
@@ -485,25 +485,6 @@
               "words": "A countdown gives people a reason to come back tomorrow.",
               "across": 50,
               "down": 18
-            }
-          ],
-          "moments": []
-        },
-        {
-          "title": "Grand opening",
-          "idea": "The bubble bursts, and the doors are open.",
-          "picture": "/src/assets/work/bing-open.webp",
-          "video": "",
-          "pins": [
-            {
-              "words": "He breaks out of the bubble from the very first post.",
-              "across": 48,
-              "down": 53
-            },
-            {
-              "words": "After all that guessing, the full address.",
-              "across": 50,
-              "down": 91
             }
           ],
           "moments": []
