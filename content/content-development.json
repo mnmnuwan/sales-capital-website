@@ -28,8 +28,8 @@
   },
   "videos": {
     "photo": "/src/assets/photos/monitor.webp",
-    "heading": "Pick a kind of video",
-    "text": "A few seconds from films we made. Press one on the timeline.",
+    "heading": "Our Work in Motion",
+    "text": "Discover how we bought brands, ideas and stories to life through video.",
     "kinds": [
       {
         "name": "Short form",
