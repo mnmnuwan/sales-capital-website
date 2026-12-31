@@ -1,1 +1,0 @@
-import"./legal.DAsTouJG.js";
