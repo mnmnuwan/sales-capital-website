@@ -216,7 +216,7 @@
         "name": "Waking up",
         "drawing": "/src/assets/content/draw-wake.webp",
         "video": "/src/assets/videos/residencies-more-time.mp4",
-        "from": 3.2
+        "from": 2
       },
       {
         "name": "Out the door",
