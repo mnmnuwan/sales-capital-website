@@ -258,10 +258,10 @@
       ]
     },
     {
-      "name": "Zara",
-      "sells": "Coffee and milk tea",
-      "story": "A tea and coffee brand can post the same cup all year. So we put the cup where life is happening, in Sinhala, Tamil and English.",
-      "photo": "/src/assets/photos/zara.webp",
+      "name": "Calista Clothing",
+      "sells": "Fashion & Streetwear",
+      "story": "Bringing streetwear culture to social media through creative fashion visuals, product-focused content and engaging campaigns that connect with a style-conscious audience.",
+      "photo": "/src/assets/photos/calista-background.webp",
       "colour": "#2A1B12",
       "words": "light",
       "profile": "/src/assets/faces/zara.webp",
@@ -270,16 +270,16 @@
         {
           "title": "The bus turn",
           "idea": "Everyone here knows the rush for the next bus. Zara is the calm part of it.",
-          "picture": "/src/assets/work/zara-bus.webp",
+          "picture": "/src/assets/work/calista-1.webp",
           "video": "",
           "pins": [
             {
-              "words": "The hand holds up a sachet the way you hold up a bus fare.",
+              "words": "Collection Promotion: Showcases Velocity 89 through bold designs and styling options.",
               "across": 29,
               "down": 52
             },
             {
-              "words": "A real Sri Lankan bus, blurred, so your eye stays on the pack.",
+              "words": "Brand Identity: Reinforces Calista's streetwear appeal with retro and modern style.",
               "across": 70,
               "down": 60
             }
@@ -289,16 +289,16 @@
         {
           "title": "Reel: cardamom tea",
           "idea": "Leaves and pods circle the pack, then the whole range steps forward.",
-          "picture": "/src/assets/work/zara-cardamom.webp",
-          "video": "/src/assets/reels/zara-cardamom.mp4",
+          "picture": "/src/assets/work/calista-2.webp",
+          "video": "",
           "pins": [],
           "moments": [
             {
-              "words": "The ingredients move first and catch your eye.",
+              "words": "Collection Promotion: Highlights the graphic T-shirt design through distinctive styling.",
               "second": 0
             },
             {
-              "words": "One pack becomes many, right in the middle of the screen.",
+              "words": "Brand Identity: Builds Calista's streetwear appeal with a bold, retro-inspired aesthetic.",
               "second": 4
             }
           ]
@@ -306,23 +306,18 @@
         {
           "title": "Christmas",
           "idea": "A Christmas tree made of what goes in the cup.",
-          "picture": "/src/assets/work/zara-tree.webp",
+          "picture": "/src/assets/work/calista-3.webp",
           "video": "",
           "pins": [
             {
-              "words": "Chocolate at the top.",
+              "words": "Sales Promotion: Highlights the storewide 20% discount to encourage purchases.",
               "across": 49,
               "down": 44
             },
             {
-              "words": "Cardamom in the middle.",
+              "words": "Customer Engagement: Creates urgency with a limited-weekend offer to drive store visits.",
               "across": 49,
               "down": 60
-            },
-            {
-              "words": "Coffee beans at the bottom, all held together with milk.",
-              "across": 49,
-              "down": 81
             }
           ],
           "moments": []
@@ -330,16 +325,16 @@
         {
           "title": "Valentine’s Day",
           "idea": "The splash of coffee turns into a heart.",
-          "picture": "/src/assets/work/zara-heart.webp",
+          "picture": "/src/assets/work/calista-4.webp",
           "video": "",
           "pins": [
             {
-              "words": "The heart is the coffee itself.",
+              "words": "Product Promotion: Highlights the Raglon Arm T design and available styles.",
               "across": 48,
               "down": 20
             },
             {
-              "words": "The red cup carries the brand, so the logo can stay small.",
+              "words": "Brand Awareness: Positions Calista as a go-to brand for everyday streetwear.",
               "across": 50,
               "down": 78
             }
@@ -349,16 +344,16 @@
         {
           "title": "The road trip",
           "idea": "Tea that comes along, wherever you stop.",
-          "picture": "/src/assets/work/zara-car.webp",
-          "video": "",
+          "picture": "/src/assets/work/calista-7.webp",
+          "video": "/src/assets/reels/calista-6.mp4",
           "pins": [
             {
-              "words": "He is resting, not posing. That is the feeling we are selling.",
+              "words": "Brand Awareness: Introduces Calista's physical showroom and retail experience.",
               "across": 47,
               "down": 63
             },
             {
-              "words": "The pack is there, but it does not shout.",
+              "words": "Store Promotion: Invites customers to explore the latest collections at the showroom.",
               "across": 70,
               "down": 82
             }
@@ -366,20 +361,20 @@
           "moments": []
         },
         {
-          "title": "Avurudu",
-          "idea": "The New Year table, with Zara already on it.",
-          "picture": "/src/assets/work/zara-avurudu.webp",
+          "title": "11:11 Sale: More Style, Less Spend",
+          "idea": "Your favourite styles just got more affordable with up to 60% off selected items at Calista.",
+          "picture": "/src/assets/work/calista-8.webp",
           "video": "",
           "pins": [
             {
-              "words": "The oil lamp says Avurudu before the words do.",
-              "across": 15,
-              "down": 18
+              "words": "Big Savings: Enjoy discounts of up to 60% on selected collections.",
+              "across": 25,
+              "down": 30
             },
             {
-              "words": "Three flavours sit with the kavum and kokis, like they belong.",
-              "across": 63,
-              "down": 81
+              "words": "Limited-Time Offer: Shop the 11:11 Sale from 10th to 15th November.",
+              "across": 39,
+              "down": 65
             }
           ],
           "moments": []
@@ -389,7 +384,7 @@
     {
       "name": "Monroe",
       "sells": "SHOCK ABSORBERS",
-      "story": "A globally recognised automotive brand specialising in shock absorbers and suspension solutions.",
+      "story": "Driving brand awareness through strategic digital content, automotive-focused creatives and engaging social media communication.",
       "photo": "/src/assets/photos/monroe-background.webp",
       "colour": "#ffdd22",
       "words": "light",
