@@ -19,9 +19,13 @@ const L=[['shop','#F9BC15','#1B1F3B',shop,49,62],['map','#C3E3F4','#1B1F3B',map,
 ---
 <section class="wb-hero lv" id="top"><b class="goname wb-name" aria-hidden="true">{role}</b>
 <div class="in"><div class="wb-tx"><h1><b class="pill">{role}</b><span>{h.line1}</span> <span>{h.line2}</span> <span>{h.line3}</span></h1>
+<p class="wb-sub">{h.sub}</p>
 <div class="cta"><a class="btn" href="/talk-to-us/" data-svc="talk" data-name="Talk to us">Talk to us</a><a class="btn alt" href="#websites">See our websites</a></div></div>
 <div class="wb-stage"><div class="wb-hill"></div>
 <div class="wb-win"><div class="wb-pk" set:html={bird('',{live:true})}/><div class="wb-tabs" role="group" aria-label="See what a website can do">{L.map(([k,c,t],i)=><button data-w={i} aria-pressed={i===0?'true':'false'} style={`--c:${c};--t:${t}`}>{T[k].name}</button>)}</div>
 <div class="wb-scr">{L.map(([k,c,,s,x,y],i)=><div class:list={['wb-sc',{on:i===0}]} style={`--s:${c}`} data-x={x} data-y={y} data-q={T[k].says} set:html={s}/>)}</div>
 <svg class="wb-cur" viewBox="0 0 60 74" aria-hidden="true"><path d="M5 3L55 42L33 45L45 67L32 73L21 50L5 63Z" fill="#fff"/><path d="M10 13L43 39L25 41L38 65L33 67L22 42L10 52Z" fill="#C9301F"/></svg></div>
 <b class="wb-say" id="wb-say">{T.shop.says}</b><div class="wb-her" set:html={svg('guide')}/></div></div></section>
+<style>
+  .wb-sub{max-width:30rem;margin:1rem 0 1.75rem;font-size:1.2rem;line-height:1.5;text-wrap:balance}
+</style>
