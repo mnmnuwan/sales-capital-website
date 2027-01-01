@@ -19,7 +19,7 @@ export function webhero(gsap,calm){
  const go=()=>{const pill=$('.pill'),n=name.getBoundingClientRect(),p=pill.getBoundingClientRect();h.classList.add('go');gsap.set(cur,{x:tab(0).x+40,y:scr.clientHeight});
   const a=gsap.timeline();
   a.to(name,{x:p.left+p.width/2-n.left-n.width/2,y:p.top+p.height/2-n.top-n.height/2,scale:p.width/n.width*.86,duration:.5,ease:'power3.inOut'},.12).to(pill,{opacity:1,duration:.12},.52).to(name,{opacity:0,duration:.12},.54).add(()=>name.remove(),.7);
-  a.from($$('h1 span'),{y:90,opacity:0,duration:.5,stagger:.09,ease:'back.out(1.5)'},.46).from('.wb-tx .cta',{y:40,opacity:0,duration:.4,ease:'power3.out'},.95);
+  a.from($$('h1 span'),{y:90,opacity:0,duration:.5,stagger:.09,ease:'back.out(1.5)'},.46).from('.wb-sub',{y:40,opacity:0,duration:.4,ease:'power3.out'},.85).from('.wb-tx .cta',{y:40,opacity:0,duration:.4,ease:'power3.out'},.95);
   a.from('.wb-hill',{yPercent:110,duration:.5,ease:'power3.out'},.4).from(win,{y:innerHeight,rotation:-9,duration:.75,ease:'back.out(1.1)'},.5).from(tabs,{yPercent:110,duration:.35,stagger:.06,ease:'back.out(1.6)',clearProps:'transform'},1);
   a.from('.wb-her',{x:Math.min(innerWidth*.5,460),duration:.95,ease:'none',onStart:()=>$('.wb-her').classList.add('walk'),onComplete:()=>$('.wb-her').classList.remove('walk')},.6).from(say,{scale:0,duration:.35,ease:'back.out(2)'},1.6);
   a.from(pk,{opacity:0,duration:.01},1).from(pk,{y:-innerHeight,duration:.7,ease:'bounce.out'},1).add(()=>{pk.classList.add('pk-on');if(!held){ready=true;if(seen)play(0)}},1.75)};
