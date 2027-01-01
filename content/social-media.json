@@ -1,8 +1,4 @@
 {
-  "google": {
-    "title": "Social media management agency in Sri Lanka | Sales Capital",
-    "description": "A social media agency in Colombo that plans, designs, posts and answers the comments. See everything that goes into looking after a page, and the brands we do it for."
-  },
   "header": {
     "line1": "Your page,",
     "line2": "looked after",
@@ -136,16 +132,17 @@
       "name": "Rancrisp",
       "sells": "Cashew nuts and chips",
       "story": "Snacks are bought with the eyes first. So every post puts the nuts up front and lets you almost taste them.",
-      "profile": "/src/assets/brands/rancrisp.webp",
-      "fill": false,
       "photo": "/src/assets/photos/rancrisp.webp",
       "colour": "#25130C",
       "words": "light",
+      "profile": "/src/assets/brands/rancrisp.webp",
+      "fill": false,
       "posts": [
         {
           "title": "Devilled cashew",
           "idea": "The chillies fly at you, so you feel the heat before you read a word.",
           "picture": "/src/assets/work/rancrisp-devilled.webp",
+          "video": "",
           "pins": [
             {
               "words": "The jar is the biggest thing here. You know what to buy.",
@@ -186,6 +183,7 @@
           "title": "Story: the smile",
           "idea": "One cashew, turned the right way up, is a smile.",
           "picture": "/src/assets/work/rancrisp-smile.webp",
+          "video": "",
           "pins": [
             {
               "words": "The product is the joke, so nobody forgets it.",
@@ -204,6 +202,7 @@
           "title": "Potato chips",
           "idea": "Four flavours in one post, each with its own ingredients around it.",
           "picture": "/src/assets/work/rancrisp-chips.webp",
+          "video": "",
           "pins": [
             {
               "words": "Every flavour gets its own arrow.",
@@ -222,6 +221,7 @@
           "title": "Story: spice or raw?",
           "idea": "A question anyone can answer, so people do.",
           "picture": "/src/assets/work/rancrisp-choice.webp",
+          "video": "",
           "pins": [
             {
               "words": "The see-saw is level. We are not picking for you.",
@@ -240,6 +240,7 @@
           "title": "Cashew range",
           "idea": "The whole range lined up like a family photo.",
           "picture": "/src/assets/work/rancrisp-crunch.webp",
+          "video": "",
           "pins": [
             {
               "words": "Small to large, so there is one for everybody.",
@@ -257,27 +258,28 @@
       ]
     },
     {
-      "name": "Zara",
-      "sells": "Coffee and milk tea",
-      "story": "A tea and coffee brand can post the same cup all year. So we put the cup where life is happening, in Sinhala, Tamil and English.",
-      "profile": "/src/assets/faces/zara.webp",
-      "fill": true,
-      "photo": "/src/assets/photos/zara.webp",
+      "name": "Calista Clothing",
+      "sells": "Fashion & Streetwear",
+      "story": "Bringing streetwear culture to social media through creative fashion visuals, product-focused content and engaging campaigns that connect with a style-conscious audience.",
+      "photo": "/src/assets/photos/calista-background.webp",
       "colour": "#2A1B12",
       "words": "light",
+      "profile": "/src/assets/faces/zara.webp",
+      "fill": true,
       "posts": [
         {
-          "title": "The bus turn",
-          "idea": "Everyone here knows the rush for the next bus. Zara is the calm part of it.",
-          "picture": "/src/assets/work/zara-bus.webp",
+          "title": "Retro Style, Reimagined.",
+          "idea": "A vintage-inspired collection bringing classic graphics and modern streetwear together.",
+          "picture": "/src/assets/work/calista-1.webp",
+          "video": "",
           "pins": [
             {
-              "words": "The hand holds up a sachet the way you hold up a bus fare.",
+              "words": "Collection Promotion: Showcases Velocity 89 through bold designs and styling options.",
               "across": 29,
               "down": 52
             },
             {
-              "words": "A real Sri Lankan bus, blurred, so your eye stays on the pack.",
+              "words": "Brand Identity: Reinforces Calista's streetwear appeal with retro and modern style.",
               "across": 70,
               "down": 60
             }
@@ -285,57 +287,54 @@
           "moments": []
         },
         {
-          "title": "Reel: cardamom tea",
-          "idea": "Leaves and pods circle the pack, then the whole range steps forward.",
-          "picture": "/src/assets/work/zara-cardamom.webp",
-          "video": "/src/assets/reels/zara-cardamom.mp4",
+          "title": "Retro Archive, Reimagined.",
+          "idea": "Throwback-inspired graphics meet bold streetwear aesthetics in a collection made to stand out.",
+          "picture": "/src/assets/work/calista-2.webp",
+          "video": "",
           "pins": [],
           "moments": [
             {
-              "words": "The ingredients move first and catch your eye.",
+              "words": "Collection Promotion: Highlights the graphic T-shirt design through distinctive styling.",
               "second": 0
             },
             {
-              "words": "One pack becomes many, right in the middle of the screen.",
+              "words": "Brand Identity: Builds Calista's streetwear appeal with a bold, retro-inspired aesthetic.",
               "second": 4
             }
           ]
         },
         {
-          "title": "Christmas",
-          "idea": "A Christmas tree made of what goes in the cup.",
-          "picture": "/src/assets/work/zara-tree.webp",
+          "title": "Text",
+          "idea": "Text Text",
+          "picture": "/src/assets/work/calista-3.webp",
+          "video": "",
           "pins": [
             {
-              "words": "Chocolate at the top.",
+              "words": "Sales Promotion: Highlights the storewide 20% discount to encourage purchases.",
               "across": 49,
               "down": 44
             },
             {
-              "words": "Cardamom in the middle.",
+              "words": "Customer Engagement: Creates urgency with a limited-weekend offer to drive store visits.",
               "across": 49,
               "down": 60
-            },
-            {
-              "words": "Coffee beans at the bottom, all held together with milk.",
-              "across": 49,
-              "down": 81
             }
           ],
           "moments": []
         },
         {
-          "title": "Valentine’s Day",
-          "idea": "The splash of coffee turns into a heart.",
-          "picture": "/src/assets/work/zara-heart.webp",
+          "title": "Raglan Arm Tee – Everyday Comfort.",
+          "idea": "A relaxed fit with a bold, effortless look. Made for everyday wear, wherever the day takes you.",
+          "picture": "/src/assets/work/calista-4.webp",
+          "video": "",
           "pins": [
             {
-              "words": "The heart is the coffee itself.",
+              "words": "Product Promotion: Highlights the Raglon Arm T design and available styles.",
               "across": 48,
               "down": 20
             },
             {
-              "words": "The red cup carries the brand, so the logo can stay small.",
+              "words": "Brand Awareness: Positions Calista as a go-to brand for everyday streetwear.",
               "across": 50,
               "down": 78
             }
@@ -343,17 +342,18 @@
           "moments": []
         },
         {
-          "title": "The road trip",
-          "idea": "Tea that comes along, wherever you stop.",
-          "picture": "/src/assets/work/zara-car.webp",
+          "title": "Step Into the Calista Experience.",
+          "idea": "Take a look inside our showroom, where streetwear, style and everyday essentials come together.",
+          "picture": "/src/assets/work/calista-7.webp",
+          "video": "/src/assets/reels/calista-6.mp4",
           "pins": [
             {
-              "words": "He is resting, not posing. That is the feeling we are selling.",
+              "words": "Brand Awareness: Introduces Calista's physical showroom and retail experience.",
               "across": 47,
               "down": 63
             },
             {
-              "words": "The pack is there, but it does not shout.",
+              "words": "Store Promotion: Invites customers to explore the latest collections at the showroom.",
               "across": 70,
               "down": 82
             }
@@ -361,19 +361,20 @@
           "moments": []
         },
         {
-          "title": "Avurudu",
-          "idea": "The New Year table, with Zara already on it.",
-          "picture": "/src/assets/work/zara-avurudu.webp",
+          "title": "11:11 Sale: More Style, Less Spend",
+          "idea": "Your favourite styles just got more affordable with up to 60% off selected items at Calista.",
+          "picture": "/src/assets/work/calista-8.webp",
+          "video": "",
           "pins": [
             {
-              "words": "The oil lamp says Avurudu before the words do.",
-              "across": 15,
-              "down": 18
+              "words": "Big Savings: Enjoy discounts of up to 60% on selected collections.",
+              "across": 25,
+              "down": 30
             },
             {
-              "words": "Three flavours sit with the kavum and kokis, like they belong.",
-              "across": 63,
-              "down": 81
+              "words": "Limited-Time Offer: Shop the 11:11 Sale from 10th to 15th November.",
+              "across": 39,
+              "down": 65
             }
           ],
           "moments": []
@@ -381,80 +382,85 @@
       ]
     },
     {
-      "name": "Bing Chun",
-      "sells": "Bubble tea",
-      "story": "A new shop was opening in Panadura. Instead of just announcing it, we made the town guess, one post at a time.",
-      "profile": "/src/assets/faces/bingchun.webp",
+      "name": "Monroe",
+      "sells": "SHOCK ABSORBERS",
+      "story": "Driving brand awareness through strategic digital content, automotive-focused creatives and engaging social media communication.",
+      "photo": "/src/assets/photos/monroe-background.webp",
+      "colour": "#ffdd22",
+      "words": "light",
+      "profile": "/src/assets/faces/monro-logo.webp",
       "fill": true,
-      "photo": "/src/assets/photos/bingchun.webp",
-      "colour": "#9FBBC5",
-      "words": "dark",
       "posts": [
         {
-          "title": "The first hint",
-          "idea": "Something is coming. We say the town, and nothing more.",
-          "picture": "/src/assets/work/bing-cool.webp",
+          "title": "Summer Towing Ready",
+          "idea": "Highlights Monroe's durability, stability and control for confident towing.",
+          "picture": "/src/assets/work/monre-1.webp",
+          "video": "",
           "pins": [
             {
-              "words": "The map pin is made of bubble tea pearls.",
-              "across": 50,
-              "down": 53
+              "words": "Product Awareness: Showcases Monroe shock absorbers for reliable towing.",
+              "across": 40,
+              "down": 80
             },
             {
-              "words": "The mascot is in every post, so people start to know him.",
-              "across": 76,
+              "words": "Engagement: Encourages followers to share their towing setups.",
+              "across": 60,
               "down": 55
             }
           ],
           "moments": []
         },
         {
-          "title": "Guess the town",
-          "idea": "A landmark is a clue only local people will get.",
-          "picture": "/src/assets/work/bing-town.webp",
+          "title": "Hidden Shock Wear",
+          "idea": "Highlights how degraded shock oil can reduce damping performance, even without visible signs of wear.",
+          "picture": "/src/assets/work/monre-2.webp",
+          "video": "",
           "pins": [
             {
-              "words": "The clock tower. If you live there, you know.",
-              "across": 20,
+              "words": "Customer Education: Explains how worn shock oil affects performance.",
+              "across": 60,
               "down": 40
             },
             {
-              "words": "He is running, so it feels like it is happening now.",
+              "words": "Product Awareness: Highlights the importance of regular shock absorber maintenance.",
               "across": 53,
-              "down": 53
+              "down": 100
             }
           ],
           "moments": []
         },
         {
-          "title": "Reel: one cup, many places",
-          "idea": "The cup stays still while the world behind it changes.",
-          "picture": "/src/assets/work/bingchun-cup.webp",
-          "video": "/src/assets/reels/bingchun-cup.mp4",
-          "pins": [],
-          "moments": [
-            {
-              "words": "An office, a garden, a living room. There is a place for everyone.",
-              "second": 0
-            },
-            {
-              "words": "The mascot tells you where it is coming.",
-              "second": 9
-            }
-          ]
-        },
-        {
-          "title": "But where?",
-          "idea": "Now there is a prize for finding the exact spot.",
-          "picture": "/src/assets/work/bing-where.webp",
+          "title": "Built for the Long Haul",
+          "idea": "Highlights Monroe Magnum's durability, reliability and trusted performance for heavy-duty trucks.",
+          "picture": "/src/assets/work/monre-3.webp",
+          "video": "",
           "pins": [
             {
-              "words": "25 vouchers, so there is a reason to comment.",
+              "words": "Brand Credibility: Highlights Monroe's 100+ years of experience and reliability.",
+              "across": 24,
+              "down": 50
+            },
+            {
+              "words": "Target Audience: Targets truck owners and fleet operators seeking durable performance.",
+              "across": 77,
+              "down": 22
+            }
+          ],
+          "moments": []
+        },
+        {
+          "title": "Tow with Confidence",
+          "idea": "Highlights Gas-Magnum TDT's towing performance, Australian Made quality and lifetime warranty.",
+          "picture": "/src/assets/work/monre-4.webp",
+          "video": "",
+          "pins": [
+            {
+              "words": "Product Awareness: Showcases Monroe Gas-Magnum TDT for 4WD towing performance.",
               "across": 44,
               "down": 63
             },
             {
-              "words": "The clock tower is back as a clue.",
+              "words": "Brand Trust: Highlights Australian Made quality and the Limited Lifetime Warranty.",
               "across": 87,
               "down": 47
             }
@@ -462,40 +468,21 @@
           "moments": []
         },
         {
-          "title": "One day to go",
-          "idea": "The shop is right there, still under its cover.",
+          "title": "Built to Last a Lifetime",
+          "idea": "Highlights Monroe's Limited Lifetime Warranty and long-lasting shock absorber performance.",
           "picture": "/src/assets/work/bing-oneday.webp",
-          "pins": [
+          "video": "/src/assets/reels/monre-5.mp4",
+          "pins": [],
+          "moments": [
             {
-              "words": "A covered shop makes you want to look under it.",
-              "across": 49,
-              "down": 53
+              "words": "Focuses on product quality and reliability.",
+              "second": 2
             },
             {
-              "words": "A countdown gives people a reason to come back tomorrow.",
-              "across": 50,
-              "down": 18
+              "words": "Reinforces customer confidence through warranty coverage.",
+              "second": 5
             }
-          ],
-          "moments": []
-        },
-        {
-          "title": "Grand opening",
-          "idea": "The bubble bursts, and the doors are open.",
-          "picture": "/src/assets/work/bing-open.webp",
-          "pins": [
-            {
-              "words": "He breaks out of the bubble from the very first post.",
-              "across": 48,
-              "down": 53
-            },
-            {
-              "words": "After all that guessing, the full address.",
-              "across": 50,
-              "down": 91
-            }
-          ],
-          "moments": []
+          ]
         }
       ]
     },
@@ -503,16 +490,17 @@
       "name": "Harrow House",
       "sells": "Tea, drinks and pantry food",
       "story": "One shop, many products, from tea to cinnamon. So each one gets its own little scene.",
-      "profile": "/src/assets/brands/harrow-house.webp",
-      "fill": false,
       "photo": "/src/assets/photos/harrow.webp",
       "colour": "#121A15",
       "words": "light",
+      "profile": "/src/assets/brands/harrow-house.webp",
+      "fill": false,
       "posts": [
         {
           "title": "The tea cup",
           "idea": "The estate grows right out of the cup.",
           "picture": "/src/assets/work/harrow-cup.webp",
+          "video": "",
           "pins": [
             {
               "words": "You meet the person who picks the tea.",
@@ -548,6 +536,7 @@
           "title": "Cinnamon",
           "idea": "We show what you will bake, not only what you will buy.",
           "picture": "/src/assets/work/harrow-rolls.webp",
+          "video": "",
           "pins": [
             {
               "words": "You want the rolls first.",
@@ -566,6 +555,7 @@
           "title": "The teaser",
           "idea": "A bottle built out of fruit, before anyone had seen the real one.",
           "picture": "/src/assets/work/harrow-fruit.webp",
+          "video": "",
           "pins": [
             {
               "words": "You see a bottle, but there is no bottle.",
@@ -584,6 +574,7 @@
           "title": "The launch",
           "idea": "Now the real bottles, with the fruit still flying.",
           "picture": "/src/assets/work/harrow-juice.webp",
+          "video": "",
           "pins": [
             {
               "words": "Same fruit as the teaser, so people connect the two.",
@@ -602,6 +593,7 @@
           "title": "Easter",
           "idea": "The egg opens, and the whole shop is inside.",
           "picture": "/src/assets/work/harrow-easter.webp",
+          "video": "",
           "pins": [
             {
               "words": "Many products in one post, and it still looks tidy.",
@@ -619,27 +611,28 @@
       ]
     },
     {
-      "name": "Rebecaa Lee",
-      "sells": "Baby care",
-      "story": "Baby brands mostly talk about products. We talk about the small moments at home, and dads get a turn too.",
-      "profile": "/src/assets/faces/rebecaa.webp",
-      "fill": true,
-      "photo": "/src/assets/photos/rebecaa.webp",
+      "name": "ACORN GROUP",
+      "sells": "Diversified Business Group",
+      "story": "Acorn Group connects businesses and opportunities, with expertise in aviation, travel, freight and logistics, hospitality, insurance and education.",
+      "photo": "/src/assets/photos/acorn-group-background.webp",
       "colour": "#C9D2D0",
-      "words": "dark",
+      "words": "light",
+      "profile": "/src/assets/faces/acorn-group-png.webp",
+      "fill": true,
       "posts": [
         {
-          "title": "Bath time",
-          "idea": "Dad does the bath, and it is the best part of the day.",
-          "picture": "/src/assets/work/baby-bath.webp",
+          "title": "One Group, Many Journeys",
+          "idea": "Showcases Acorn Group's diverse travel and leisure brands under one shared vision.",
+          "picture": "/src/assets/work/acorn-1.webp",
+          "video": "",
           "pins": [
             {
-              "words": "A dad, where most baby posts would show a mum.",
+              "words": "Brand Awareness: Highlights Acorn's aviation, travel and leisure businesses.",
               "across": 48,
               "down": 43
             },
             {
-              "words": "The soap is at the edge of the bath, where it would really be.",
+              "words": "Group Positioning: Unifies the group's identity while showcasing its diversity.",
               "across": 29,
               "down": 76
             }
@@ -647,17 +640,18 @@
           "moments": []
         },
         {
-          "title": "Super dad",
-          "idea": "A to-do list every new father knows.",
-          "picture": "/src/assets/work/baby-dad.webp",
+          "title": "Life Beyond the Workplace",
+          "idea": "Showcases the people behind Acorn Group, highlighting their passions, talents and personalities beyond work.",
+          "picture": "/src/assets/work/acorn-2.webp",
+          "video": "",
           "pins": [
             {
-              "words": "The photo is quiet, black and white, with no product in it.",
+              "words": "Employee Branding: Showcases employees' talents and interests beyond the workplace.",
               "across": 28,
               "down": 56
             },
             {
-              "words": "The ticks make it quick to read, and easy to share.",
+              "words": "Human Connection: Builds a relatable culture by celebrating its people.",
               "across": 93,
               "down": 39
             }
@@ -665,17 +659,18 @@
           "moments": []
         },
         {
-          "title": "Floral cologne",
-          "idea": "You can almost smell it from the picture.",
-          "picture": "/src/assets/work/baby-cologne.webp",
+          "title": "Your Journey, Made Easy",
+          "idea": "Promotes Acorn Travels as a trusted travel partner, making global travel experiences easier to plan and explore.",
+          "picture": "/src/assets/work/acorn-3.webp",
+          "video": "",
           "pins": [
             {
-              "words": "The laugh does the selling.",
+              "words": "Brand Awareness: Promotes Acorn Travels and its travel services.",
               "across": 73,
               "down": 53
             },
             {
-              "words": "Pink pack, pink petals, pink light. One mood all over.",
+              "words": "Travel Inspiration: Uses iconic destinations to spark interest in exploring new places.",
               "across": 34,
               "down": 69
             }
@@ -683,17 +678,18 @@
           "moments": []
         },
         {
-          "title": "Avurudu",
-          "idea": "A new year, and a new member of the family.",
-          "picture": "/src/assets/work/baby-avurudu.webp",
+          "title": "Turning Values Into Action",
+          "idea": "A creative brand video bringing Acorn Group’s values – Excite, Inspire and Impact – to life through interactive visuals.",
+          "picture": "/src/assets/work/acorn-6.webp",
+          "video": "/src/assets/reels/acorn-4.mp4",
           "pins": [
             {
-              "words": "The family sits inside the shape of the logo.",
+              "words": "Brand Awareness: Introduces Acorn Group's tagline and core values.",
               "across": 54,
               "down": 44
             },
             {
-              "words": "Erabadu flowers, which bloom at Avurudu.",
+              "words": "Corporate Identity: Builds recognition by linking the group's purpose to its brand.",
               "across": 90,
               "down": 52
             }
@@ -701,37 +697,20 @@
           "moments": []
         },
         {
-          "title": "Herbal cream",
-          "idea": "One happy baby, up close.",
-          "picture": "/src/assets/work/baby-cream.webp",
+          "title": "Where Should You Go Next?",
+          "idea": "Uses destination visuals to inspire audiences to find their next adventure with Acorn Prime Destinations.",
+          "picture": "/src/assets/work/acorn-7.webp",
+          "video": "/src/assets/reels/acorn-5.mp4",
           "pins": [
             {
-              "words": "Eyes this big stop anyone who is scrolling.",
+              "words": "Audience Engagement: Uses a scratch-to-reveal concept to spark curiosity and interaction.",
               "across": 54,
               "down": 39
             },
             {
-              "words": "Aloe next to the bottle shows what is inside.",
+              "words": "Service Promotion: Promotes Acorn Prime Destinations and inspires trip planning.",
               "across": 89,
               "down": 81
-            }
-          ],
-          "moments": []
-        },
-        {
-          "title": "Herbal range",
-          "idea": "The full range, standing together.",
-          "picture": "/src/assets/work/baby-herbal.webp",
-          "pins": [
-            {
-              "words": "Green packs on the brand’s blue, so they stand out.",
-              "across": 48,
-              "down": 60
-            },
-            {
-              "words": "The herbs are in front, where you can see them.",
-              "across": 44,
-              "down": 79
             }
           ],
           "moments": []
@@ -742,24 +721,25 @@
       "name": "Oceanfront",
       "sells": "Apartments",
       "story": "People buy the life before they buy the apartment. So every post starts with how it feels to live there.",
-      "profile": "/src/assets/faces/oceanfront.webp",
-      "fill": true,
       "photo": "/src/assets/photos/oceanfront.webp",
       "colour": "#1D2944",
       "words": "light",
+      "profile": "/src/assets/faces/oceanfront-1.webp",
+      "fill": true,
       "posts": [
         {
-          "title": "The pool",
-          "idea": "You are standing at the edge of the water at sunset.",
-          "picture": "/src/assets/work/ocean-pool.webp",
+          "title": "More Room to Feel at Home",
+          "idea": "Showcases Oceanfront Service Apartments' spacious, thoughtful interiors, highlighting comfort and contemporary living.",
+          "picture": "/src/assets/work/oceanfront-1.webp",
+          "video": "",
           "pins": [
             {
-              "words": "The water starts at your feet, so you are in the picture.",
+              "words": "Lifestyle Promotion: Showcases spacious living and dining areas designed for comfort.",
               "across": 73,
               "down": 68
             },
             {
-              "words": "Six words, and then you go back to looking.",
+              "words": "Property Highlight: Shows interiors and ocean views to attract buyers and residents.",
               "across": 49,
               "down": 84
             }
@@ -767,17 +747,18 @@
           "moments": []
         },
         {
-          "title": "City and sea",
-          "idea": "One line for both sides of the building.",
-          "picture": "/src/assets/work/ocean-city.webp",
+          "title": "Dine With the Ocean in Sight",
+          "idea": "Highlights the oceanfront dining experience, showcasing the restaurant setting, warm ambience and stunning sunset views.",
+          "picture": "/src/assets/work/oceanfront-2.webp",
+          "video": "",
           "pins": [
             {
-              "words": "The tower stands between the two, just like the words say.",
+              "words": "Lifestyle Promotion: Highlights the dining experience with scenic ocean views.",
               "across": 66,
               "down": 53
             },
             {
-              "words": "City and sea are handwritten, so you catch them first.",
+              "words": "Amenities Showcase: Promotes the restaurant as a perk for residents and guests.",
               "across": 28,
               "down": 36
             }
@@ -785,17 +766,18 @@
           "moments": []
         },
         {
-          "title": "The bedroom",
-          "idea": "You wake up, and the sea is right there.",
-          "picture": "/src/assets/work/ocean-window.webp",
+          "title": "Washrooms With a Premium Touch",
+          "idea": "Showcases thoughtfully designed washrooms, highlighting modern fittings, elegant finishes and everyday comfort.",
+          "picture": "/src/assets/work/oceanfront-3.webp",
+          "video": "",
           "pins": [
             {
-              "words": "The window is the brightest thing in the room.",
+              "words": "Interior Showcase: Highlights the modern washroom design and premium fittings.",
               "across": 47,
               "down": 40
             },
             {
-              "words": "The words say the one thing the picture cannot: it is home.",
+              "words": "Lifestyle Promotion: Reinforces the comfort and quality of Oceanfront apartment living.",
               "across": 50,
               "down": 81
             }
@@ -803,17 +785,18 @@
           "moments": []
         },
         {
-          "title": "The living room",
-          "idea": "The same home, in the evening.",
-          "picture": "/src/assets/work/ocean-lounge.webp",
+          "title": "Colombo Living, Oceanfront Views",
+          "idea": "Highlights Oceanfront Service Apartments' stunning sea views and prime Colombo coastal setting.",
+          "picture": "/src/assets/work/oceanfront-4.webp",
+          "video": "",
           "pins": [
             {
-              "words": "Warm lamps and cushions, so it feels lived in.",
+              "words": "Location Highlight: Showcases Oceanfront's coastal location and panoramic ocean views.",
               "across": 36,
               "down": 58
             },
             {
-              "words": "The sea is still there, at the side.",
+              "words": "Brand Awareness: Builds interest by linking city living with scenic ocean views.",
               "across": 91,
               "down": 48
             }
@@ -821,17 +804,18 @@
           "moments": []
         },
         {
-          "title": "The gym",
-          "idea": "Even the treadmill gets a view.",
-          "picture": "/src/assets/work/ocean-gym.webp",
+          "title": "Indulge in Oceanfront Living",
+          "idea": "Highlights Oceanfront Service Apartments' prime location, with easy access to beaches, restaurants, cinemas and malls.",
+          "picture": "/src/assets/work/oceanfront-5.webp",
+          "video": "",
           "pins": [
             {
-              "words": "The machines face out over the city.",
+              "words": "Location Highlight: Promotes easy access to beaches, restaurants, cinemas and malls.",
               "across": 77,
               "down": 73
             },
             {
-              "words": "Live and train sit together in one line.",
+              "words": "Brand Awareness: Positions Oceanfront as a convenient choice for coastal city living.",
               "across": 61,
               "down": 25
             }
@@ -839,29 +823,28 @@
           "moments": []
         },
         {
-          "title": "The building",
-          "idea": "The full tower, once you already want to live in it.",
-          "picture": "/src/assets/work/ocean-front.webp",
-          "pins": [
+          "title": "Your Oceanfront Home Awaits",
+          "idea": "Showcases Oceanfront's building and interiors, while introducing its starting price of LKR 85 million.",
+          "picture": "/src/assets/work/oceanfront-7.webp",
+          "video": "/src/assets/reels/oceanfront-6.mp4",
+          "pins": [],
+          "moments": [
             {
-              "words": "Lit by the evening sun, floor by floor.",
-              "across": 49,
-              "down": 53
+              "words": "Property Showcase: Highlights the building, apartment interiors and available facilities.",
+              "second": 5
             },
             {
-              "words": "The sea is the front yard, as the line says.",
-              "across": 50,
-              "down": 84
+              "words": "Lead Generation: Promotes the LKR 85 million starting price to encourage buyer enquiries.",
+              "second": 10
             }
-          ],
-          "moments": []
+          ]
         }
       ]
     }
   ],
   "influencers": {
     "photo": "/src/assets/photos/bluewall.webp",
-    "heading": "Influencers, without the running around",
+    "heading": "Influencer Marketing, Without the",
     "text": "Tell us what you want to say. We find the right people and run it from start to finish, as part of the same plan as the rest of your page.",
     "button": "Ask about influencers",
     "ask": "We have a new flavour coming out. Can we get influencers to talk about it?",
@@ -869,30 +852,30 @@
     "jobs": [
       {
         "name": "Find the right people",
-        "line": "The ones your customers follow"
-      },
-      {
-        "name": "Plan the content",
-        "line": "What they say, show and when"
+        "line": "Find the Right Influencers"
       },
       {
         "name": "Fit it to your strategy",
-        "line": "Same message as your page and ads"
+        "line": "Align It With Your Strategy"
       },
       {
-        "name": "Agree and pay",
-        "line": "Agreements and payments handled"
+        "name": "Match your page and ads",
+        "line": "One message across social and ads"
       },
       {
         "name": "Check every post",
-        "line": "Right message, right day"
+        "line": "Review Every Post"
+      },
+      {
+        "name": "Contracts and payments",
+        "line": "Contracts and payments managed for you"
       },
       {
         "name": "Look after the engagement",
-        "line": "Comments and questions answered"
+        "line": "Manage Engagement"
       }
     ],
-    "answer": "It’s all live, paid for and looked after. Here’s how it did."
+    "answer": "Everything is live, paid for and managed. Here's how the campaign performed."
   },
   "answers": {
     "heading": "Before you pick a social media agency",
@@ -918,5 +901,9 @@
   "end": {
     "photo": "/src/assets/photos/end-bus.webp",
     "heading": "Add another piece to your stack"
+  },
+  "google": {
+    "title": "Social media management agency in Sri Lanka | Sales Capital",
+    "description": "A social media agency in Colombo that plans, designs, posts and answers the comments. See everything that goes into looking after a page, and the brands we do it for."
   }
 }
