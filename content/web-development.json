@@ -1,13 +1,8 @@
 {
-  "google": {
-    "title": "Web development agency in Sri Lanka | Sales Capital",
-    "description": "We design and build company websites, online shops and web apps in Colombo, with SEO so people can find them. Fly through seven websites we built."
-  },
   "header": {
     "line1": "Websites",
     "line2": "that do",
     "line3": "the work",
-    "sub": "Online shops, booking sites and company websites, built to bring you enquiries.",
     "tabs": {
       "shop": {
         "name": "Shop",
@@ -29,7 +24,8 @@
         "name": "Colours",
         "says": "Purple suits it"
       }
-    }
+    },
+    "sub": "Online shops, booking sites and company websites, built to bring you enquiries."
   },
   "fly": {
     "line1": "Come on",
@@ -42,10 +38,10 @@
       "name": "XPENG",
       "kind": "Car brand",
       "link": "https://xpeng.lk",
+      "story": "Each car gets its own page, and drivers can plan where to charge.",
       "colour": "#161A40",
       "background": "/src/assets/web/bg-xpeng.webp",
       "window": "/src/assets/web/xpeng-home.webp",
-      "story": "Each car gets its own page, and drivers can plan where to charge.",
       "parts": [
         {
           "title": "A page for every car",
@@ -68,10 +64,10 @@
       "name": "UN Global Compact",
       "kind": "Network Sri Lanka",
       "link": "https://unglobalcompact.org.lk",
+      "story": "A busy network, with events, guides and members to look after.",
       "colour": "#1F7F3A",
       "background": "/src/assets/web/bg-un.webp",
       "window": "/src/assets/web/un-home.webp",
-      "story": "A busy network, with events, guides and members to look after.",
       "parts": [
         {
           "title": "Events by access level",
@@ -89,10 +85,10 @@
       "name": "Evolution Auto Direct",
       "kind": "Car marketplace",
       "link": "https://evautodirect.lk",
+      "story": "One place to buy, sell and trade in cars.",
       "colour": "#1F7F3A",
       "background": "/src/assets/web/bg-direct.webp",
       "window": "/src/assets/web/direct-home.webp",
-      "story": "One place to buy, sell and trade in cars.",
       "parts": [
         {
           "title": "Search and filter",
@@ -115,10 +111,10 @@
       "name": "Monroe Australia",
       "kind": "Shock absorbers",
       "link": "https://monroe.com.au",
+      "story": "Thousands of parts, and a quick way to the right one.",
       "colour": "#161A40",
       "background": "/src/assets/web/bg-monroe.webp",
       "window": "/src/assets/web/monroe-home.webp",
-      "story": "Thousands of parts, and a quick way to the right one.",
       "parts": [
         {
           "title": "Number plate look-up",
@@ -141,10 +137,10 @@
       "name": "Oceanfront Marine Drive",
       "kind": "Apartments",
       "link": "https://oceanfrontmarinedrive.com",
+      "story": "Buyers can look around long before they visit.",
       "colour": "#2A3990",
       "background": "/src/assets/web/bg-ocean.webp",
       "window": "/src/assets/web/ocean-home.webp",
-      "story": "Buyers can look around long before they visit.",
       "parts": [
         {
           "title": "Floor plans",
@@ -162,10 +158,10 @@
       "name": "AVATR",
       "kind": "Car brand",
       "link": "https://avatr.lk",
+      "story": "A luxury launch, from the first look to the guest list.",
       "colour": "#8E278F",
       "background": "/src/assets/web/bg-avatr.webp",
       "window": "/src/assets/web/avatr-home.webp",
-      "story": "A luxury launch, from the first look to the guest list.",
       "parts": [
         {
           "title": "Colours inside and out",
@@ -183,10 +179,10 @@
       "name": "DRiV Australia",
       "kind": "Car parts group",
       "link": "https://driv.com.au",
+      "story": "More than 30 car part brands under one roof.",
       "colour": "#C9301F",
       "background": "/src/assets/web/bg-driv.webp",
       "window": "/src/assets/web/driv-home.webp",
-      "story": "More than 30 car part brands under one roof.",
       "parts": [
         {
           "title": "Reseller map",
@@ -380,8 +376,8 @@
     "heading": "Before you build a website",
     "list": [
       {
-        "question": "What kind of websites do you build?",
-        "answer": "Company websites, online shops, booking pages, property websites and web apps."
+        "question": "How much does a website cost?",
+        "answer": "It depends on what your website needs to do. Tell us what you need, and we'll send you a clear quote before any work begins."
       },
       {
         "question": "Will it work on a phone?",
@@ -400,5 +396,9 @@
   "end": {
     "photo": "/src/assets/photos/end.webp",
     "heading": "Now fill it with visitors"
+  },
+  "google": {
+    "title": "Web development agency in Sri Lanka | Sales Capital",
+    "description": "We design and build company websites, online shops and web apps in Colombo, with SEO so people can find them. Fly through seven websites we built."
   }
 }
